@@ -1,6 +1,6 @@
 # Paper results notebook
 
-[`paper_results.ipynb`](paper_results.ipynb) contains the calculations behind the paper's nine numerical tables and three figures. Run its cells in order from the repository root. The notebook reads the merged **per-search experiment rows**, selected matrix files and metadata, feedback records, query embeddings, and saved unpersonalized inner-product rankings. It computes the aggregates and plotted coordinates in its own code cells. The merged CSVs are input observations, not precomputed statistical tables.
+[`paper_results.ipynb`](paper_results.ipynb) contains the calculations behind the paper's nine numerical tables and three figures. Run its cells in order from the repository root. It builds the large merged eigenvalue-clipping CSV from the 16 tracked experiment CSVs if needed, then reads the merged **per-search experiment rows**, selected matrix files and metadata, feedback records, query embeddings, and saved unpersonalized inner-product rankings. It computes the aggregates and plotted coordinates in its own code cells. The generated merged CSV remains local and is excluded from Git.
 
 The notebook does not rerun the large-corpus searches. It saves the recalculated tables and figures in its cell outputs and exports these figure files:
 
