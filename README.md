@@ -4,11 +4,11 @@ This branch contains the experiment implementation, selected numerical matrices,
 
 ## Repository layout
 
-- [`implementation/code/shared/`](implementation/code/shared/) contains the matrix manifest, linked matrix records, cached query embeddings, and the location reserved for a local index.
-- [`implementation/code/matrix_analysis/`](implementation/code/matrix_analysis/) prepares and audits the learned matrices.
-- [`implementation/code/query_adjusted_top_k/`](implementation/code/query_adjusted_top_k/), [`eigenvalue_clipping/`](implementation/code/eigenvalue_clipping/), and [`spectral_interval_filtering/`](implementation/code/spectral_interval_filtering/) contain the experiment notebooks, analysis notebooks, and cluster runners for each method.
-- [`implementation/code/paper_validation/`](implementation/code/paper_validation/) contains calculations used to check reported paper results.
-- [`results/`](results/) mirrors these experiments. Each experiment has its own `Mock`, `HPC_*`, `analysis`, or `audit` folders where applicable. The `run_*` folders hold individual cluster outputs; their existing run notes were left as they were.
+- [`implementation/code/shared/README.md`](implementation/code/shared/README.md) describes the matrix manifest, linked matrix records, cached query embeddings, and the location reserved for a local index.
+- [`implementation/code/matrix_analysis/README.md`](implementation/code/matrix_analysis/README.md) describes preparation and auditing of the learned matrices.
+- [`implementation/code/query_adjusted_top_k/README.md`](implementation/code/query_adjusted_top_k/README.md), [`eigenvalue_clipping/README.md`](implementation/code/eigenvalue_clipping/README.md), and [`spectral_interval_filtering/README.md`](implementation/code/spectral_interval_filtering/README.md) describe the experiment notebooks, analysis notebooks, and cluster runners for each method.
+- [`implementation/code/paper_validation/README.md`](implementation/code/paper_validation/README.md) describes the calculations used to check reported paper results.
+- [`results/README.md`](results/README.md) describes the result folders for these experiments. Each experiment has its own `Mock`, `HPC_*`, `analysis`, or `audit` folders where applicable. The `run_*` folders hold individual cluster outputs; their existing run notes were left as they were.
 
 Start with the README in the relevant experiment folder for its inputs, outputs, and run instructions.
 

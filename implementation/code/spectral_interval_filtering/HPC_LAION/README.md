@@ -1,6 +1,6 @@
 # HPC LAION spectral experiment
 
-This is the Profimedia standalone comparison adapted to the [LAION AutoFaissIP HPC setup](https://github.com/msikyna/Personalized-Search-for-Vector-Databases/tree/main/Implementation/Metacentrum_laion_large/AutofaissIP). It uses the same 400 selected query–C matrices and cached 768D CLIP text vectors. Each run compares original and spectral refinement on **the same LAION candidate IDs and source embedding rows**. The CSV columns and Ritz pairs match the Profimedia standalone run.
+This is the Profimedia standalone comparison adapted to the [LAION AutoFaissIP HPC script](https://github.com/msikyna/Personalized-Search-for-Vector-Databases/blob/main/Implementation/Metacentrum_laion_large/AutofaissIP/Metacentrum.py). It uses the same 400 selected query–C matrices and cached 768D CLIP text vectors. Each run compares original and spectral refinement on **the same LAION candidate IDs and source embedding rows**. The CSV columns and Ritz pairs match the Profimedia standalone run.
 
 ## Inputs and persistent files
 
