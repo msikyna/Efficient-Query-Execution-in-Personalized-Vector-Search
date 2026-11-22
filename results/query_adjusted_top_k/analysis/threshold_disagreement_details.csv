@@ -1,0 +1,7 @@
+corpus,cpu_setup,k,cache_dtype,query,C,source_csv,audit,id,direct_squared,cached_squared,threshold_squared
+LAION 200M,8 CPUs,100,float32,apple,0.4,HPC_LAION/run_016_200000000/LAION_200000000_k100_query_adjusted.csv,original_cached_threshold_disagreement_details,146786058,1.438436730783581,1.4384367468964117,1.4384367465972903
+LAION 200M,8 CPUs,100,float32,apple,0.4,HPC_LAION/run_016_200000000/LAION_200000000_k100_query_adjusted.csv,adjusted_cached_threshold_disagreement_details,146786058,1.438436730783581,1.4384367468964117,1.4384367465972903
+LAION 200M,8 CPUs,100,float32,apple,0.4,HPC_LAION/run_016_200000000/LAION_200000000_k100_query_adjusted.csv,baseline_stream_adjusted_distance_threshold_disagreement_details,146786058,1.438436730783581,1.4384367468964114,1.4384367465972903
+LAION 200M,8 CPUs,100,float32,apple,0.4,HPC_LAION/run_016_200000000/LAION_200000000_k100_query_adjusted.csv,adjusted_stream_adjusted_distance_threshold_disagreement_details,146786058,1.438436730783581,1.4384367468964114,1.4384367465972903
+LAION 400M,8 CPUs,10,float32,sailboat,0.9,HPC_LAION/run_017_400000000/LAION_400000000_k10_query_adjusted.csv,original_cached_threshold_disagreement_details,340553303,1.4082228469415417,1.4082228704645654,1.4082228541374207
+LAION 400M,8 CPUs,10,float32,sailboat,0.9,HPC_LAION/run_017_400000000/LAION_400000000_k10_query_adjusted.csv,baseline_stream_adjusted_distance_threshold_disagreement_details,340553303,1.4082228469415417,1.4082228704645652,1.4082228541374207

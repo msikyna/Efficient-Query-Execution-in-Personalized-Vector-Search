@@ -1,0 +1,166 @@
+[
+  {
+    "timestamp": "2000-01-01T00:16:41",
+    "session_id": "21db19c8-c2a6-4d59-9e7e-6112ad355317",
+    "feedback_search_id": "29c6a209-48d0-42cd-bee4-fc5c4ff5d332",
+    "query_type": "text",
+    "query_text": "lighthouse on a rocky coast",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.12,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.0,
+    "scaling_factor_after": 1.1037597061426643,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 970.46,
+      "model_learning_ms": 678.75,
+      "feedback_processing": {
+        "feedback_db_ms": 499.774,
+        "feedback_vector_fetch_ms": 9.754,
+        "scaling_factor_ms": 252.092,
+        "matrix_db_save_ms": 208.839
+      },
+      "total_flow_time_ms": 5244.18,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 4313,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 4313,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.33538,
+      "range_progressive": null,
+      "range_r_m_full": 1.209846,
+      "clip_encode_ms": 911.114,
+      "faiss_knn_ms": 3.706,
+      "faiss_range_ms": 3.413,
+      "reconstruct_ms": 2377.662,
+      "refine_ms": 299.071
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 16745285,
+          "image_name": "461/0038713590.jpg"
+        },
+        {
+          "index": 14205370,
+          "image_name": "405/0043238888.jpg"
+        },
+        {
+          "index": 10907639,
+          "image_name": "315/0012943460.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 12572025,
+          "image_name": "365/0034093929.jpg"
+        },
+        {
+          "index": 12008161,
+          "image_name": "349/0031789737.jpg"
+        },
+        {
+          "index": 8179858,
+          "image_name": "249/0009868649.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 3,
+      "total_negatives_used": 3
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  },
+  {
+    "timestamp": "2000-01-01T00:16:44",
+    "session_id": "21db19c8-c2a6-4d59-9e7e-6112ad355317",
+    "feedback_search_id": "baa29400-f902-492a-a76a-7ed088bfa64e",
+    "query_type": "text",
+    "query_text": "lighthouse on a rocky coast",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.12,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.1037597061426643,
+    "scaling_factor_after": 1.199628124360015,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 448.59,
+      "model_learning_ms": 659.17,
+      "feedback_processing": {
+        "feedback_db_ms": 75.045,
+        "feedback_vector_fetch_ms": 9.635,
+        "scaling_factor_ms": 250.019,
+        "matrix_db_save_ms": 113.892
+      },
+      "total_flow_time_ms": 4685.76,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 4313,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 4313,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.451366,
+      "range_progressive": null,
+      "range_r_m_full": 1.209846,
+      "clip_encode_ms": 951.863,
+      "faiss_knn_ms": 3.742,
+      "faiss_range_ms": 3.327,
+      "reconstruct_ms": 2323.308,
+      "refine_ms": 295.759
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 14205370,
+          "image_name": "405/0043238888.jpg"
+        },
+        {
+          "index": 10907639,
+          "image_name": "315/0012943460.jpg"
+        },
+        {
+          "index": 16745285,
+          "image_name": "461/0038713590.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 3678510,
+          "image_name": "133/0004867683.jpg"
+        },
+        {
+          "index": 7797332,
+          "image_name": "238/0009463750.jpg"
+        },
+        {
+          "index": 370437,
+          "image_name": "033/0000956424.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 3,
+      "total_negatives_used": 3
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  }
+]

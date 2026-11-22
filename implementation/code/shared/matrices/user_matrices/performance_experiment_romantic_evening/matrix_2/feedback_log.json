@@ -1,0 +1,84 @@
+[
+  {
+    "timestamp": "2000-01-01T00:31:11",
+    "session_id": "e1b5a7fe-a4fe-46ee-9e20-63e61f80ace0",
+    "feedback_search_id": "0290ac73-767e-4663-8b01-00446c6e9819",
+    "query_type": "text",
+    "query_text": "romantic evening",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.04,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.0,
+    "scaling_factor_after": 1.0722255096830577,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 697.18,
+      "model_learning_ms": 2119.77,
+      "feedback_processing": {
+        "feedback_db_ms": 122.106,
+        "feedback_vector_fetch_ms": 9.445,
+        "scaling_factor_ms": 234.426,
+        "matrix_db_save_ms": 331.207
+      },
+      "total_flow_time_ms": 6446.7,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 4289,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 4289,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.304628,
+      "range_progressive": null,
+      "range_r_m_full": 1.216748,
+      "clip_encode_ms": 953.76,
+      "faiss_knn_ms": 3.817,
+      "faiss_range_ms": 3.47,
+      "reconstruct_ms": 2373.473,
+      "refine_ms": 295.23
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 5058777,
+          "image_name": "167/0006391165.jpg"
+        },
+        {
+          "index": 5053898,
+          "image_name": "167/0006391166.jpg"
+        },
+        {
+          "index": 11789629,
+          "image_name": "343/0014331626.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 11682459,
+          "image_name": "341/0014208035.jpg"
+        },
+        {
+          "index": 14487462,
+          "image_name": "412/0050005570.jpg"
+        },
+        {
+          "index": 8694864,
+          "image_name": "261/0010469944.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 3,
+      "total_negatives_used": 3
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  }
+]

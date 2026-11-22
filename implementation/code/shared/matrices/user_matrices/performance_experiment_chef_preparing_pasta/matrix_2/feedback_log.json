@@ -1,0 +1,84 @@
+[
+  {
+    "timestamp": "2000-01-01T00:18:32",
+    "session_id": "4807192e-83fa-4598-a73b-f50e0d978f62",
+    "feedback_search_id": "a1b6605b-f3db-4913-b769-e1fae528d81f",
+    "query_type": "text",
+    "query_text": "chef preparing pasta",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.04,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.0,
+    "scaling_factor_after": 1.054771948593958,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 695.05,
+      "model_learning_ms": 2102.73,
+      "feedback_processing": {
+        "feedback_db_ms": 129.917,
+        "feedback_vector_fetch_ms": 9.593,
+        "scaling_factor_ms": 237.703,
+        "matrix_db_save_ms": 317.842
+      },
+      "total_flow_time_ms": 7161.53,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 5620,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 5620,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.262335,
+      "range_progressive": null,
+      "range_r_m_full": 1.196784,
+      "clip_encode_ms": 940.859,
+      "faiss_knn_ms": 4.874,
+      "faiss_range_ms": 4.598,
+      "reconstruct_ms": 3029.147,
+      "refine_ms": 384.272
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 17909257,
+          "image_name": "502/0054249312.jpg"
+        },
+        {
+          "index": 3685563,
+          "image_name": "134/0004932778.jpg"
+        },
+        {
+          "index": 16051340,
+          "image_name": "446/0050594322.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 2742463,
+          "image_name": "110/0003910552.jpg"
+        },
+        {
+          "index": 17804188,
+          "image_name": "500/0054134035.jpg"
+        },
+        {
+          "index": 17744868,
+          "image_name": "499/0054108799.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 3,
+      "total_negatives_used": 3
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  }
+]

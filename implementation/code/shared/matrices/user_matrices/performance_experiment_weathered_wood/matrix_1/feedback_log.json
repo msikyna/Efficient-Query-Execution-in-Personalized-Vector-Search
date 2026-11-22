@@ -1,0 +1,146 @@
+[
+  {
+    "timestamp": "2000-01-01T00:34:08",
+    "session_id": "f19f3ae6-6d6a-4541-9db3-a387ffae33b9",
+    "feedback_search_id": "7bfff709-1ef5-43b7-9c52-726c8143d9cd",
+    "query_type": "text",
+    "query_text": "weathered wood",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.008,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.0,
+    "scaling_factor_after": 1.0023261917839201,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 550.34,
+      "model_learning_ms": 356.95,
+      "feedback_processing": {
+        "feedback_db_ms": 72.583,
+        "feedback_vector_fetch_ms": 3.098,
+        "scaling_factor_ms": 246.517,
+        "matrix_db_save_ms": 228.14
+      },
+      "total_flow_time_ms": 1848.31,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 38,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 38,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.19031,
+      "range_progressive": null,
+      "range_r_m_full": 1.187547,
+      "clip_encode_ms": 908.894,
+      "faiss_knn_ms": 4.088,
+      "faiss_range_ms": 3.552,
+      "reconstruct_ms": 20.864,
+      "refine_ms": 3.625
+    },
+    "user_feedback": {
+      "selected_positives": [],
+      "selected_negatives": [
+        {
+          "index": 6424158,
+          "image_name": "206/0007959054.jpg"
+        }
+      ],
+      "implicit_positives": [
+        {
+          "index": 8466893,
+          "image_name": "256/0010220680.jpg"
+        }
+      ],
+      "implicit_negatives": [],
+      "total_positives_used": 1,
+      "total_negatives_used": 1
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  },
+  {
+    "timestamp": "2000-01-01T00:34:10",
+    "session_id": "f19f3ae6-6d6a-4541-9db3-a387ffae33b9",
+    "feedback_search_id": "93af031a-c1f5-4800-a983-3815a8a0d150",
+    "query_type": "text",
+    "query_text": "weathered wood",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.04,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.0,
+    "scaling_factor_after": 1.060537194262414,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 596.49,
+      "model_learning_ms": 1873.71,
+      "feedback_processing": {
+        "feedback_db_ms": 113.823,
+        "feedback_vector_fetch_ms": 10.633,
+        "scaling_factor_ms": 246.101,
+        "matrix_db_save_ms": 225.929
+      },
+      "total_flow_time_ms": 6253.5,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 4770,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 4770,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.259438,
+      "range_progressive": null,
+      "range_r_m_full": 1.187547,
+      "clip_encode_ms": 843.569,
+      "faiss_knn_ms": 4.053,
+      "faiss_range_ms": 3.658,
+      "reconstruct_ms": 2601.356,
+      "refine_ms": 330.665
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 17939471,
+          "image_name": "503/0054303956.jpg"
+        },
+        {
+          "index": 17826969,
+          "image_name": "501/0054205559.jpg"
+        },
+        {
+          "index": 17993703,
+          "image_name": "504/0054368635.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 17841863,
+          "image_name": "501/0054215315.jpg"
+        },
+        {
+          "index": 18034352,
+          "image_name": "505/0054381324.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 3,
+      "total_negatives_used": 2
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  }
+]

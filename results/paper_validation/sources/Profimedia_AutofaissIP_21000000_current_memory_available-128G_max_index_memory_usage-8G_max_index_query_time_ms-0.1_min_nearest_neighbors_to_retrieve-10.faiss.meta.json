@@ -1,0 +1,32 @@
+{
+  "autofaiss_index_infos": {
+    "99p_search_speed_ms": 2.7813173457980156,
+    "avg_search_speed_ms": 1.5733716557733715,
+    "compression ratio": 11.015900930856239,
+    "index_key": "OPQ256_1024,IVF65536_HNSW32,PQ256x8",
+    "index_param": "nprobe=16,efSearch=32,ht=2048",
+    "index_path": "/path/to/experiment_data/results/full_profimedia/AutofaissIP/Profimedia_AutofaissIP_21000000_current_memory_available-128G_max_index_memory_usage-8G_max_index_query_time_ms-0.1_min_nearest_neighbors_to_retrieve-10.faiss",
+    "nb vectors": 19569280,
+    "reconstruction error %": 7.632523775100708,
+    "size in bytes": 5457277488,
+    "vectors dimension": 768
+  },
+  "dataset_name": "Profimedia",
+  "dataset_size": 21000000,
+  "embedding_file": "/path/to/experiment_data/results/full_profimedia/AutofaissIP/autofaiss_data/Profimedia/21000000_embeddings.npy",
+  "env": {
+    "platform": "Linux-6.1.0-41-amd64-x86_64-with-glibc2.36",
+    "python": "3.12.11"
+  },
+  "ids_file": "/path/to/experiment_data/results/full_profimedia/AutofaissIP/ids_data/Profimedia/21000000_ids.npy",
+  "index_name": "AutofaissIP",
+  "index_path": "/path/to/experiment_data/results/full_profimedia/AutofaissIP/Profimedia_AutofaissIP_21000000_current_memory_available-128G_max_index_memory_usage-8G_max_index_query_time_ms-0.1_min_nearest_neighbors_to_retrieve-10.faiss",
+  "input_params": {
+    "current_memory_available": "128G",
+    "max_index_memory_usage": "8G",
+    "max_index_query_time_ms": 0.1,
+    "min_nearest_neighbors_to_retrieve": 10
+  },
+  "metric": "ip",
+  "timestamp": "2000-01-01T00:00:03"
+}

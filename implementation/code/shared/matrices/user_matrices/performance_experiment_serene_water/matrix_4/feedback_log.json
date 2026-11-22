@@ -1,0 +1,166 @@
+[
+  {
+    "timestamp": "2000-01-01T00:18:24",
+    "session_id": "7115f7f4-9087-4bba-a8a6-5bf3735787b1",
+    "feedback_search_id": "3c943ca4-cce5-42cb-80c3-aa4d43eb41ba",
+    "query_type": "text",
+    "query_text": "serene water",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.4,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.0,
+    "scaling_factor_after": 1.1440515583552073,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 654.98,
+      "model_learning_ms": 654.9,
+      "feedback_processing": {
+        "feedback_db_ms": 133.385,
+        "feedback_vector_fetch_ms": 9.655,
+        "scaling_factor_ms": 235.75,
+        "matrix_db_save_ms": 276.193
+      },
+      "total_flow_time_ms": 4323.89,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 3353,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 3353,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.399975,
+      "range_progressive": null,
+      "range_r_m_full": 1.2237,
+      "clip_encode_ms": 948.832,
+      "faiss_knn_ms": 3.318,
+      "faiss_range_ms": 3.007,
+      "reconstruct_ms": 1826.655,
+      "refine_ms": 232.193
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 15230703,
+          "image_name": "429/0049476551.jpg"
+        },
+        {
+          "index": 1964446,
+          "image_name": "089/0003028859.jpg"
+        },
+        {
+          "index": 13168413,
+          "image_name": "378/0034747496.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 8554636,
+          "image_name": "257/0010271252.jpg"
+        },
+        {
+          "index": 1812114,
+          "image_name": "084/0002888921.jpg"
+        },
+        {
+          "index": 14330731,
+          "image_name": "408/0043302048.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 3,
+      "total_negatives_used": 3
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  },
+  {
+    "timestamp": "2000-01-01T00:18:26",
+    "session_id": "7115f7f4-9087-4bba-a8a6-5bf3735787b1",
+    "feedback_search_id": "19803888-409e-4507-9dff-8e3c42ded086",
+    "query_type": "text",
+    "query_text": "serene water",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.4,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.1440515583552073,
+    "scaling_factor_after": 1.4888803868330631,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 1258.9,
+      "model_learning_ms": 687.19,
+      "feedback_processing": {
+        "feedback_db_ms": 518.841,
+        "feedback_vector_fetch_ms": 9.676,
+        "scaling_factor_ms": 238.74,
+        "matrix_db_save_ms": 491.64
+      },
+      "total_flow_time_ms": 5016.26,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 3353,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 3353,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.821942,
+      "range_progressive": null,
+      "range_r_m_full": 1.2237,
+      "clip_encode_ms": 970.715,
+      "faiss_knn_ms": 3.36,
+      "faiss_range_ms": 3.084,
+      "reconstruct_ms": 1859.382,
+      "refine_ms": 233.625
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 11782201,
+          "image_name": "343/0014309956.jpg"
+        },
+        {
+          "index": 10701925,
+          "image_name": "309/0012646054.jpg"
+        },
+        {
+          "index": 1964446,
+          "image_name": "089/0003028859.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 17198482,
+          "image_name": "470/0051813963.jpg"
+        },
+        {
+          "index": 17783593,
+          "image_name": "500/0054120413.jpg"
+        },
+        {
+          "index": 17828906,
+          "image_name": "501/0054175730.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 3,
+      "total_negatives_used": 3
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  }
+]

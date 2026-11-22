@@ -1,0 +1,84 @@
+[
+  {
+    "timestamp": "2000-01-01T00:16:13",
+    "session_id": "5e97d5fe-252d-48f3-93b1-9b84989207b2",
+    "feedback_search_id": "e241bcb9-7ed0-4ee2-b25c-bbb8c7430d70",
+    "query_type": "text",
+    "query_text": "stone bridge over a river",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.9,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.0,
+    "scaling_factor_after": 2.0364711201866545,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 941.86,
+      "model_learning_ms": 670.84,
+      "feedback_processing": {
+        "feedback_db_ms": 467.784,
+        "feedback_vector_fetch_ms": 9.713,
+        "scaling_factor_ms": 238.259,
+        "matrix_db_save_ms": 226.1
+      },
+      "total_flow_time_ms": 5664.79,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 4985,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 4985,
+      "num_results_refined_set": 20,
+      "range_r_e": 2.453007,
+      "range_progressive": null,
+      "range_r_m_full": 1.204538,
+      "clip_encode_ms": 954.477,
+      "faiss_knn_ms": 4.08,
+      "faiss_range_ms": 3.693,
+      "reconstruct_ms": 2747.186,
+      "refine_ms": 342.651
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 1104476,
+          "image_name": "057/0001961075.jpg"
+        },
+        {
+          "index": 7640536,
+          "image_name": "235/0009315410.jpg"
+        },
+        {
+          "index": 270929,
+          "image_name": "031/0000865522.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 975439,
+          "image_name": "054/0001824461.jpg"
+        },
+        {
+          "index": 826309,
+          "image_name": "050/0001679467.jpg"
+        },
+        {
+          "index": 7102537,
+          "image_name": "222/0008741422.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 3,
+      "total_negatives_used": 3
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  }
+]

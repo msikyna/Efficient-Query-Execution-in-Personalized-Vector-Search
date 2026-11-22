@@ -1,0 +1,154 @@
+[
+  {
+    "timestamp": "2000-01-01T00:26:09",
+    "session_id": "bc4a3b6d-ef6a-4475-b8b5-e499b093340a",
+    "feedback_search_id": "de326a57-82f8-45d1-b30d-9f90571fb8a3",
+    "query_type": "text",
+    "query_text": "rain on a city street",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.4,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.0,
+    "scaling_factor_after": 1.1928899188927709,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 527.77,
+      "model_learning_ms": 652.41,
+      "feedback_processing": {
+        "feedback_db_ms": 70.926,
+        "feedback_vector_fetch_ms": 6.508,
+        "scaling_factor_ms": 234.9,
+        "matrix_db_save_ms": 215.436
+      },
+      "total_flow_time_ms": 4846.28,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 4397,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 4397,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.447619,
+      "range_progressive": null,
+      "range_r_m_full": 1.213539,
+      "clip_encode_ms": 952.739,
+      "faiss_knn_ms": 3.791,
+      "faiss_range_ms": 3.498,
+      "reconstruct_ms": 2373.025,
+      "refine_ms": 333.046
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 17902539,
+          "image_name": "502/0054271360.jpg"
+        },
+        {
+          "index": 12855449,
+          "image_name": "372/0034448945.jpg"
+        },
+        {
+          "index": 16717444,
+          "image_name": "460/0017228010.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 10596068,
+          "image_name": "306/0012520726.jpg"
+        },
+        {
+          "index": 12874246,
+          "image_name": "372/0034441586.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 3,
+      "total_negatives_used": 2
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  },
+  {
+    "timestamp": "2000-01-01T00:26:13",
+    "session_id": "bc4a3b6d-ef6a-4475-b8b5-e499b093340a",
+    "feedback_search_id": "274bc550-1714-4cf5-8975-da1c2efada43",
+    "query_type": "text",
+    "query_text": "rain on a city street",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.4,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.1928899188927709,
+    "scaling_factor_after": 1.369721074577618,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 862.87,
+      "model_learning_ms": 362.76,
+      "feedback_processing": {
+        "feedback_db_ms": 503.357,
+        "feedback_vector_fetch_ms": 5.168,
+        "scaling_factor_ms": 239.476,
+        "matrix_db_save_ms": 114.864
+      },
+      "total_flow_time_ms": 4897.49,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 4397,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 4397,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.66221,
+      "range_progressive": null,
+      "range_r_m_full": 1.213539,
+      "clip_encode_ms": 958.029,
+      "faiss_knn_ms": 3.793,
+      "faiss_range_ms": 3.528,
+      "reconstruct_ms": 2401.296,
+      "refine_ms": 305.214
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 1860026,
+          "image_name": "085/0002918721.jpg"
+        },
+        {
+          "index": 2431838,
+          "image_name": "101/0003539317.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 5947718,
+          "image_name": "196/0007482449.jpg"
+        },
+        {
+          "index": 6294823,
+          "image_name": "204/0007875595.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 2,
+      "total_negatives_used": 2
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  }
+]

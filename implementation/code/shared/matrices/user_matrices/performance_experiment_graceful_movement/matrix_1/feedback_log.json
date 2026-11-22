@@ -1,0 +1,134 @@
+[
+  {
+    "timestamp": "2000-01-01T00:33:45",
+    "session_id": "d801997b-a861-42b4-b2a4-23a02e71b2aa",
+    "feedback_search_id": "c50b78f7-a6a4-4bdc-8758-97faf574c667",
+    "query_type": "text",
+    "query_text": "graceful movement",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.008,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.0,
+    "scaling_factor_after": 1.0030331827068903,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 642.32,
+      "model_learning_ms": 380.9,
+      "feedback_processing": {
+        "feedback_db_ms": 81.734,
+        "feedback_vector_fetch_ms": 3.148,
+        "scaling_factor_ms": 284.797,
+        "matrix_db_save_ms": 272.641
+      },
+      "total_flow_time_ms": 2033.93,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 66,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 66,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.237781,
+      "range_progressive": null,
+      "range_r_m_full": 1.234038,
+      "clip_encode_ms": 961.081,
+      "faiss_knn_ms": 3.979,
+      "faiss_range_ms": 3.486,
+      "reconstruct_ms": 36.564,
+      "refine_ms": 5.595
+    },
+    "user_feedback": {
+      "selected_positives": [],
+      "selected_negatives": [
+        {
+          "index": 9151509,
+          "image_name": "273/0010998978.jpg"
+        }
+      ],
+      "implicit_positives": [
+        {
+          "index": 5199827,
+          "image_name": "171/0006574141.jpg"
+        }
+      ],
+      "implicit_negatives": [],
+      "total_positives_used": 1,
+      "total_negatives_used": 1
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  },
+  {
+    "timestamp": "2000-01-01T00:33:47",
+    "session_id": "d801997b-a861-42b4-b2a4-23a02e71b2aa",
+    "feedback_search_id": "6dfb14eb-1bbc-42a3-aa02-44c2dccda58f",
+    "query_type": "text",
+    "query_text": "graceful movement",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.04,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.0,
+    "scaling_factor_after": 1.0170371806072642,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 578.66,
+      "model_learning_ms": 352.6,
+      "feedback_processing": {
+        "feedback_db_ms": 115.006,
+        "feedback_vector_fetch_ms": 2.136,
+        "scaling_factor_ms": 233.974,
+        "matrix_db_save_ms": 227.541
+      },
+      "total_flow_time_ms": 2806.31,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 1484,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 1484,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.255062,
+      "range_progressive": null,
+      "range_r_m_full": 1.234038,
+      "clip_encode_ms": 947.847,
+      "faiss_knn_ms": 3.978,
+      "faiss_range_ms": 3.547,
+      "reconstruct_ms": 816.801,
+      "refine_ms": 102.878
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 12430834,
+          "image_name": "361/0033900186.jpg"
+        }
+      ],
+      "selected_negatives": [],
+      "implicit_positives": [],
+      "implicit_negatives": [
+        {
+          "index": 787810,
+          "image_name": "049/0001631014.jpg"
+        }
+      ],
+      "total_positives_used": 1,
+      "total_negatives_used": 1
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  }
+]

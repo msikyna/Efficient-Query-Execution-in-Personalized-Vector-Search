@@ -1,0 +1,401 @@
+query,C,folder,first_logged_C,first_C_matches_matrix,first_scaling_factor,final_matrix_scaling_factor,identity_first_session,first_timestamp,reference_count,ranked_id_matches,ranked_name_matches,same_rank_order,same_id_set,max_distance_error,same_results
+car,0.008,performance_experiment_car/matrix_1,0.008,True,1.0,1.0131536041678126,True,2000-01-01T00:00:14,100,100,100,True,True,1.1920928955078125e-07,True
+car,0.04,performance_experiment_car/matrix_2,0.04,True,1.0,1.1356149945851441,True,2000-01-01T00:00:17,100,100,100,True,True,1.1920928955078125e-07,True
+car,0.12,performance_experiment_car/matrix_3,0.12,True,1.0,1.2545428211709666,True,2000-01-01T00:00:22,100,100,100,True,True,1.1920928955078125e-07,True
+car,0.4,performance_experiment_car/matrix_4,0.4,True,1.0,1.5372184827497775,True,2000-01-01T00:00:27,100,100,100,True,True,1.1920928955078125e-07,True
+car,0.9,performance_experiment_car/matrix_5,0.9,True,1.0,1.6327553686363359,True,2000-01-01T00:00:30,100,100,100,True,True,1.1920928955078125e-07,True
+dog,0.008,performance_experiment_dog/matrix_1,0.008,True,1.0,1.01505467026936,True,2000-01-01T00:00:33,100,100,100,True,True,1.1920928955078125e-07,True
+dog,0.04,performance_experiment_dog/matrix_2,0.04,True,1.0,1.054364603581816,True,2000-01-01T00:00:36,100,100,100,True,True,1.1920928955078125e-07,True
+dog,0.12,performance_experiment_dog/matrix_3,0.12,True,1.0,1.0852049445622538,True,2000-01-01T00:00:40,100,100,100,True,True,1.1920928955078125e-07,True
+dog,0.4,performance_experiment_dog/matrix_4,0.4,True,1.0,1.1882012177305206,True,2000-01-01T00:00:48,100,100,100,True,True,1.1920928955078125e-07,True
+dog,0.9,performance_experiment_dog/matrix_5,0.9,True,1.0,1.7057665172936045,True,2000-01-01T00:00:54,100,100,100,True,True,1.1920928955078125e-07,True
+airplane,0.008,performance_experiment_airplane/matrix_1,0.008,True,1.0,1.0231345878837015,True,2000-01-01T00:01:41,100,100,100,True,True,1.1920928955078125e-07,True
+airplane,0.04,performance_experiment_airplane/matrix_2,0.04,True,1.0,1.0918779002471688,True,2000-01-01T00:01:55,100,100,100,True,True,1.1920928955078125e-07,True
+airplane,0.12,performance_experiment_airplane/matrix_3,0.12,True,1.0,1.1935847586932247,True,2000-01-01T00:02:08,100,100,100,True,True,1.1920928955078125e-07,True
+airplane,0.4,performance_experiment_airplane/matrix_4,0.4,True,1.0,1.9166748626475973,True,2000-01-01T00:02:27,100,100,100,True,True,1.1920928955078125e-07,True
+airplane,0.9,performance_experiment_airplane/matrix_5,0.9,True,1.0,3.172501272410491,True,2000-01-01T00:02:39,100,100,100,True,True,1.1920928955078125e-07,True
+sailboat,0.008,performance_experiment_sailboat/matrix_1,0.008,True,1.0,1.014745964221204,True,2000-01-01T00:02:48,100,100,100,True,True,1.1920928955078125e-07,True
+sailboat,0.04,performance_experiment_sailboat/matrix_2,0.04,True,1.0,1.059658612922353,True,2000-01-01T00:02:55,100,100,100,True,True,1.1920928955078125e-07,True
+sailboat,0.12,performance_experiment_sailboat/matrix_3,0.12,True,1.0,1.1563287993827494,True,2000-01-01T00:03:01,100,100,100,True,True,1.1920928955078125e-07,True
+sailboat,0.4,performance_experiment_sailboat/matrix_4,0.4,True,1.0,1.4448120461494312,True,2000-01-01T00:03:07,100,100,100,True,True,1.1920928955078125e-07,True
+sailboat,0.9,performance_experiment_sailboat/matrix_7,0.9,True,1.0,1.6193864117567698,True,2000-01-01T00:03:21,100,100,100,True,True,1.1920928955078125e-07,True
+bridge,0.008,performance_experiment_bridge/matrix_1,0.008,True,1.0,1.016133450389472,True,2000-01-01T00:03:24,100,100,100,True,True,1.1920928955078125e-07,True
+bridge,0.04,performance_experiment_bridge/matrix_2,0.04,True,1.0,1.0781300019534545,True,2000-01-01T00:03:28,100,100,100,True,True,1.1920928955078125e-07,True
+bridge,0.12,performance_experiment_bridge/matrix_3,0.12,True,1.0,1.1574666669631417,True,2000-01-01T00:03:32,100,100,100,True,True,1.1920928955078125e-07,True
+bridge,0.4,performance_experiment_bridge/matrix_4,0.4,True,1.0,1.2935957527968178,True,2000-01-01T00:03:42,100,100,100,True,True,1.1920928955078125e-07,True
+bridge,0.9,performance_experiment_bridge/matrix_7,0.9,True,1.0,2.265267227752324,True,2000-01-01T00:04:09,100,100,100,True,True,1.1920928955078125e-07,True
+lighthouse,0.008,performance_experiment_lighthouse/matrix_1,0.008,True,1.0,1.0257450971175242,True,2000-01-01T00:04:23,100,100,100,True,True,1.1920928955078125e-07,True
+lighthouse,0.04,performance_experiment_lighthouse/matrix_2,0.04,True,1.0,1.1127250866433738,True,2000-01-01T00:04:27,100,100,100,True,True,1.1920928955078125e-07,True
+lighthouse,0.12,performance_experiment_lighthouse/matrix_3,0.12,True,1.0,1.1711906062605728,True,2000-01-01T00:04:31,100,100,100,True,True,1.1920928955078125e-07,True
+lighthouse,0.4,performance_experiment_lighthouse/matrix_4,0.4,True,1.0,1.5540136078315754,True,2000-01-01T00:04:35,100,100,100,True,True,1.1920928955078125e-07,True
+lighthouse,0.9,performance_experiment_lighthouse/matrix_6,0.9,True,1.0,1.716632198112046,True,2000-01-01T00:04:46,100,100,100,True,True,1.1920928955078125e-07,True
+castle,0.008,performance_experiment_castle/matrix_1,0.008,True,1.0,1.0165995603428917,True,2000-01-01T00:04:50,100,100,100,True,True,1.7881393432617188e-07,True
+castle,0.04,performance_experiment_castle/matrix_2,0.04,True,1.0,1.0601995012986556,True,2000-01-01T00:04:55,100,100,100,True,True,1.7881393432617188e-07,True
+castle,0.12,performance_experiment_castle/matrix_3,0.12,True,1.0,1.222904023170381,True,2000-01-01T00:04:58,100,100,100,True,True,1.7881393432617188e-07,True
+castle,0.4,performance_experiment_castle/matrix_4,0.4,True,1.0,1.3512410399378056,True,2000-01-01T00:05:05,100,100,100,True,True,1.7881393432617188e-07,True
+castle,0.9,performance_experiment_castle/matrix_5,0.9,True,1.0,1.6137392391303365,True,2000-01-01T00:05:11,100,100,100,True,True,1.7881393432617188e-07,True
+windmill,0.008,performance_experiment_windmill/matrix_1,0.008,True,1.0,1.0184571003963085,True,2000-01-01T00:05:14,100,100,100,True,True,1.7881393432617188e-07,True
+windmill,0.04,performance_experiment_windmill/matrix_2,0.04,True,1.0,1.114585059804667,True,2000-01-01T00:05:19,100,100,100,True,True,1.7881393432617188e-07,True
+windmill,0.12,performance_experiment_windmill/matrix_3,0.12,True,1.0,1.2361164123155368,True,2000-01-01T00:05:27,100,100,100,True,True,1.7881393432617188e-07,True
+windmill,0.4,performance_experiment_windmill/matrix_4,0.4,True,1.0,1.3544615258107178,True,2000-01-01T00:05:39,100,100,100,True,True,1.7881393432617188e-07,True
+windmill,0.9,performance_experiment_windmill/matrix_5,0.9,True,1.0,1.7565607792684983,True,2000-01-01T00:05:47,100,100,100,True,True,1.7881393432617188e-07,True
+waterfall,0.008,performance_experiment_waterfall/matrix_1,0.008,True,1.0,1.0115441345866039,True,2000-01-01T00:05:51,100,100,100,True,True,1.1920928955078125e-07,True
+waterfall,0.04,performance_experiment_waterfall/matrix_2,0.04,True,1.0,1.0620719379532326,True,2000-01-01T00:05:57,100,100,100,True,True,1.1920928955078125e-07,True
+waterfall,0.12,performance_experiment_waterfall/matrix_3,0.12,True,1.0,1.1943055387768713,True,2000-01-01T00:06:01,100,100,100,True,True,1.1920928955078125e-07,True
+waterfall,0.4,performance_experiment_waterfall/matrix_4,0.4,True,1.0,1.456873858382346,True,2000-01-01T00:06:08,100,100,100,True,True,1.1920928955078125e-07,True
+waterfall,0.9,performance_experiment_waterfall/matrix_6,0.9,True,1.0,1.9258917021360575,True,2000-01-01T00:06:19,100,100,100,True,True,1.1920928955078125e-07,True
+mountain,0.008,performance_experiment_mountain/matrix_1,0.008,True,1.0,1.0149439558662747,True,2000-01-01T00:06:26,100,98,98,False,True,1.1920928955078125e-07,True
+mountain,0.04,performance_experiment_mountain/matrix_2,0.04,True,1.0,1.0697356813084473,True,2000-01-01T00:06:36,100,98,98,False,True,1.1920928955078125e-07,True
+mountain,0.12,performance_experiment_mountain/matrix_3,0.12,True,1.0,1.206415344978906,True,2000-01-01T00:06:42,100,98,98,False,True,1.1920928955078125e-07,True
+mountain,0.4,performance_experiment_mountain/matrix_4,0.4,True,1.0,1.3964303676930108,True,2000-01-01T00:06:51,100,98,98,False,True,1.1920928955078125e-07,True
+mountain,0.9,performance_experiment_mountain/matrix_8,0.9,True,1.0,1.9256709298630612,True,2000-01-01T00:07:16,100,98,98,False,True,1.1920928955078125e-07,True
+beach,0.008,performance_experiment_beach/matrix_1,0.008,True,1.0,1.033460075370344,True,2000-01-01T00:07:25,100,100,100,True,True,1.1920928955078125e-07,True
+beach,0.04,performance_experiment_beach/matrix_2,0.04,True,1.0,1.0884703498858865,True,2000-01-01T00:07:29,100,100,100,True,True,1.1920928955078125e-07,True
+beach,0.12,performance_experiment_beach/matrix_3,0.12,True,1.0,1.1739645938584127,True,2000-01-01T00:07:33,100,100,100,True,True,1.1920928955078125e-07,True
+beach,0.4,performance_experiment_beach/matrix_4,0.4,True,1.0,1.3379862201050778,True,2000-01-01T00:07:36,100,100,100,True,True,1.1920928955078125e-07,True
+beach,0.9,performance_experiment_beach/matrix_7,0.9,True,1.0,2.413219802762259,True,2000-01-01T00:07:47,100,100,100,True,True,1.1920928955078125e-07,True
+forest,0.008,performance_experiment_forest/matrix_1,0.008,True,1.0,1.0206257831391274,True,2000-01-01T00:07:53,100,100,100,True,True,1.7881393432617188e-07,True
+forest,0.04,performance_experiment_forest/matrix_2,0.04,True,1.0,1.087813930097988,True,2000-01-01T00:07:58,100,100,100,True,True,1.7881393432617188e-07,True
+forest,0.12,performance_experiment_forest/matrix_4,0.12,True,1.0,1.1827414846474122,True,2000-01-01T00:08:08,100,100,100,True,True,1.7881393432617188e-07,True
+forest,0.4,performance_experiment_forest/matrix_5,0.4,True,1.0,1.3814148638515076,True,2000-01-01T00:08:19,100,100,100,True,True,1.7881393432617188e-07,True
+forest,0.9,performance_experiment_forest/matrix_6,0.9,True,1.0,1.7946384309873396,True,2000-01-01T00:08:23,100,100,100,True,True,1.7881393432617188e-07,True
+sunflower,0.008,performance_experiment_sunflower/matrix_1,0.008,True,1.0,1.0196916383422479,True,2000-01-01T00:08:36,100,100,100,True,True,1.1920928955078125e-07,True
+sunflower,0.04,performance_experiment_sunflower/matrix_2,0.04,True,1.0,1.0663301988019134,True,2000-01-01T00:08:43,100,100,100,True,True,1.1920928955078125e-07,True
+sunflower,0.12,performance_experiment_sunflower/matrix_3,0.12,True,1.0,1.172493871995137,True,2000-01-01T00:08:47,100,100,100,True,True,1.1920928955078125e-07,True
+sunflower,0.4,performance_experiment_sunflower/matrix_4,0.4,True,1.0,1.4478927150596537,True,2000-01-01T00:08:53,100,100,100,True,True,1.1920928955078125e-07,True
+sunflower,0.9,performance_experiment_sunflower/matrix_5,0.9,True,1.0,1.6370111251026513,True,2000-01-01T00:09:00,100,100,100,True,True,1.1920928955078125e-07,True
+apple,0.008,performance_experiment_apple/matrix_1,0.008,True,1.0,1.0144702290939926,True,2000-01-01T00:09:04,100,100,100,True,True,1.1920928955078125e-07,True
+apple,0.04,performance_experiment_apple/matrix_2,0.04,True,1.0,1.155829790954966,True,2000-01-01T00:09:08,100,100,100,True,True,1.1920928955078125e-07,True
+apple,0.12,performance_experiment_apple/matrix_3,0.12,True,1.0,1.290623894952234,True,2000-01-01T00:09:14,100,100,100,True,True,1.1920928955078125e-07,True
+apple,0.4,performance_experiment_apple/matrix_6,0.4,True,1.0,1.4669834535625863,True,2000-01-01T00:36:13,100,100,100,True,True,1.1920928955078125e-07,True
+apple,0.9,performance_experiment_apple/matrix_5,0.9,True,1.0,1.4922047426225349,True,2000-01-01T00:09:31,100,100,100,True,True,1.1920928955078125e-07,True
+guitar,0.008,performance_experiment_guitar/matrix_1,0.008,True,1.0,1.0336733307439587,True,2000-01-01T00:09:42,100,100,100,True,True,1.7881393432617188e-07,True
+guitar,0.04,performance_experiment_guitar/matrix_2,0.04,True,1.0,1.1063609198961548,True,2000-01-01T00:09:53,100,100,100,True,True,1.7881393432617188e-07,True
+guitar,0.12,performance_experiment_guitar/matrix_3,0.12,True,1.0,1.178546079932912,True,2000-01-01T00:09:56,100,100,100,True,True,1.7881393432617188e-07,True
+guitar,0.4,performance_experiment_guitar/matrix_4,0.4,True,1.0,1.3805404930635907,True,2000-01-01T00:10:04,100,100,100,True,True,1.7881393432617188e-07,True
+guitar,0.9,performance_experiment_guitar/matrix_5,0.9,True,1.0,1.5113208449795716,True,2000-01-01T00:10:11,100,100,100,True,True,1.7881393432617188e-07,True
+camera,0.008,performance_experiment_camera/matrix_1,0.008,True,1.0,1.016297493612197,True,2000-01-01T00:10:20,100,100,100,True,True,1.1920928955078125e-07,True
+camera,0.04,performance_experiment_camera/matrix_2,0.04,True,1.0,1.0620042937379612,True,2000-01-01T00:10:31,100,100,100,True,True,1.1920928955078125e-07,True
+camera,0.12,performance_experiment_camera/matrix_3,0.12,True,1.0,1.2514927414855774,True,2000-01-01T00:10:37,100,100,100,True,True,1.1920928955078125e-07,True
+camera,0.4,performance_experiment_camera/matrix_4,0.4,True,1.0,1.4778149614309235,True,2000-01-01T00:10:42,100,100,100,True,True,1.1920928955078125e-07,True
+camera,0.9,performance_experiment_camera/matrix_6,0.9,True,1.0,1.604428164165827,True,2000-01-01T00:11:04,100,100,100,True,True,1.1920928955078125e-07,True
+coffee cup,0.008,performance_experiment_coffee_cup/matrix_1,0.008,True,1.0,1.0126347271159228,True,2000-01-01T00:11:40,100,100,100,True,True,1.1920928955078125e-07,True
+coffee cup,0.04,performance_experiment_coffee_cup/matrix_2,0.04,True,1.0,1.0684299910310866,True,2000-01-01T00:11:45,100,100,100,True,True,1.1920928955078125e-07,True
+coffee cup,0.12,performance_experiment_coffee_cup/matrix_3,0.12,True,1.0,1.1508831739266179,True,2000-01-01T00:11:49,100,100,100,True,True,1.1920928955078125e-07,True
+coffee cup,0.4,performance_experiment_coffee_cup/matrix_4,0.4,True,1.0,1.3247058252652435,True,2000-01-01T00:11:53,100,100,100,True,True,1.1920928955078125e-07,True
+coffee cup,0.9,performance_experiment_coffee_cup/matrix_6,0.9,True,1.0,1.6112480757287897,True,2000-01-01T00:12:01,100,100,100,True,True,1.1920928955078125e-07,True
+red car,0.008,performance_experiment_red_car/matrix_1,0.008,True,1.0,1.006646891625108,True,2000-01-01T00:12:07,100,100,100,True,True,1.1920928955078125e-07,True
+red car,0.04,performance_experiment_red_car/matrix_2,0.04,True,1.0,1.0569824573363318,True,2000-01-01T00:12:12,100,100,100,True,True,1.1920928955078125e-07,True
+red car,0.12,performance_experiment_red_car/matrix_3,0.12,True,1.0,1.1660816297059406,True,2000-01-01T00:12:19,100,100,100,True,True,1.1920928955078125e-07,True
+red car,0.4,performance_experiment_red_car/matrix_7,0.4,True,1.0,1.2934585207359166,True,2000-01-01T00:12:42,100,100,100,True,True,1.1920928955078125e-07,True
+red car,0.9,performance_experiment_red_car/matrix_8,0.9,True,1.0,1.5403883437323131,True,2000-01-01T00:12:46,100,100,100,True,True,1.1920928955078125e-07,True
+dog playing in snow,0.008,performance_experiment_dog_playing_in_snow/matrix_1,0.008,True,1.0,1.0223829246593918,True,2000-01-01T00:12:53,100,100,100,True,True,1.1920928955078125e-07,True
+dog playing in snow,0.04,performance_experiment_dog_playing_in_snow/matrix_2,0.04,True,1.0,1.085607848124202,True,2000-01-01T00:13:01,100,100,100,True,True,1.1920928955078125e-07,True
+dog playing in snow,0.12,performance_experiment_dog_playing_in_snow/matrix_3,0.12,True,1.0,1.162947928801732,True,2000-01-01T00:13:06,100,100,100,True,True,1.1920928955078125e-07,True
+dog playing in snow,0.4,performance_experiment_dog_playing_in_snow/matrix_6,0.4,True,1.0,1.5332856698733834,True,2000-01-01T00:13:20,100,100,100,True,True,1.1920928955078125e-07,True
+dog playing in snow,0.9,performance_experiment_dog_playing_in_snow/matrix_7,0.9,True,1.0,1.6256341590160583,True,2000-01-01T00:13:24,100,100,100,True,True,1.1920928955078125e-07,True
+cat on a windowsill,0.008,performance_experiment_cat_on_a_windowsill/matrix_1,0.008,True,1.0,1.0177708122512816,True,2000-01-01T00:13:29,100,100,100,True,True,1.1920928955078125e-07,True
+cat on a windowsill,0.04,performance_experiment_cat_on_a_windowsill/matrix_2,0.04,True,1.0,1.0644958583848183,True,2000-01-01T00:13:33,100,100,100,True,True,1.1920928955078125e-07,True
+cat on a windowsill,0.12,performance_experiment_cat_on_a_windowsill/matrix_3,0.12,True,1.0,1.139205330543179,True,2000-01-01T00:13:37,100,100,100,True,True,1.1920928955078125e-07,True
+cat on a windowsill,0.4,performance_experiment_cat_on_a_windowsill/matrix_4,0.4,True,1.0,1.2980800233921317,True,2000-01-01T00:13:41,100,100,100,True,True,1.1920928955078125e-07,True
+cat on a windowsill,0.9,performance_experiment_cat_on_a_windowsill/matrix_5,0.9,True,1.0,1.5942672902078017,True,2000-01-01T00:13:45,100,100,100,True,True,1.1920928955078125e-07,True
+cyclist on a forest trail,0.008,performance_experiment_cyclist_on_a_forest_trail/matrix_1,0.008,True,1.0,1.0111166369602185,True,2000-01-01T00:13:49,100,100,100,True,True,1.1920928955078125e-07,True
+cyclist on a forest trail,0.04,performance_experiment_cyclist_on_a_forest_trail/matrix_2,0.04,True,1.0,1.052038727456255,True,2000-01-01T00:13:53,100,100,100,True,True,1.1920928955078125e-07,True
+cyclist on a forest trail,0.12,performance_experiment_cyclist_on_a_forest_trail/matrix_3,0.12,True,1.0,1.1751804018161431,True,2000-01-01T00:13:56,100,100,100,True,True,1.1920928955078125e-07,True
+cyclist on a forest trail,0.4,performance_experiment_cyclist_on_a_forest_trail/matrix_4,0.4,True,1.0,1.3900237798579402,True,2000-01-01T00:14:03,100,100,100,True,True,1.1920928955078125e-07,True
+cyclist on a forest trail,0.9,performance_experiment_cyclist_on_a_forest_trail/matrix_8,0.9,True,1.0,2.005850787157515,True,2000-01-01T00:14:25,100,100,100,True,True,1.1920928955078125e-07,True
+airplane taking off,0.008,performance_experiment_airplane_taking_off/matrix_1,0.008,True,1.0,1.0126477592719942,True,2000-01-01T00:14:39,100,100,100,True,True,1.1920928955078125e-07,True
+airplane taking off,0.04,performance_experiment_airplane_taking_off/matrix_2,0.04,True,1.0,1.0537775689534432,True,2000-01-01T00:14:46,100,100,100,True,True,1.1920928955078125e-07,True
+airplane taking off,0.12,performance_experiment_airplane_taking_off/matrix_3,0.12,True,1.0,1.2014758076836822,True,2000-01-01T00:14:51,100,100,100,True,True,1.1920928955078125e-07,True
+airplane taking off,0.4,performance_experiment_airplane_taking_off/matrix_4,0.4,True,1.0,1.4440650647726416,True,2000-01-01T00:15:01,100,100,100,True,True,1.1920928955078125e-07,True
+airplane taking off,0.9,performance_experiment_airplane_taking_off/matrix_5,0.9,True,1.0,1.8445969579699018,True,2000-01-01T00:15:05,100,100,100,True,True,1.1920928955078125e-07,True
+sailboat in a harbor,0.008,performance_experiment_sailboat_in_a_harbor/matrix_1,0.008,True,1.0,1.0226334422469971,True,2000-01-01T00:15:09,100,100,100,True,True,2.384185791015625e-07,True
+sailboat in a harbor,0.04,performance_experiment_sailboat_in_a_harbor/matrix_2,0.04,True,1.0,1.096395779207555,True,2000-01-01T00:15:22,100,100,100,True,True,2.384185791015625e-07,True
+sailboat in a harbor,0.12,performance_experiment_sailboat_in_a_harbor/matrix_3,0.12,True,1.0,1.201363355374247,True,2000-01-01T00:15:25,100,100,100,True,True,2.384185791015625e-07,True
+sailboat in a harbor,0.4,performance_experiment_sailboat_in_a_harbor/matrix_5,0.4,True,1.0,1.585837915830835,True,2000-01-01T00:15:41,100,100,100,True,True,2.384185791015625e-07,True
+sailboat in a harbor,0.9,performance_experiment_sailboat_in_a_harbor/matrix_6,0.9,True,1.0,1.8938764902755691,True,2000-01-01T00:15:46,100,100,100,True,True,2.384185791015625e-07,True
+stone bridge over a river,0.008,performance_experiment_stone_bridge_over_a_river/matrix_1,0.008,True,1.0,1.0224298037744177,True,2000-01-01T00:15:53,100,100,100,True,True,1.1920928955078125e-07,True
+stone bridge over a river,0.04,performance_experiment_stone_bridge_over_a_river/matrix_2,0.04,True,1.0,1.0948175333047434,True,2000-01-01T00:16:00,100,100,100,True,True,1.1920928955078125e-07,True
+stone bridge over a river,0.12,performance_experiment_stone_bridge_over_a_river/matrix_3,0.12,True,1.0,1.1549062073142493,True,2000-01-01T00:16:05,100,100,100,True,True,1.1920928955078125e-07,True
+stone bridge over a river,0.4,performance_experiment_stone_bridge_over_a_river/matrix_4,0.4,True,1.0,1.3882788096446277,True,2000-01-01T00:16:09,100,100,100,True,True,1.1920928955078125e-07,True
+stone bridge over a river,0.9,performance_experiment_stone_bridge_over_a_river/matrix_7,0.9,True,1.0,2.617112024835625,True,2000-01-01T00:16:18,100,100,100,True,True,1.1920928955078125e-07,True
+lighthouse on a rocky coast,0.008,performance_experiment_lighthouse_on_a_rocky_coast/matrix_1,0.008,True,1.0,1.016888009903431,True,2000-01-01T00:16:30,100,100,100,True,True,1.1920928955078125e-07,True
+lighthouse on a rocky coast,0.04,performance_experiment_lighthouse_on_a_rocky_coast/matrix_2,0.04,True,1.0,1.105740840323424,True,2000-01-01T00:16:34,100,100,100,True,True,1.1920928955078125e-07,True
+lighthouse on a rocky coast,0.12,performance_experiment_lighthouse_on_a_rocky_coast/matrix_3,0.12,True,1.0,1.199628124360015,True,2000-01-01T00:16:40,100,100,100,True,True,1.1920928955078125e-07,True
+lighthouse on a rocky coast,0.4,performance_experiment_lighthouse_on_a_rocky_coast/matrix_4,0.4,True,1.0,1.3058564579636003,True,2000-01-01T00:16:48,100,100,100,True,True,1.1920928955078125e-07,True
+lighthouse on a rocky coast,0.9,performance_experiment_lighthouse_on_a_rocky_coast/matrix_5,0.9,True,1.0,1.450997918526864,True,2000-01-01T00:16:54,100,100,100,True,True,1.1920928955078125e-07,True
+waterfall in a forest,0.008,performance_experiment_waterfall_in_a_forest/matrix_1,0.008,True,1.0,1.0174296766148527,True,2000-01-01T00:17:05,100,100,100,True,True,1.1920928955078125e-07,True
+waterfall in a forest,0.04,performance_experiment_waterfall_in_a_forest/matrix_2,0.04,True,1.0,1.0975391256311313,True,2000-01-01T00:17:08,100,100,100,True,True,1.1920928955078125e-07,True
+waterfall in a forest,0.12,performance_experiment_waterfall_in_a_forest/matrix_3,0.12,True,1.0,1.1594696261402573,True,2000-01-01T00:17:22,100,100,100,True,True,1.1920928955078125e-07,True
+waterfall in a forest,0.4,performance_experiment_waterfall_in_a_forest/matrix_4,0.4,True,1.0,1.3740566644839245,True,2000-01-01T00:17:28,100,100,100,True,True,1.1920928955078125e-07,True
+waterfall in a forest,0.9,performance_experiment_waterfall_in_a_forest/matrix_5,0.9,True,1.0,1.6214013164028067,True,2000-01-01T00:17:35,100,100,100,True,True,1.1920928955078125e-07,True
+snowy mountain peak,0.008,performance_experiment_snowy_mountain_peak/matrix_1,0.008,True,1.0,1.0101872942477976,True,2000-01-01T00:17:44,100,100,100,True,True,2.384185791015625e-07,True
+snowy mountain peak,0.04,performance_experiment_snowy_mountain_peak/matrix_2,0.04,True,1.0,1.0542900169801774,True,2000-01-01T00:17:50,100,100,100,True,True,2.384185791015625e-07,True
+snowy mountain peak,0.12,performance_experiment_snowy_mountain_peak/matrix_3,0.12,True,1.0,1.2251104074036872,True,2000-01-01T00:17:58,100,100,100,True,True,2.384185791015625e-07,True
+snowy mountain peak,0.4,performance_experiment_snowy_mountain_peak/matrix_4,0.4,True,1.0,1.3561482455032516,True,2000-01-01T00:18:04,100,100,100,True,True,2.384185791015625e-07,True
+snowy mountain peak,0.9,performance_experiment_snowy_mountain_peak/matrix_6,0.9,True,1.0,1.5963318265990234,True,2000-01-01T00:18:18,100,100,100,True,True,2.384185791015625e-07,True
+chef preparing pasta,0.008,performance_experiment_chef_preparing_pasta/matrix_1,0.008,True,1.0,1.0135786889602925,True,2000-01-01T00:18:28,100,100,100,True,True,1.1920928955078125e-07,True
+chef preparing pasta,0.04,performance_experiment_chef_preparing_pasta/matrix_2,0.04,True,1.0,1.054771948593958,True,2000-01-01T00:18:31,100,100,100,True,True,1.1920928955078125e-07,True
+chef preparing pasta,0.12,performance_experiment_chef_preparing_pasta/matrix_3,0.12,True,1.0,1.1291976945988393,True,2000-01-01T00:18:34,100,100,100,True,True,1.1920928955078125e-07,True
+chef preparing pasta,0.4,performance_experiment_chef_preparing_pasta/matrix_4,0.4,True,1.0,1.4634290946717825,True,2000-01-01T00:18:37,100,100,100,True,True,1.1920928955078125e-07,True
+chef preparing pasta,0.9,performance_experiment_chef_preparing_pasta/matrix_5,0.9,True,1.0,1.7895514915305297,True,2000-01-01T00:18:42,100,100,100,True,True,1.1920928955078125e-07,True
+runner crossing a finish line,0.008,performance_experiment_runner_crossing_a_finish_line/matrix_1,0.008,True,1.0,1.0163071363197167,True,2000-01-01T00:18:45,100,100,100,True,True,1.7881393432617188e-07,True
+runner crossing a finish line,0.04,performance_experiment_runner_crossing_a_finish_line/matrix_2,0.04,True,1.0,1.0564073511238505,True,2000-01-01T00:18:48,100,100,100,True,True,1.7881393432617188e-07,True
+runner crossing a finish line,0.12,performance_experiment_runner_crossing_a_finish_line/matrix_3,0.12,True,1.0,1.2083178211721688,True,2000-01-01T00:18:51,100,100,100,True,True,1.7881393432617188e-07,True
+runner crossing a finish line,0.4,performance_experiment_runner_crossing_a_finish_line/matrix_4,0.4,True,1.0,1.3493962323222979,True,2000-01-01T00:18:56,100,100,100,True,True,1.7881393432617188e-07,True
+runner crossing a finish line,0.9,performance_experiment_runner_crossing_a_finish_line/matrix_5,0.9,True,1.0,1.845589195741975,True,2000-01-01T00:18:59,100,100,100,True,True,1.7881393432617188e-07,True
+person reading on a train,0.008,performance_experiment_person_reading_on_a_train/matrix_1,0.008,True,1.0,1.0169513302095694,True,2000-01-01T00:19:02,100,100,100,True,True,1.1920928955078125e-07,True
+person reading on a train,0.04,performance_experiment_person_reading_on_a_train/matrix_2,0.04,True,1.0,1.0831152308707301,True,2000-01-01T00:19:05,100,100,100,True,True,1.1920928955078125e-07,True
+person reading on a train,0.12,performance_experiment_person_reading_on_a_train/matrix_3,0.12,True,1.0,1.1564411030890973,True,2000-01-01T00:19:08,100,100,100,True,True,1.1920928955078125e-07,True
+person reading on a train,0.4,performance_experiment_person_reading_on_a_train/matrix_4,0.4,True,1.0,1.4923626689575995,True,2000-01-01T00:19:11,100,100,100,True,True,1.1920928955078125e-07,True
+person reading on a train,0.9,performance_experiment_person_reading_on_a_train/matrix_8,0.9,True,1.0,2.569842411879646,True,2000-01-01T00:19:26,100,100,100,True,True,1.1920928955078125e-07,True
+beach volleyball,0.008,performance_experiment_beach_volleyball/matrix_1,0.008,True,1.0,1.0183868433630243,True,2000-01-01T00:19:32,100,100,100,True,True,1.1920928955078125e-07,True
+beach volleyball,0.04,performance_experiment_beach_volleyball/matrix_2,0.04,True,1.0,1.0805110925679762,True,2000-01-01T00:19:36,100,100,100,True,True,1.1920928955078125e-07,True
+beach volleyball,0.12,performance_experiment_beach_volleyball/matrix_3,0.12,True,1.0,1.172231811656683,True,2000-01-01T00:19:41,100,100,100,True,True,1.1920928955078125e-07,True
+beach volleyball,0.4,performance_experiment_beach_volleyball/matrix_4,0.4,True,1.0,1.3265245070910032,True,2000-01-01T00:19:47,100,100,100,True,True,1.1920928955078125e-07,True
+beach volleyball,0.9,performance_experiment_beach_volleyball/matrix_6,0.9,True,1.0,1.9888394514603094,True,2000-01-01T00:19:53,100,100,100,True,True,1.1920928955078125e-07,True
+farmer harvesting wheat,0.008,performance_experiment_farmer_harvesting_wheat/matrix_1,0.008,True,1.0,1.017877259432917,True,2000-01-01T00:19:56,100,100,100,True,True,1.1920928955078125e-07,True
+farmer harvesting wheat,0.04,performance_experiment_farmer_harvesting_wheat/matrix_2,0.04,True,1.0,1.0730211083207282,True,2000-01-01T00:20:01,100,100,100,True,True,1.1920928955078125e-07,True
+farmer harvesting wheat,0.12,performance_experiment_farmer_harvesting_wheat/matrix_3,0.12,True,1.0,1.199159337643736,True,2000-01-01T00:20:04,100,100,100,True,True,1.1920928955078125e-07,True
+farmer harvesting wheat,0.4,performance_experiment_farmer_harvesting_wheat/matrix_4,0.4,True,1.0,1.351429358440697,True,2000-01-01T00:20:16,100,100,100,True,True,1.1920928955078125e-07,True
+farmer harvesting wheat,0.9,performance_experiment_farmer_harvesting_wheat/matrix_5,0.9,True,1.0,1.6180956817110836,True,2000-01-01T00:20:19,100,100,100,True,True,1.1920928955078125e-07,True
+vegetable market stall,0.008,performance_experiment_vegetable_market_stall/matrix_1,0.008,True,1.0,1.0101803286630648,True,2000-01-01T00:20:25,100,100,100,True,True,1.1920928955078125e-07,True
+vegetable market stall,0.04,performance_experiment_vegetable_market_stall/matrix_2,0.04,True,1.0,1.0542504272415083,True,2000-01-01T00:20:33,100,100,100,True,True,1.1920928955078125e-07,True
+vegetable market stall,0.12,performance_experiment_vegetable_market_stall/matrix_3,0.12,True,1.0,1.1608044941114506,True,2000-01-01T00:20:37,100,100,100,True,True,1.1920928955078125e-07,True
+vegetable market stall,0.4,performance_experiment_vegetable_market_stall/matrix_5,0.4,True,1.0,1.3396336127251527,True,2000-01-01T00:20:50,100,100,100,True,True,1.1920928955078125e-07,True
+vegetable market stall,0.9,performance_experiment_vegetable_market_stall/matrix_7,0.9,True,1.0,1.8909153347808767,True,2000-01-01T00:21:04,100,100,100,True,True,1.1920928955078125e-07,True
+scientist using a microscope,0.008,performance_experiment_scientist_using_a_microscope/matrix_1,0.008,True,1.0,1.0170896300598018,True,2000-01-01T00:21:12,100,100,100,True,True,1.7881393432617188e-07,True
+scientist using a microscope,0.04,performance_experiment_scientist_using_a_microscope/matrix_2,0.04,True,1.0,1.0852049600302698,True,2000-01-01T00:24:08,100,100,100,True,True,1.7881393432617188e-07,True
+scientist using a microscope,0.12,performance_experiment_scientist_using_a_microscope/matrix_3,0.12,True,1.0,1.1510645007239082,True,2000-01-01T00:24:12,100,100,100,True,True,1.7881393432617188e-07,True
+scientist using a microscope,0.4,performance_experiment_scientist_using_a_microscope/matrix_4,0.4,True,1.0,1.3019757562344165,True,2000-01-01T00:24:17,100,100,100,True,True,1.7881393432617188e-07,True
+scientist using a microscope,0.9,performance_experiment_scientist_using_a_microscope/matrix_5,0.9,True,1.0,1.555161320649607,True,2000-01-01T00:24:21,100,100,100,True,True,1.7881393432617188e-07,True
+potter shaping clay,0.008,performance_experiment_potter_shaping_clay/matrix_1,0.008,True,1.0,1.01686225962639,True,2000-01-01T00:24:26,100,100,100,True,True,1.1920928955078125e-07,True
+potter shaping clay,0.04,performance_experiment_potter_shaping_clay/matrix_3,0.04,True,1.0,1.0601521717604572,True,2000-01-01T00:24:32,100,100,100,True,True,1.1920928955078125e-07,True
+potter shaping clay,0.12,performance_experiment_potter_shaping_clay/matrix_4,0.12,True,1.0,1.2324843344063459,True,2000-01-01T00:24:35,100,100,100,True,True,1.1920928955078125e-07,True
+potter shaping clay,0.4,performance_experiment_potter_shaping_clay/matrix_5,0.4,True,1.0,1.4869819338135843,True,2000-01-01T00:24:42,100,100,100,True,True,1.1920928955078125e-07,True
+potter shaping clay,0.9,performance_experiment_potter_shaping_clay/matrix_6,0.9,True,1.0,1.572867532321445,True,2000-01-01T00:24:48,100,100,100,True,True,1.1920928955078125e-07,True
+rain on a city street,0.008,performance_experiment_rain_on_a_city_street/matrix_9,0.008,True,1.0,1.0129701770784627,True,2000-01-01T00:36:43,100,100,100,True,True,1.1920928955078125e-07,True
+rain on a city street,0.04,performance_experiment_rain_on_a_city_street/matrix_1,0.008,False,1.0,1.0117998562619341,True,2000-01-01T00:25:09,100,100,100,True,True,1.1920928955078125e-07,True
+rain on a city street,0.12,performance_experiment_rain_on_a_city_street/matrix_3,0.12,True,1.0,1.1547174009388885,True,2000-01-01T00:25:33,100,100,100,True,True,1.1920928955078125e-07,True
+rain on a city street,0.4,performance_experiment_rain_on_a_city_street/matrix_6,0.4,True,1.0,1.369721074577618,True,2000-01-01T00:26:08,100,100,100,True,True,1.1920928955078125e-07,True
+rain on a city street,0.9,performance_experiment_rain_on_a_city_street/matrix_8,0.9,True,1.0,1.6705220314365796,True,2000-01-01T00:26:25,100,100,100,True,True,1.1920928955078125e-07,True
+minimalist room,0.008,performance_experiment_minimalist_room/matrix_6,0.008,True,1.0,1.022215718295694,True,2000-01-01T00:36:40,100,100,100,True,True,1.1920928955078125e-07,True
+minimalist room,0.04,performance_experiment_minimalist_room/matrix_2,0.04,True,1.0,1.072793037031522,True,2000-01-01T00:26:37,100,100,100,True,True,1.1920928955078125e-07,True
+minimalist room,0.12,performance_experiment_minimalist_room/matrix_3,0.12,True,1.0,1.1110814897886878,True,2000-01-01T00:26:42,100,100,100,True,True,1.1920928955078125e-07,True
+minimalist room,0.4,performance_experiment_minimalist_room/matrix_4,0.4,True,1.0,1.2002769228017562,True,2000-01-01T00:26:47,100,100,100,True,True,1.1920928955078125e-07,True
+minimalist room,0.9,performance_experiment_minimalist_room/matrix_5,0.9,True,1.0,1.6634094479189743,True,2000-01-01T00:26:50,100,100,100,True,True,1.1920928955078125e-07,True
+rustic kitchen,0.008,performance_experiment_rustic_kitchen/matrix_1,0.008,True,1.0,1.0214019834013244,True,2000-01-01T00:26:53,100,100,100,True,True,1.1920928955078125e-07,True
+rustic kitchen,0.04,performance_experiment_rustic_kitchen/matrix_2,0.04,True,1.0,1.0713849725059146,True,2000-01-01T00:26:56,100,100,100,True,True,1.1920928955078125e-07,True
+rustic kitchen,0.12,performance_experiment_rustic_kitchen/matrix_3,0.12,True,1.0,1.2168971130497126,True,2000-01-01T00:26:59,100,100,100,True,True,1.1920928955078125e-07,True
+rustic kitchen,0.4,performance_experiment_rustic_kitchen/matrix_4,0.4,True,1.0,1.3271789049836475,True,2000-01-01T00:27:04,100,100,100,True,True,1.1920928955078125e-07,True
+rustic kitchen,0.9,performance_experiment_rustic_kitchen/matrix_6,0.9,True,1.0,1.6229139795191212,True,2000-01-01T00:27:10,100,100,100,True,True,1.1920928955078125e-07,True
+elegant restaurant,0.008,performance_experiment_elegant_restaurant/matrix_1,0.008,True,1.0,1.0143054331433816,True,2000-01-01T00:27:13,100,100,100,True,True,1.1920928955078125e-07,True
+elegant restaurant,0.04,performance_experiment_elegant_restaurant/matrix_10,0.04,True,1.0,1.0847158980397782,True,2000-01-01T00:36:03,100,100,100,True,True,1.1920928955078125e-07,True
+elegant restaurant,0.12,performance_experiment_elegant_restaurant/matrix_3,0.12,True,1.0,1.3036306312525605,True,2000-01-01T00:27:21,100,100,100,True,True,1.1920928955078125e-07,True
+elegant restaurant,0.4,performance_experiment_elegant_restaurant/matrix_4,0.4,True,1.0,1.369486868031405,True,2000-01-01T00:27:26,100,100,100,True,True,1.1920928955078125e-07,True
+elegant restaurant,0.9,performance_experiment_elegant_restaurant/matrix_9,0.9,True,1.0,1.781650099968931,True,2000-01-01T00:27:43,100,100,100,True,True,1.1920928955078125e-07,True
+modern architecture,0.008,performance_experiment_modern_architecture/matrix_1,0.008,True,1.0,1.0127314981969853,True,2000-01-01T00:27:46,100,100,100,True,True,1.1920928955078125e-07,True
+modern architecture,0.04,performance_experiment_modern_architecture/matrix_2,0.04,True,1.0,1.1145726064211794,True,2000-01-01T00:27:49,100,100,100,True,True,1.1920928955078125e-07,True
+modern architecture,0.12,performance_experiment_modern_architecture/matrix_3,0.12,True,1.0,1.0947493190835567,True,2000-01-01T00:27:54,100,100,100,True,True,1.1920928955078125e-07,True
+modern architecture,0.4,performance_experiment_modern_architecture/matrix_4,0.4,True,1.0,1.240458169305858,True,2000-01-01T00:27:57,100,100,100,True,True,1.1920928955078125e-07,True
+modern architecture,0.9,performance_experiment_modern_architecture/matrix_5,0.9,True,1.0,1.5468279916477201,True,2000-01-01T00:28:01,100,100,100,True,True,1.1920928955078125e-07,True
+vintage interior,0.008,performance_experiment_vintage_interior/matrix_1,0.008,True,1.0,1.0145222081850815,True,2000-01-01T00:28:06,100,100,100,True,True,1.7881393432617188e-07,True
+vintage interior,0.04,performance_experiment_vintage_interior/matrix_2,0.04,True,1.0,1.1436650966396225,True,2000-01-01T00:28:11,100,100,100,True,True,1.7881393432617188e-07,True
+vintage interior,0.12,performance_experiment_vintage_interior/matrix_3,0.12,True,1.0,1.2305123070900719,True,2000-01-01T00:28:18,100,100,100,True,True,1.7881393432617188e-07,True
+vintage interior,0.4,performance_experiment_vintage_interior/matrix_5,0.4,True,1.0,1.3818879436213465,True,2000-01-01T00:28:33,100,100,100,True,True,1.7881393432617188e-07,True
+vintage interior,0.9,performance_experiment_vintage_interior/matrix_7,0.9,True,1.0,1.5743637926301233,True,2000-01-01T00:28:42,100,100,100,True,True,1.7881393432617188e-07,True
+colorful street,0.008,performance_experiment_colorful_street/matrix_1,0.008,True,1.0,1.0122887657884685,True,2000-01-01T00:28:45,100,100,100,True,True,1.1920928955078125e-07,True
+colorful street,0.04,performance_experiment_colorful_street/matrix_2,0.04,True,1.0,1.0916784998856168,True,2000-01-01T00:28:48,100,100,100,True,True,1.1920928955078125e-07,True
+colorful street,0.12,performance_experiment_colorful_street/matrix_3,0.12,True,1.0,1.172161537899774,True,2000-01-01T00:28:53,100,100,100,True,True,1.1920928955078125e-07,True
+colorful street,0.4,performance_experiment_colorful_street/matrix_6,0.4,True,1.0,1.3762132034481556,True,2000-01-01T00:29:08,100,100,100,True,True,1.1920928955078125e-07,True
+colorful street,0.9,performance_experiment_colorful_street/matrix_9,0.9,True,1.0,1.5160663273180168,True,2000-01-01T00:29:21,100,100,100,True,True,1.1920928955078125e-07,True
+dramatic landscape,0.008,performance_experiment_dramatic_landscape/matrix_6,0.008,True,1.0,1.0188400012996743,True,2000-01-01T00:36:24,100,100,100,True,True,2.384185791015625e-07,True
+dramatic landscape,0.04,performance_experiment_dramatic_landscape/matrix_2,0.04,True,1.0,1.067662827318866,True,2000-01-01T00:29:30,100,100,100,True,True,2.384185791015625e-07,True
+dramatic landscape,0.12,performance_experiment_dramatic_landscape/matrix_3,0.12,True,1.0,1.2158959879373334,True,2000-01-01T00:29:33,100,100,100,True,True,2.384185791015625e-07,True
+dramatic landscape,0.4,performance_experiment_dramatic_landscape/matrix_4,0.4,True,1.0,1.2779329255497127,True,2000-01-01T00:29:38,100,100,100,True,True,2.384185791015625e-07,True
+dramatic landscape,0.9,performance_experiment_dramatic_landscape/matrix_5,0.9,True,1.0,1.6234285005791882,True,2000-01-01T00:29:44,100,100,100,True,True,2.384185791015625e-07,True
+delicate flower,0.008,performance_experiment_delicate_flower/matrix_1,0.008,True,1.0,1.0436962291682055,True,2000-01-01T00:29:47,100,100,100,True,True,1.1920928955078125e-07,True
+delicate flower,0.04,performance_experiment_delicate_flower/matrix_2,0.04,True,1.0,1.1024438155000216,True,2000-01-01T00:29:50,100,100,100,True,True,1.1920928955078125e-07,True
+delicate flower,0.12,performance_experiment_delicate_flower/matrix_3,0.12,True,1.0,1.1332537742822286,True,2000-01-01T00:29:54,100,100,100,True,True,1.1920928955078125e-07,True
+delicate flower,0.4,performance_experiment_delicate_flower/matrix_6,0.4,True,1.0,1.4958261554997196,True,2000-01-01T00:36:21,100,100,100,True,True,1.1920928955078125e-07,True
+delicate flower,0.9,performance_experiment_delicate_flower/matrix_5,0.9,True,1.0,1.5399110011093293,True,2000-01-01T00:30:10,100,100,100,True,True,1.1920928955078125e-07,True
+rugged coastline,0.008,performance_experiment_rugged_coastline/matrix_1,0.008,True,1.0,1.0164143278833861,True,2000-01-01T00:30:20,100,100,100,True,True,1.7881393432617188e-07,True
+rugged coastline,0.04,performance_experiment_rugged_coastline/matrix_2,0.04,True,1.0,1.056274783578236,True,2000-01-01T00:30:27,100,100,100,True,True,1.7881393432617188e-07,True
+rugged coastline,0.12,performance_experiment_rugged_coastline/matrix_3,0.12,True,1.0,1.1347634270379228,True,2000-01-01T00:30:32,100,100,100,True,True,1.7881393432617188e-07,True
+rugged coastline,0.4,performance_experiment_rugged_coastline/matrix_4,0.4,True,1.0,1.3373638111702737,True,2000-01-01T00:30:37,100,100,100,True,True,1.7881393432617188e-07,True
+rugged coastline,0.9,performance_experiment_rugged_coastline/matrix_6,0.9,True,1.0,1.5538901501232258,True,2000-01-01T00:30:46,100,100,100,True,True,1.7881393432617188e-07,True
+luxurious hotel,0.008,performance_experiment_luxurious_hotel/matrix_1,0.008,True,1.0,1.016793916184693,True,2000-01-01T00:30:55,100,100,100,True,True,1.1920928955078125e-07,True
+luxurious hotel,0.04,performance_experiment_luxurious_hotel/matrix_2,0.04,True,1.0,1.068016236306849,True,2000-01-01T00:31:22,100,100,100,True,True,1.1920928955078125e-07,True
+luxurious hotel,0.12,performance_experiment_luxurious_hotel/matrix_3,0.12,True,1.0,1.2133342816302526,True,2000-01-01T00:31:25,100,100,100,True,True,1.1920928955078125e-07,True
+luxurious hotel,0.4,performance_experiment_luxurious_hotel/matrix_4,0.4,True,1.0,1.298030658982824,True,2000-01-01T00:31:30,100,100,100,True,True,1.1920928955078125e-07,True
+luxurious hotel,0.9,performance_experiment_luxurious_hotel/matrix_6,0.9,True,1.0,1.6541778144310701,True,2000-01-01T00:31:36,100,100,100,True,True,1.1920928955078125e-07,True
+stylish outfit,0.008,performance_experiment_stylish_outfit/matrix_7,0.008,True,1.0,1.0143662192217298,True,2000-01-01T00:36:46,100,100,100,True,True,1.1920928955078125e-07,True
+stylish outfit,0.04,performance_experiment_stylish_outfit/matrix_2,0.04,True,1.0,1.0729735944544878,True,2000-01-01T00:31:50,100,100,100,True,True,1.1920928955078125e-07,True
+stylish outfit,0.12,performance_experiment_stylish_outfit/matrix_3,0.12,True,1.0,1.2767064833378947,True,2000-01-01T00:31:54,100,100,100,True,True,1.1920928955078125e-07,True
+stylish outfit,0.4,performance_experiment_stylish_outfit/matrix_4,0.4,True,1.0,1.425999149692122,True,2000-01-01T00:32:03,100,100,100,True,True,1.1920928955078125e-07,True
+stylish outfit,0.9,performance_experiment_stylish_outfit/matrix_6,0.9,True,1.0,1.6715887379909933,True,2000-01-01T00:32:15,100,100,100,True,True,1.1920928955078125e-07,True
+beautiful garden,0.008,performance_experiment_beautiful_garden/matrix_6,0.008,True,1.0,1.0144550079629542,True,2000-01-01T00:36:18,100,100,100,True,True,1.1920928955078125e-07,True
+beautiful garden,0.04,performance_experiment_beautiful_garden/matrix_2,0.04,True,1.0,1.0773927850315774,True,2000-01-01T00:32:26,100,100,100,True,True,1.1920928955078125e-07,True
+beautiful garden,0.12,performance_experiment_beautiful_garden/matrix_3,0.12,True,1.0,1.211133591816586,True,2000-01-01T00:32:32,100,100,100,True,True,1.1920928955078125e-07,True
+beautiful garden,0.4,performance_experiment_beautiful_garden/matrix_4,0.4,True,1.0,1.5134833092355606,True,2000-01-01T00:32:39,100,100,100,True,True,1.1920928955078125e-07,True
+beautiful garden,0.9,performance_experiment_beautiful_garden/matrix_5,0.9,True,1.0,1.9777737134515947,True,2000-01-01T00:32:47,100,100,100,True,True,1.1920928955078125e-07,True
+striking portrait,0.008,performance_experiment_striking_portrait/matrix_1,0.008,True,1.0,1.0145071569949917,True,2000-01-01T00:32:53,100,100,100,True,True,1.1920928955078125e-07,True
+striking portrait,0.04,performance_experiment_striking_portrait/matrix_2,0.04,True,1.0,1.0523178028485882,True,2000-01-01T00:32:57,100,100,100,True,True,1.1920928955078125e-07,True
+striking portrait,0.12,performance_experiment_striking_portrait/matrix_5,0.12,True,1.0928160842461658,1.1782056390594078,False,2000-01-01T00:33:09,100,,,,,,
+striking portrait,0.4,performance_experiment_striking_portrait/matrix_6,0.4,True,1.0,1.292653268616429,True,2000-01-01T00:33:12,100,100,100,True,True,1.1920928955078125e-07,True
+striking portrait,0.9,performance_experiment_striking_portrait/matrix_14,0.9,True,1.0,1.2527175361322307,True,2000-01-01T00:33:40,100,100,100,True,True,1.1920928955078125e-07,True
+graceful movement,0.008,performance_experiment_graceful_movement/matrix_6,0.008,True,1.0,1.0148703648695852,True,2000-01-01T00:36:32,100,100,100,True,True,1.1920928955078125e-07,True
+graceful movement,0.04,performance_experiment_graceful_movement/matrix_2,0.04,True,1.0,1.066281769199899,True,2000-01-01T00:33:49,100,100,100,True,True,1.1920928955078125e-07,True
+graceful movement,0.12,performance_experiment_graceful_movement/matrix_7,0.12,True,1.0,1.18270474764515,True,2000-01-01T00:36:35,100,100,100,True,True,1.1920928955078125e-07,True
+graceful movement,0.4,performance_experiment_graceful_movement/matrix_4,0.4,True,1.0,1.3555382181187312,True,2000-01-01T00:34:00,100,100,100,True,True,1.1920928955078125e-07,True
+graceful movement,0.9,performance_experiment_graceful_movement/matrix_5,0.9,True,1.0,1.9524704594048647,True,2000-01-01T00:34:03,100,100,100,True,True,1.1920928955078125e-07,True
+weathered wood,0.008,performance_experiment_weathered_wood/matrix_6,0.008,True,1.0,1.0105961350790342,True,2000-01-01T00:36:49,100,100,100,True,True,1.7881393432617188e-07,True
+weathered wood,0.04,performance_experiment_weathered_wood/matrix_1,0.008,False,1.0,1.060537194262414,True,2000-01-01T00:34:07,100,100,100,True,True,1.7881393432617188e-07,True
+weathered wood,0.12,performance_experiment_weathered_wood/matrix_3,0.12,True,1.0,1.20403036525764,True,2000-01-01T00:34:18,100,100,100,True,True,1.7881393432617188e-07,True
+weathered wood,0.4,performance_experiment_weathered_wood/matrix_4,0.4,True,1.0,1.3677548273117635,True,2000-01-01T00:34:23,100,100,100,True,True,1.7881393432617188e-07,True
+weathered wood,0.9,performance_experiment_weathered_wood/matrix_5,0.9,True,1.0,1.5227386995159533,True,2000-01-01T00:34:31,100,100,100,True,True,1.7881393432617188e-07,True
+geometric architecture,0.008,performance_experiment_geometric_architecture_57325798/matrix_1,0.008,True,1.0,1.0301413445820742,True,2000-01-01T00:34:39,100,100,100,True,True,1.7881393432617188e-07,True
+geometric architecture,0.04,performance_experiment_geometric_architecture_57325798/matrix_2,0.04,True,1.0,1.093697136720556,True,2000-01-01T00:34:44,100,100,100,True,True,1.7881393432617188e-07,True
+geometric architecture,0.12,performance_experiment_geometric_architecture_57325798/matrix_3,0.12,True,1.0,1.1192362195161643,True,2000-01-01T00:34:56,100,100,100,True,True,1.7881393432617188e-07,True
+geometric architecture,0.4,performance_experiment_geometric_architecture_57325798/matrix_5,0.4,True,1.0,1.2776347524326142,True,2000-01-01T00:35:07,100,100,100,True,True,1.7881393432617188e-07,True
+geometric architecture,0.9,performance_experiment_geometric_architecture_57325798/matrix_7,0.9,True,1.0,1.5949452369054329,True,2000-01-01T00:35:17,100,100,100,True,True,1.7881393432617188e-07,True
+dreamy forest,0.008,performance_experiment_dreamy_forest_ba710e10/matrix_1,0.008,True,1.0,1.0037864917989054,True,2000-01-01T00:35:24,100,100,100,True,True,1.1920928955078125e-07,True
+dreamy forest,0.04,performance_experiment_dreamy_forest_ba710e10/matrix_8,0.04,True,1.0,1.066733588144859,True,2000-01-01T00:36:27,100,100,100,True,True,1.1920928955078125e-07,True
+dreamy forest,0.12,performance_experiment_dreamy_forest_ba710e10/matrix_7,0.12,True,1.0,1.198675284374008,True,2000-01-01T00:36:06,100,100,100,True,True,1.1920928955078125e-07,True
+dreamy forest,0.4,performance_experiment_dreamy_forest_ba710e10/matrix_4,0.4,True,1.0,1.59896111891402,True,2000-01-01T00:35:50,100,100,100,True,True,1.1920928955078125e-07,True
+dreamy forest,0.9,performance_experiment_dreamy_forest_ba710e10/matrix_6,0.9,True,1.0,1.4216990727506127,True,2000-01-01T00:36:00,100,100,100,True,True,1.1920928955078125e-07,True
+warm lighting,0.008,performance_experiment_warm_lighting/matrix_1,0.008,True,1.0,1.0374962334900149,True,2000-01-01T00:34:59,100,100,100,True,True,1.7881393432617188e-07,True
+warm lighting,0.04,performance_experiment_warm_lighting/matrix_2,0.04,True,1.0,1.0876145028077655,True,2000-01-01T00:35:10,100,100,100,True,True,1.7881393432617188e-07,True
+warm lighting,0.12,performance_experiment_warm_lighting/matrix_3,0.12,True,1.0,1.1190144015019565,True,2000-01-01T00:35:19,100,100,100,True,True,1.7881393432617188e-07,True
+warm lighting,0.4,performance_experiment_warm_lighting/matrix_4,0.4,True,1.0,1.3541316088336162,True,2000-01-01T00:35:23,100,100,100,True,True,1.7881393432617188e-07,True
+warm lighting,0.9,performance_experiment_warm_lighting/matrix_5,0.9,True,1.0,17.793402661405565,True,2000-01-01T00:35:32,100,100,100,True,True,1.7881393432617188e-07,True
+soft colors,0.008,performance_experiment_soft_colors/matrix_1,0.008,True,1.0,1.0143241768447435,True,2000-01-01T00:34:24,100,100,100,True,True,1.7881393432617188e-07,True
+soft colors,0.04,performance_experiment_soft_colors/matrix_2,0.04,True,1.0,1.0393719729833517,True,2000-01-01T00:34:33,100,100,100,True,True,1.7881393432617188e-07,True
+soft colors,0.12,performance_experiment_soft_colors/matrix_3,0.12,True,1.0,1.0647125940259987,True,2000-01-01T00:34:38,100,100,100,True,True,1.7881393432617188e-07,True
+soft colors,0.4,performance_experiment_soft_colors/matrix_4,0.4,True,1.0,1.2834044205844488,True,2000-01-01T00:34:45,100,100,100,True,True,1.7881393432617188e-07,True
+soft colors,0.9,performance_experiment_soft_colors/matrix_5,0.9,True,1.0,1.378297574252,True,2000-01-01T00:34:52,100,100,100,True,True,1.7881393432617188e-07,True
+cozy place,0.008,performance_experiment_cozy_place/matrix_1,0.008,True,1.0,1.0316568715163354,True,2000-01-01T00:32:27,100,100,100,True,True,1.1920928955078125e-07,True
+cozy place,0.04,performance_experiment_cozy_place/matrix_2,0.04,True,1.0,1.0766486826214787,True,2000-01-01T00:32:43,100,100,100,True,True,1.1920928955078125e-07,True
+cozy place,0.12,performance_experiment_cozy_place/matrix_3,0.12,True,1.0,1.1230102202045271,True,2000-01-01T00:32:49,100,100,100,True,True,1.1920928955078125e-07,True
+cozy place,0.4,performance_experiment_cozy_place/matrix_4,0.4,True,1.0,1.1730055445853518,True,2000-01-01T00:32:56,100,100,100,True,True,1.1920928955078125e-07,True
+cozy place,0.9,performance_experiment_cozy_place/matrix_5,0.9,True,1.0,1.6111367982572067,True,2000-01-01T00:33:05,100,100,100,True,True,1.1920928955078125e-07,True
+peaceful morning,0.008,performance_experiment_peaceful_morning/matrix_2,0.008,True,1.0,1.0151862456495027,True,2000-01-01T00:31:45,100,100,100,True,True,1.7881393432617188e-07,True
+peaceful morning,0.04,performance_experiment_peaceful_morning/matrix_3,0.04,True,1.0,1.0621862867839535,True,2000-01-01T00:31:53,100,100,100,True,True,1.7881393432617188e-07,True
+peaceful morning,0.12,performance_experiment_peaceful_morning/matrix_4,0.12,True,1.0,1.0899425345756446,True,2000-01-01T00:32:01,100,100,100,True,True,1.7881393432617188e-07,True
+peaceful morning,0.4,performance_experiment_peaceful_morning/matrix_5,0.4,True,1.0,1.2229215334697847,True,2000-01-01T00:32:09,100,100,100,True,True,1.7881393432617188e-07,True
+peaceful morning,0.9,performance_experiment_peaceful_morning/matrix_6,0.9,True,1.0,1.42244451931033,True,2000-01-01T00:32:18,100,100,100,True,True,1.7881393432617188e-07,True
+romantic evening,0.008,performance_experiment_romantic_evening/matrix_1,0.008,True,1.0,1.0166520207888188,True,2000-01-01T00:31:07,100,100,100,True,True,1.7881393432617188e-07,True
+romantic evening,0.04,performance_experiment_romantic_evening/matrix_2,0.04,True,1.0,1.0722255096830577,True,2000-01-01T00:31:10,100,100,100,True,True,1.7881393432617188e-07,True
+romantic evening,0.12,performance_experiment_romantic_evening/matrix_3,0.12,True,1.0,1.107605114635177,True,2000-01-01T00:31:13,100,100,100,True,True,1.7881393432617188e-07,True
+romantic evening,0.4,performance_experiment_romantic_evening/matrix_4,0.4,True,1.0,1.277760720445304,True,2000-01-01T00:31:16,100,100,100,True,True,1.7881393432617188e-07,True
+romantic evening,0.9,performance_experiment_romantic_evening/matrix_5,0.9,True,1.0,1.5544083320355189,True,2000-01-01T00:31:19,100,100,100,True,True,1.7881393432617188e-07,True
+festive atmosphere,0.008,performance_experiment_festive_atmosphere/matrix_1,0.008,True,1.0,1.0695524881423664,True,2000-01-01T00:30:15,100,100,100,True,True,1.7881393432617188e-07,True
+festive atmosphere,0.04,performance_experiment_festive_atmosphere/matrix_2,0.04,True,1.0,1.1507018481565865,True,2000-01-01T00:30:40,100,100,100,True,True,1.7881393432617188e-07,True
+festive atmosphere,0.12,performance_experiment_festive_atmosphere/matrix_3,0.12,True,1.0,1.223224421111443,True,2000-01-01T00:30:51,100,100,100,True,True,1.7881393432617188e-07,True
+festive atmosphere,0.4,performance_experiment_festive_atmosphere/matrix_4,0.4,True,1.0,1.7109871332015787,True,2000-01-01T00:30:59,100,100,100,True,True,1.7881393432617188e-07,True
+festive atmosphere,0.9,performance_experiment_festive_atmosphere/matrix_5,0.9,True,1.0,1.535133350847962,True,2000-01-01T00:31:04,100,100,100,True,True,1.7881393432617188e-07,True
+mysterious path,0.008,performance_experiment_mysterious_path/matrix_1,0.008,True,1.0,1.0180549467068127,True,2000-01-01T00:28:00,100,100,100,True,True,1.1920928955078125e-07,True
+mysterious path,0.04,performance_experiment_mysterious_path/matrix_2,0.04,True,1.0,1.0785196459404358,True,2000-01-01T00:28:09,100,100,100,True,True,1.1920928955078125e-07,True
+mysterious path,0.12,performance_experiment_mysterious_path/matrix_3,0.12,True,1.0,1.1460715002652977,True,2000-01-01T00:28:19,100,100,100,True,True,1.1920928955078125e-07,True
+mysterious path,0.4,performance_experiment_mysterious_path/matrix_7,0.4,True,1.0,1.3609315354681861,True,2000-01-01T00:29:57,100,100,100,True,True,1.1920928955078125e-07,True
+mysterious path,0.9,performance_experiment_mysterious_path/matrix_8,0.9,True,1.0,1.5829028064827237,True,2000-01-01T00:30:02,100,100,100,True,True,1.1920928955078125e-07,True
+joyful celebration,0.008,performance_experiment_joyful_celebration/matrix_1,0.008,True,1.0,1.0159246109968068,True,2000-01-01T00:25:40,100,100,100,True,True,1.1920928955078125e-07,True
+joyful celebration,0.04,performance_experiment_joyful_celebration/matrix_2,0.04,True,1.0,1.0739382998740798,True,2000-01-01T00:25:52,100,100,100,True,True,1.1920928955078125e-07,True
+joyful celebration,0.12,performance_experiment_joyful_celebration/matrix_3,0.12,True,1.0,1.0898725249572505,True,2000-01-01T00:26:02,100,100,100,True,True,1.1920928955078125e-07,True
+joyful celebration,0.4,performance_experiment_joyful_celebration/matrix_4,0.4,True,1.0,1.210689055516017,True,2000-01-01T00:26:19,100,100,100,True,True,1.1920928955078125e-07,True
+joyful celebration,0.9,performance_experiment_joyful_celebration/matrix_5,0.9,True,1.0,1.6906342369958975,True,2000-01-01T00:26:28,100,100,100,True,True,1.1920928955078125e-07,True
+melancholy day,0.008,performance_experiment_melancholy_day/matrix_1,0.008,True,1.0,1.0149070977751473,True,2000-01-01T00:24:53,100,100,100,True,True,1.1920928955078125e-07,True
+melancholy day,0.04,performance_experiment_melancholy_day/matrix_2,0.04,True,1.0,1.0623644986190774,True,2000-01-01T00:24:56,100,100,100,True,True,1.1920928955078125e-07,True
+melancholy day,0.12,performance_experiment_melancholy_day/matrix_3,0.12,True,1.0,1.1729465890292723,True,2000-01-01T00:25:01,100,100,100,True,True,1.1920928955078125e-07,True
+melancholy day,0.4,performance_experiment_melancholy_day/matrix_4,0.4,True,1.0,1.158534631015288,True,2000-01-01T00:25:12,100,100,100,True,True,1.1920928955078125e-07,True
+melancholy day,0.9,performance_experiment_melancholy_day/matrix_5,0.9,True,1.0,1.531501013864794,True,2000-01-01T00:25:26,100,100,100,True,True,1.1920928955078125e-07,True
+bustling city,0.008,performance_experiment_bustling_city/matrix_1,0.008,True,1.0,1.0170483646689106,True,2000-01-01T00:21:39,100,100,100,True,True,1.7881393432617188e-07,True
+bustling city,0.04,performance_experiment_bustling_city/matrix_2,0.04,True,1.0,1.0833533176344323,True,2000-01-01T00:21:42,100,100,100,True,True,1.7881393432617188e-07,True
+bustling city,0.12,performance_experiment_bustling_city/matrix_3,0.12,True,1.0,1.2232157130380916,True,2000-01-01T00:21:45,100,100,100,True,True,1.7881393432617188e-07,True
+bustling city,0.4,performance_experiment_bustling_city/matrix_4,0.4,True,1.0,1.3743525876902591,True,2000-01-01T00:21:50,100,100,100,True,True,1.7881393432617188e-07,True
+bustling city,0.9,performance_experiment_bustling_city/matrix_5,0.9,True,1.0,1.6671136546466927,True,2000-01-01T00:21:55,100,100,100,True,True,1.7881393432617188e-07,True
+welcoming home,0.008,performance_experiment_welcoming_home/matrix_1,0.008,True,1.0,1.0156587657786849,True,2000-01-01T00:21:25,100,100,100,True,True,1.7881393432617188e-07,True
+welcoming home,0.04,performance_experiment_welcoming_home/matrix_2,0.04,True,1.0,1.0722398124922916,True,2000-01-01T00:21:28,100,100,100,True,True,1.7881393432617188e-07,True
+welcoming home,0.12,performance_experiment_welcoming_home/matrix_3,0.12,True,1.0,1.1765111690500483,True,2000-01-01T00:21:31,100,100,100,True,True,1.7881393432617188e-07,True
+welcoming home,0.4,performance_experiment_welcoming_home/matrix_4,0.4,True,1.0,1.417324608360676,True,2000-01-01T00:21:36,100,100,100,True,True,1.7881393432617188e-07,True
+welcoming home,0.9,performance_experiment_welcoming_home/matrix_6,0.9,True,1.0,2.9695212759040124,True,2000-01-01T00:36:57,100,100,100,True,True,1.7881393432617188e-07,True
+adventurous trip,0.008,performance_experiment_adventurous_trip/matrix_1,0.008,True,1.0,1.0187586022704849,True,2000-01-01T00:20:53,100,100,100,True,True,1.1920928955078125e-07,True
+adventurous trip,0.04,performance_experiment_adventurous_trip/matrix_2,0.04,True,1.0,1.0942066240686577,True,2000-01-01T00:21:00,100,100,100,True,True,1.1920928955078125e-07,True
+adventurous trip,0.12,performance_experiment_adventurous_trip/matrix_3,0.12,True,1.0,1.1573942986847876,True,2000-01-01T00:21:09,100,100,100,True,True,1.1920928955078125e-07,True
+adventurous trip,0.4,performance_experiment_adventurous_trip/matrix_4,0.4,True,1.0,1.6780202256779992,True,2000-01-01T00:21:15,100,100,100,True,True,1.1920928955078125e-07,True
+adventurous trip,0.9,performance_experiment_adventurous_trip/matrix_5,0.9,True,1.0,1.5795634572528292,True,2000-01-01T00:21:22,100,100,100,True,True,1.1920928955078125e-07,True
+dreamy vacation,0.008,performance_experiment_dreamy_vacation/matrix_1,0.008,True,1.0,1.014671483720896,True,2000-01-01T00:20:10,100,100,100,True,True,1.1920928955078125e-07,True
+dreamy vacation,0.04,performance_experiment_dreamy_vacation/matrix_2,0.04,True,1.0,1.0805590430553618,True,2000-01-01T00:20:22,100,100,100,True,True,1.1920928955078125e-07,True
+dreamy vacation,0.12,performance_experiment_dreamy_vacation/matrix_3,0.12,True,1.0,1.1926934064456876,True,2000-01-01T00:20:26,100,100,100,True,True,1.1920928955078125e-07,True
+dreamy vacation,0.4,performance_experiment_dreamy_vacation/matrix_4,0.4,True,1.0,1.4144288235327995,True,2000-01-01T00:20:36,100,100,100,True,True,1.1920928955078125e-07,True
+dreamy vacation,0.9,performance_experiment_dreamy_vacation/matrix_5,0.9,True,1.0,2.249155041703498,True,2000-01-01T00:20:45,100,100,100,True,True,1.1920928955078125e-07,True
+comforting food,0.008,performance_experiment_comforting_food/matrix_1,0.008,True,1.0,1.016524163935628,True,2000-01-01T00:19:18,100,100,100,True,True,1.1920928955078125e-07,True
+comforting food,0.04,performance_experiment_comforting_food/matrix_2,0.04,True,1.0,1.0835393874510681,True,2000-01-01T00:19:29,100,100,100,True,True,1.1920928955078125e-07,True
+comforting food,0.12,performance_experiment_comforting_food/matrix_3,0.12,True,1.0,1.1591296737300723,True,2000-01-01T00:19:35,100,100,100,True,True,1.1920928955078125e-07,True
+comforting food,0.4,performance_experiment_comforting_food/matrix_4,0.4,True,1.0,1.380515243283204,True,2000-01-01T00:19:44,100,100,100,True,True,1.1920928955078125e-07,True
+comforting food,0.9,performance_experiment_comforting_food/matrix_5,0.9,True,1.0,1.6496503300593517,True,2000-01-01T00:20:05,100,100,100,True,True,1.1920928955078125e-07,True
+serene water,0.008,performance_experiment_serene_water/matrix_1,0.008,True,1.0,1.0107344218005403,True,2000-01-01T00:18:03,100,100,100,True,True,1.1920928955078125e-07,True
+serene water,0.04,performance_experiment_serene_water/matrix_2,0.04,True,1.0,1.0574111020254746,True,2000-01-01T00:18:09,100,100,100,True,True,1.1920928955078125e-07,True
+serene water,0.12,performance_experiment_serene_water/matrix_3,0.12,True,1.0,1.225627647521817,True,2000-01-01T00:18:14,100,100,100,True,True,1.1920928955078125e-07,True
+serene water,0.4,performance_experiment_serene_water/matrix_4,0.4,True,1.0,1.4888803868330631,True,2000-01-01T00:18:23,100,100,100,True,True,1.1920928955078125e-07,True
+serene water,0.9,performance_experiment_serene_water/matrix_6,0.9,True,1.0,1.3805856361696411,True,2000-01-01T00:36:54,100,100,100,True,True,1.1920928955078125e-07,True
+dramatic weather,0.008,performance_experiment_dramatic_weather/matrix_1,0.008,True,1.0,1.0152836704567023,True,2000-01-01T00:17:27,100,100,100,True,True,1.1920928955078125e-07,True
+dramatic weather,0.04,performance_experiment_dramatic_weather/matrix_2,0.04,True,1.0,1.052007070999545,True,2000-01-01T00:17:33,100,100,100,True,True,1.1920928955078125e-07,True
+dramatic weather,0.12,performance_experiment_dramatic_weather/matrix_3,0.12,True,1.0,1.2706860278292702,True,2000-01-01T00:17:39,100,100,100,True,True,1.1920928955078125e-07,True
+dramatic weather,0.4,performance_experiment_dramatic_weather/matrix_4,0.4,True,1.0,1.469807211051485,True,2000-01-01T00:17:47,100,100,100,True,True,1.1920928955078125e-07,True
+dramatic weather,0.9,performance_experiment_dramatic_weather/matrix_5,0.9,True,1.0,2.3816767916020645,True,2000-01-01T00:17:55,100,100,100,True,True,1.1920928955078125e-07,True
+intimate gathering,0.008,performance_experiment_intimate_gathering/matrix_1,0.008,True,1.0,1.0342297138797494,True,2000-01-01T00:16:57,100,100,100,True,True,1.1920928955078125e-07,True
+intimate gathering,0.04,performance_experiment_intimate_gathering/matrix_2,0.04,True,1.0,1.0621629293559456,True,2000-01-01T00:17:02,100,100,100,True,True,1.1920928955078125e-07,True
+intimate gathering,0.12,performance_experiment_intimate_gathering/matrix_3,0.12,True,1.0,1.1637022610171281,True,2000-01-01T00:17:11,100,100,100,True,True,1.1920928955078125e-07,True
+intimate gathering,0.4,performance_experiment_intimate_gathering/matrix_4,0.4,True,1.0,1.3463577962146827,True,2000-01-01T00:17:16,100,100,100,True,True,1.1920928955078125e-07,True
+intimate gathering,0.9,performance_experiment_intimate_gathering/matrix_5,0.9,True,1.0,1.567988648267644,True,2000-01-01T00:17:21,100,100,100,True,True,1.1920928955078125e-07,True
+playful moment,0.008,performance_experiment_playful_moment/matrix_1,0.008,True,1.0,1.025589326750216,True,2000-01-01T00:15:49,100,100,100,True,True,1.1920928955078125e-07,True
+playful moment,0.04,performance_experiment_playful_moment/matrix_2,0.04,True,1.0,1.0938912778843186,True,2000-01-01T00:15:56,100,100,100,True,True,1.1920928955078125e-07,True
+playful moment,0.12,performance_experiment_playful_moment/matrix_6,0.12,True,1.0,1.1522372533321872,True,2000-01-01T00:16:26,100,100,100,True,True,1.1920928955078125e-07,True
+playful moment,0.4,performance_experiment_playful_moment/matrix_7,0.4,True,1.0,1.5528775906843424,True,2000-01-01T00:16:43,100,100,100,True,True,1.1920928955078125e-07,True
+playful moment,0.9,performance_experiment_playful_moment/matrix_8,0.9,True,1.0,2.1019818597004467,True,2000-01-01T00:16:49,100,100,100,True,True,1.1920928955078125e-07,True
+resilience,0.008,performance_experiment_resilience/matrix_1,0.008,True,1.0,1.0153688421382896,True,2000-01-01T00:11:19,100,100,100,True,True,1.7881393432617188e-07,True
+resilience,0.04,performance_experiment_resilience/matrix_2,0.04,True,1.0,1.073746765079645,True,2000-01-01T00:11:23,100,100,100,True,True,1.7881393432617188e-07,True
+resilience,0.12,performance_experiment_resilience/matrix_3,0.12,True,1.0,1.1344832889927878,True,2000-01-01T00:11:27,100,100,100,True,True,1.7881393432617188e-07,True
+resilience,0.4,performance_experiment_resilience/matrix_4,0.4,True,1.0,1.4152358766024644,True,2000-01-01T00:11:31,100,100,100,True,True,1.7881393432617188e-07,True
+resilience,0.9,performance_experiment_resilience/matrix_5,0.9,True,1.0,2.703460600720304,True,2000-01-01T00:11:36,100,100,100,True,True,1.7881393432617188e-07,True
+teamwork,0.008,performance_experiment_teamwork/matrix_1,0.008,True,1.0,1.0226643937035615,True,2000-01-01T00:10:46,100,100,100,True,True,1.1920928955078125e-07,True
+teamwork,0.04,performance_experiment_teamwork/matrix_2,0.04,True,1.0,1.0705888766672704,True,2000-01-01T00:10:51,100,100,100,True,True,1.1920928955078125e-07,True
+teamwork,0.12,performance_experiment_teamwork/matrix_3,0.12,True,1.0,1.1472721039971874,True,2000-01-01T00:10:55,100,100,100,True,True,1.1920928955078125e-07,True
+teamwork,0.4,performance_experiment_teamwork/matrix_4,0.4,True,1.0,1.5269671756313952,True,2000-01-01T00:11:09,100,100,100,True,True,1.1920928955078125e-07,True
+teamwork,0.9,performance_experiment_teamwork/matrix_5,0.9,True,1.0,1.6267832128342066,True,2000-01-01T00:11:15,100,100,100,True,True,1.1920928955078125e-07,True
+balance,0.008,performance_experiment_balance/matrix_1,0.008,True,1.0,1.0249863326334707,True,2000-01-01T00:09:59,100,100,100,True,True,1.7881393432617188e-07,True
+balance,0.04,performance_experiment_balance/matrix_2,0.04,True,1.0,1.072333045101441,True,2000-01-01T00:10:03,100,100,100,True,True,1.7881393432617188e-07,True
+balance,0.12,performance_experiment_balance/matrix_3,0.12,True,1.0,1.1606447274492553,True,2000-01-01T00:10:10,100,100,100,True,True,1.7881393432617188e-07,True
+balance,0.4,performance_experiment_balance/matrix_4,0.4,True,1.0,1.6667173891150517,True,2000-01-01T00:10:21,100,100,100,True,True,1.7881393432617188e-07,True
+balance,0.9,performance_experiment_balance/matrix_5,0.9,True,1.0,1.7646486751096608,True,2000-01-01T00:10:32,100,100,100,True,True,1.7881393432617188e-07,True
+curiosity,0.008,performance_experiment_curiosity/matrix_1,0.008,True,1.0,1.0212584343409938,True,2000-01-01T00:09:27,100,100,100,True,True,1.1920928955078125e-07,True
+curiosity,0.04,performance_experiment_curiosity/matrix_2,0.04,True,1.0,1.0667535880362178,True,2000-01-01T00:09:34,100,100,100,True,True,1.1920928955078125e-07,True
+curiosity,0.12,performance_experiment_curiosity/matrix_3,0.12,True,1.0,1.1085051022139811,True,2000-01-01T00:09:39,100,100,100,True,True,1.1920928955078125e-07,True
+curiosity,0.4,performance_experiment_curiosity/matrix_4,0.4,True,1.0,1.285732490935979,True,2000-01-01T00:09:44,100,100,100,True,True,1.1920928955078125e-07,True
+curiosity,0.9,performance_experiment_curiosity/matrix_5,0.9,True,1.0,1.3405068985655728,True,2000-01-01T00:09:50,100,100,100,True,True,1.1920928955078125e-07,True
+simplicity,0.008,performance_experiment_simplicity/matrix_1,0.008,True,1.0,1.0206014129013117,True,2000-01-01T00:08:01,100,100,100,True,True,1.1920928955078125e-07,True
+simplicity,0.04,performance_experiment_simplicity/matrix_2,0.04,True,1.0,1.074616218111364,True,2000-01-01T00:08:09,100,100,100,True,True,1.1920928955078125e-07,True
+simplicity,0.12,performance_experiment_simplicity/matrix_3,0.12,True,1.0,1.1695295563635988,True,2000-01-01T00:08:24,100,100,100,True,True,1.1920928955078125e-07,True
+simplicity,0.4,performance_experiment_simplicity/matrix_4,0.4,True,1.0,1.71656939104398,True,2000-01-01T00:08:32,100,100,100,True,True,1.1920928955078125e-07,True
+simplicity,0.9,performance_experiment_simplicity/matrix_5,0.9,True,1.0,1.71656939104398,True,2000-01-01T00:08:37,100,100,100,True,True,1.1920928955078125e-07,True
+protection,0.008,performance_experiment_protection/matrix_1,0.008,True,1.0,1.0189397162345388,True,2000-01-01T00:05:26,100,100,100,True,True,2.980232238769531e-07,True
+protection,0.04,performance_experiment_protection/matrix_2,0.04,True,1.0,1.0832677900899608,True,2000-01-01T00:05:35,100,100,100,True,True,2.980232238769531e-07,True
+protection,0.12,performance_experiment_protection/matrix_3,0.12,True,1.0,1.1218798368259264,True,2000-01-01T00:06:23,100,100,100,True,True,2.980232238769531e-07,True
+protection,0.4,performance_experiment_protection/matrix_4,0.4,True,1.0,1.394435550265149,True,2000-01-01T00:06:27,100,100,100,True,True,2.980232238769531e-07,True
+protection,0.9,performance_experiment_protection/matrix_5,0.9,True,1.0,3.41561719521225,True,2000-01-01T00:06:34,100,100,100,True,True,2.980232238769531e-07,True
+generosity,0.008,performance_experiment_generosity/matrix_1,0.008,True,1.0,1.0153549510075757,True,2000-01-01T00:03:12,100,100,100,True,True,1.1920928955078125e-07,True
+generosity,0.04,performance_experiment_generosity/matrix_2,0.04,True,1.0,1.0508142222879417,True,2000-01-01T00:03:40,100,100,100,True,True,1.1920928955078125e-07,True
+generosity,0.12,performance_experiment_generosity/matrix_3,0.12,True,1.0,1.1836223209565173,True,2000-01-01T00:03:49,100,100,100,True,True,1.1920928955078125e-07,True
+generosity,0.4,performance_experiment_generosity/matrix_4,0.4,True,1.0,1.58594344647307,True,2000-01-01T00:04:00,100,100,100,True,True,1.1920928955078125e-07,True
+generosity,0.9,performance_experiment_generosity/matrix_5,0.9,True,1.0,2.5824598571071085,True,2000-01-01T00:04:17,100,100,100,True,True,1.1920928955078125e-07,True
+escape,0.008,performance_experiment_escape/matrix_1,0.008,True,1.0,1.025086012573699,True,2000-01-01T00:02:01,100,100,100,True,True,1.1920928955078125e-07,True
+escape,0.04,performance_experiment_escape/matrix_2,0.04,True,1.0,1.075216894807358,True,2000-01-01T00:02:09,100,100,100,True,True,1.1920928955078125e-07,True
+escape,0.12,performance_experiment_escape/matrix_3,0.12,True,1.0,1.1937404094071045,True,2000-01-01T00:02:15,100,100,100,True,True,1.1920928955078125e-07,True
+escape,0.4,performance_experiment_escape/matrix_4,0.4,True,1.0,1.732438071222033,True,2000-01-01T00:02:25,100,100,100,True,True,1.1920928955078125e-07,True
+escape,0.9,performance_experiment_escape/matrix_5,0.9,True,1.0,1.5377134968569222,True,2000-01-01T00:02:49,100,100,100,True,True,1.1920928955078125e-07,True
+new beginning,0.008,performance_experiment_new_beginning/matrix_1,0.008,True,1.0,1.0185186604549856,True,2000-01-01T00:01:27,100,100,100,True,True,1.1920928955078125e-07,True
+new beginning,0.04,performance_experiment_new_beginning/matrix_2,0.04,True,1.0,1.0591794636965703,True,2000-01-01T00:01:31,100,100,100,True,True,1.1920928955078125e-07,True
+new beginning,0.12,performance_experiment_new_beginning/matrix_3,0.12,True,1.0,1.242843340420437,True,2000-01-01T00:01:35,100,100,100,True,True,1.1920928955078125e-07,True
+new beginning,0.4,performance_experiment_new_beginning/matrix_4,0.4,True,1.0,1.3781968987951816,True,2000-01-01T00:01:42,100,100,100,True,True,1.1920928955078125e-07,True
+new beginning,0.9,performance_experiment_new_beginning/matrix_5,0.9,True,1.0,1.6151050561898344,True,2000-01-01T00:01:54,100,100,100,True,True,1.1920928955078125e-07,True

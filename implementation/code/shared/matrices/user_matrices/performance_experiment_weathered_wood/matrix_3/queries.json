@@ -1,0 +1,1583 @@
+[
+  {
+    "query_session_id": "7091f5a9-dd9e-4eb5-a6ab-d4fdaa02b121",
+    "feedback_search_id": null,
+    "timestamp": "2000-01-01T00:34:18",
+    "query_type": "text",
+    "query_text": "weathered wood",
+    "query_image_index": null,
+    "query_ranking_time_ms": 9853.7,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.12,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "scaling_factor": 1.0,
+    "distance_mode": "dot_product",
+    "distance_metric": "cosine",
+    "base_metric": null,
+    "search_pipeline": null,
+    "num_results_total": 100,
+    "num_results_logged": 100,
+    "results": [
+      {
+        "index": 17939471,
+        "image_name": "503/0054303956.jpg",
+        "distance": 0.6944438219070435
+      },
+      {
+        "index": 17826969,
+        "image_name": "501/0054205559.jpg",
+        "distance": 0.6949726343154907
+      },
+      {
+        "index": 17840683,
+        "image_name": "501/0054200888.jpg",
+        "distance": 0.6963727474212646
+      },
+      {
+        "index": 12183658,
+        "image_name": "354/0032469195.jpg",
+        "distance": 0.6977571249008179
+      },
+      {
+        "index": 17990366,
+        "image_name": "504/0054331103.jpg",
+        "distance": 0.6982336044311523
+      },
+      {
+        "index": 17927843,
+        "image_name": "503/0054313962.jpg",
+        "distance": 0.6998176574707031
+      },
+      {
+        "index": 17993703,
+        "image_name": "504/0054368635.jpg",
+        "distance": 0.6999057531356812
+      },
+      {
+        "index": 17898563,
+        "image_name": "502/0054224578.jpg",
+        "distance": 0.7007777690887451
+      },
+      {
+        "index": 8466893,
+        "image_name": "256/0010220680.jpg",
+        "distance": 0.7017080187797546
+      },
+      {
+        "index": 18034352,
+        "image_name": "505/0054381324.jpg",
+        "distance": 0.7017305493354797
+      },
+      {
+        "index": 4444281,
+        "image_name": "153/0005763438.jpg",
+        "distance": 0.701836884021759
+      },
+      {
+        "index": 10680377,
+        "image_name": "308/0012605141.jpg",
+        "distance": 0.7023914456367493
+      },
+      {
+        "index": 15379970,
+        "image_name": "432/0049647718.jpg",
+        "distance": 0.702931821346283
+      },
+      {
+        "index": 17837764,
+        "image_name": "501/0054193339.jpg",
+        "distance": 0.7030816078186035
+      },
+      {
+        "index": 6424158,
+        "image_name": "206/0007959054.jpg",
+        "distance": 0.7035438418388367
+      },
+      {
+        "index": 17887610,
+        "image_name": "502/0054235739.jpg",
+        "distance": 0.7040829658508301
+      },
+      {
+        "index": 17841863,
+        "image_name": "501/0054215315.jpg",
+        "distance": 0.7043769955635071
+      },
+      {
+        "index": 17920875,
+        "image_name": "503/0054305884.jpg",
+        "distance": 0.7044692039489746
+      },
+      {
+        "index": 17827890,
+        "image_name": "501/0054181569.jpg",
+        "distance": 0.7046442031860352
+      },
+      {
+        "index": 14316876,
+        "image_name": "408/0043313143.jpg",
+        "distance": 0.7051341533660889
+      },
+      {
+        "index": 17962929,
+        "image_name": "504/0054355881.jpg",
+        "distance": 0.7052379846572876
+      },
+      {
+        "index": 17911190,
+        "image_name": "502/0054250152.jpg",
+        "distance": 0.7057762742042542
+      },
+      {
+        "index": 17910676,
+        "image_name": "502/0054250818.jpg",
+        "distance": 0.7067831754684448
+      },
+      {
+        "index": 159088,
+        "image_name": "028/0000773427.jpg",
+        "distance": 0.7068264484405518
+      },
+      {
+        "index": 2320742,
+        "image_name": "098/0003386323.jpg",
+        "distance": 0.7068703174591064
+      },
+      {
+        "index": 18044134,
+        "image_name": "505/0054400589.jpg",
+        "distance": 0.7069756984710693
+      },
+      {
+        "index": 10811956,
+        "image_name": "312/0012807254.jpg",
+        "distance": 0.7071096897125244
+      },
+      {
+        "index": 17856800,
+        "image_name": "501/0054186903.jpg",
+        "distance": 0.7072678804397583
+      },
+      {
+        "index": 18052114,
+        "image_name": "505/0054396004.jpg",
+        "distance": 0.7073261141777039
+      },
+      {
+        "index": 17878965,
+        "image_name": "502/0054243535.jpg",
+        "distance": 0.7073801159858704
+      },
+      {
+        "index": 17875210,
+        "image_name": "502/0054228920.jpg",
+        "distance": 0.7077982425689697
+      },
+      {
+        "index": 17974295,
+        "image_name": "504/0054368745.jpg",
+        "distance": 0.7078171372413635
+      },
+      {
+        "index": 1542207,
+        "image_name": "076/0002536844.jpg",
+        "distance": 0.7079721689224243
+      },
+      {
+        "index": 17918976,
+        "image_name": "503/0054313622.jpg",
+        "distance": 0.7080086469650269
+      },
+      {
+        "index": 3442818,
+        "image_name": "128/0004674732.jpg",
+        "distance": 0.7080320119857788
+      },
+      {
+        "index": 1391432,
+        "image_name": "071/0002362543.jpg",
+        "distance": 0.7080632448196411
+      },
+      {
+        "index": 4319137,
+        "image_name": "149/0005562232.jpg",
+        "distance": 0.7081437706947327
+      },
+      {
+        "index": 11069286,
+        "image_name": "319/0013143104.jpg",
+        "distance": 0.7082815766334534
+      },
+      {
+        "index": 17976906,
+        "image_name": "504/0054355624.jpg",
+        "distance": 0.7085788249969482
+      },
+      {
+        "index": 17904661,
+        "image_name": "502/0054244821.jpg",
+        "distance": 0.708722710609436
+      },
+      {
+        "index": 17865724,
+        "image_name": "502/0054237082.jpg",
+        "distance": 0.7090924382209778
+      },
+      {
+        "index": 17723094,
+        "image_name": "498/0053453004.jpg",
+        "distance": 0.7091448307037354
+      },
+      {
+        "index": 17983202,
+        "image_name": "504/0054338662.jpg",
+        "distance": 0.7091935276985168
+      },
+      {
+        "index": 1466072,
+        "image_name": "073/0002420101.jpg",
+        "distance": 0.7093267440795898
+      },
+      {
+        "index": 17899912,
+        "image_name": "502/0054270137.jpg",
+        "distance": 0.7093353271484375
+      },
+      {
+        "index": 17892641,
+        "image_name": "502/0054272330.jpg",
+        "distance": 0.7095054388046265
+      },
+      {
+        "index": 1567515,
+        "image_name": "076/0002532535.jpg",
+        "distance": 0.7095661163330078
+      },
+      {
+        "index": 18043698,
+        "image_name": "505/0054404270.jpg",
+        "distance": 0.7101072072982788
+      },
+      {
+        "index": 15312482,
+        "image_name": "431/0049605607.jpg",
+        "distance": 0.7104039788246155
+      },
+      {
+        "index": 8878674,
+        "image_name": "266/0010667453.jpg",
+        "distance": 0.7105249166488647
+      },
+      {
+        "index": 17745072,
+        "image_name": "499/0054111277.jpg",
+        "distance": 0.7108168005943298
+      },
+      {
+        "index": 17242931,
+        "image_name": "471/0051866257.jpg",
+        "distance": 0.7109508514404297
+      },
+      {
+        "index": 17873744,
+        "image_name": "502/0054220372.jpg",
+        "distance": 0.7109624147415161
+      },
+      {
+        "index": 11022276,
+        "image_name": "318/0013059029.jpg",
+        "distance": 0.7109999656677246
+      },
+      {
+        "index": 17351066,
+        "image_name": "473/0051969617.jpg",
+        "distance": 0.7113333344459534
+      },
+      {
+        "index": 9705893,
+        "image_name": "285/0011545567.jpg",
+        "distance": 0.7113556861877441
+      },
+      {
+        "index": 17989721,
+        "image_name": "504/0054345221.jpg",
+        "distance": 0.7113763093948364
+      },
+      {
+        "index": 16069260,
+        "image_name": "446/0050621760.jpg",
+        "distance": 0.7114124298095703
+      },
+      {
+        "index": 10789540,
+        "image_name": "311/0012761384.jpg",
+        "distance": 0.7114382982254028
+      },
+      {
+        "index": 9085607,
+        "image_name": "272/0010935001.jpg",
+        "distance": 0.7114484310150146
+      },
+      {
+        "index": 17909072,
+        "image_name": "502/0054249393.jpg",
+        "distance": 0.7117466926574707
+      },
+      {
+        "index": 17850674,
+        "image_name": "501/0054194232.jpg",
+        "distance": 0.7117542624473572
+      },
+      {
+        "index": 10426569,
+        "image_name": "302/0012351232.jpg",
+        "distance": 0.7119238376617432
+      },
+      {
+        "index": 10396025,
+        "image_name": "302/0012350399.jpg",
+        "distance": 0.7119238376617432
+      },
+      {
+        "index": 17865739,
+        "image_name": "502/0054269989.jpg",
+        "distance": 0.7119274139404297
+      },
+      {
+        "index": 5069185,
+        "image_name": "167/0006405151.jpg",
+        "distance": 0.7119694948196411
+      },
+      {
+        "index": 2150443,
+        "image_name": "094/0003213400.jpg",
+        "distance": 0.7120292782783508
+      },
+      {
+        "index": 927761,
+        "image_name": "053/0001781867.jpg",
+        "distance": 0.7120381593704224
+      },
+      {
+        "index": 17897793,
+        "image_name": "502/0054238851.jpg",
+        "distance": 0.7122741937637329
+      },
+      {
+        "index": 17859793,
+        "image_name": "501/0054171845.jpg",
+        "distance": 0.7124358415603638
+      },
+      {
+        "index": 17927996,
+        "image_name": "503/0054309828.jpg",
+        "distance": 0.7124825119972229
+      },
+      {
+        "index": 14368692,
+        "image_name": "409/0043286244.jpg",
+        "distance": 0.7127315998077393
+      },
+      {
+        "index": 4546637,
+        "image_name": "155/0005836944.jpg",
+        "distance": 0.7127366065979004
+      },
+      {
+        "index": 17100393,
+        "image_name": "468/0051676883.jpg",
+        "distance": 0.7129899859428406
+      },
+      {
+        "index": 9041139,
+        "image_name": "271/0010869040.jpg",
+        "distance": 0.7130692005157471
+      },
+      {
+        "index": 14356684,
+        "image_name": "409/0043307599.jpg",
+        "distance": 0.7132977247238159
+      },
+      {
+        "index": 17870946,
+        "image_name": "502/0054229088.jpg",
+        "distance": 0.7133023738861084
+      },
+      {
+        "index": 17877368,
+        "image_name": "502/0054258370.jpg",
+        "distance": 0.7133382558822632
+      },
+      {
+        "index": 10074005,
+        "image_name": "294/0012001861.jpg",
+        "distance": 0.7133702039718628
+      },
+      {
+        "index": 16932062,
+        "image_name": "465/0048227762.jpg",
+        "distance": 0.7133755087852478
+      },
+      {
+        "index": 9331500,
+        "image_name": "277/0011156460.jpg",
+        "distance": 0.7135053873062134
+      },
+      {
+        "index": 17190003,
+        "image_name": "470/0051849490.jpg",
+        "distance": 0.7135103940963745
+      },
+      {
+        "index": 17952627,
+        "image_name": "503/0054324310.jpg",
+        "distance": 0.7135459184646606
+      },
+      {
+        "index": 1202565,
+        "image_name": "066/0002155985.jpg",
+        "distance": 0.7135761976242065
+      },
+      {
+        "index": 17918410,
+        "image_name": "503/0054313629.jpg",
+        "distance": 0.7135887145996094
+      },
+      {
+        "index": 17863259,
+        "image_name": "501/0054189309.jpg",
+        "distance": 0.713698148727417
+      },
+      {
+        "index": 17779418,
+        "image_name": "500/0054163201.jpg",
+        "distance": 0.7136989831924438
+      },
+      {
+        "index": 9540259,
+        "image_name": "282/0011395934.jpg",
+        "distance": 0.713797926902771
+      },
+      {
+        "index": 15591343,
+        "image_name": "436/0049885616.jpg",
+        "distance": 0.7138218283653259
+      },
+      {
+        "index": 2034043,
+        "image_name": "091/0003093247.jpg",
+        "distance": 0.7138931751251221
+      },
+      {
+        "index": 4250203,
+        "image_name": "147/0005537165.jpg",
+        "distance": 0.7140000462532043
+      },
+      {
+        "index": 17943916,
+        "image_name": "503/0054313239.jpg",
+        "distance": 0.7140315771102905
+      },
+      {
+        "index": 17639197,
+        "image_name": "496/0054947639.jpg",
+        "distance": 0.7142093777656555
+      },
+      {
+        "index": 14311874,
+        "image_name": "408/0043249258.jpg",
+        "distance": 0.7143718600273132
+      },
+      {
+        "index": 1375022,
+        "image_name": "071/0002361249.jpg",
+        "distance": 0.7146711349487305
+      },
+      {
+        "index": 4467709,
+        "image_name": "153/0005768924.jpg",
+        "distance": 0.7146738767623901
+      },
+      {
+        "index": 17765816,
+        "image_name": "500/0054162085.jpg",
+        "distance": 0.7148032188415527
+      },
+      {
+        "index": 17865623,
+        "image_name": "502/0054234699.jpg",
+        "distance": 0.7148556709289551
+      },
+      {
+        "index": 16046356,
+        "image_name": "446/0050621842.jpg",
+        "distance": 0.7148683071136475
+      },
+      {
+        "index": 17918538,
+        "image_name": "503/0054296324.jpg",
+        "distance": 0.7151010036468506
+      }
+    ]
+  },
+  {
+    "query_session_id": "7091f5a9-dd9e-4eb5-a6ab-d4fdaa02b121",
+    "feedback_search_id": "89eb0da5-7ab0-4e61-a000-c630578511dc",
+    "timestamp": "2000-01-01T00:34:20",
+    "query_type": "text",
+    "query_text": "weathered wood",
+    "query_image_index": null,
+    "query_ranking_time_ms": 14019.1,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.12,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "scaling_factor": 1.1045629920179647,
+    "distance_mode": "dot_product",
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine",
+    "num_results_total": 100,
+    "num_results_logged": 100,
+    "results": [
+      {
+        "index": 17939471,
+        "image_name": "503/0054303956.jpg",
+        "distance": 1.1471648666731753
+      },
+      {
+        "index": 17826969,
+        "image_name": "501/0054205559.jpg",
+        "distance": 1.1584586805740158
+      },
+      {
+        "index": 17993703,
+        "image_name": "504/0054368635.jpg",
+        "distance": 1.1590574235856868
+      },
+      {
+        "index": 17887610,
+        "image_name": "502/0054235739.jpg",
+        "distance": 1.1601287050533544
+      },
+      {
+        "index": 17918976,
+        "image_name": "503/0054313622.jpg",
+        "distance": 1.1601499358110103
+      },
+      {
+        "index": 17745072,
+        "image_name": "499/0054111277.jpg",
+        "distance": 1.160225764804914
+      },
+      {
+        "index": 17840683,
+        "image_name": "501/0054200888.jpg",
+        "distance": 1.1625768027376218
+      },
+      {
+        "index": 17927843,
+        "image_name": "503/0054313962.jpg",
+        "distance": 1.1653428709799247
+      },
+      {
+        "index": 17983202,
+        "image_name": "504/0054338662.jpg",
+        "distance": 1.1654173859720962
+      },
+      {
+        "index": 17927996,
+        "image_name": "503/0054309828.jpg",
+        "distance": 1.1661711013887404
+      },
+      {
+        "index": 17928149,
+        "image_name": "503/0054301888.jpg",
+        "distance": 1.1675050792274972
+      },
+      {
+        "index": 17878965,
+        "image_name": "502/0054243535.jpg",
+        "distance": 1.1693029972743725
+      },
+      {
+        "index": 18044134,
+        "image_name": "505/0054400589.jpg",
+        "distance": 1.1699576081793588
+      },
+      {
+        "index": 17920875,
+        "image_name": "503/0054305884.jpg",
+        "distance": 1.1704891268428064
+      },
+      {
+        "index": 18052114,
+        "image_name": "505/0054396004.jpg",
+        "distance": 1.1707029922284915
+      },
+      {
+        "index": 17837764,
+        "image_name": "501/0054193339.jpg",
+        "distance": 1.1711751869529774
+      },
+      {
+        "index": 17979148,
+        "image_name": "504/0054327218.jpg",
+        "distance": 1.1713991225716953
+      },
+      {
+        "index": 17990366,
+        "image_name": "504/0054331103.jpg",
+        "distance": 1.1716686838336239
+      },
+      {
+        "index": 17827890,
+        "image_name": "501/0054181569.jpg",
+        "distance": 1.1720423002464264
+      },
+      {
+        "index": 17945804,
+        "image_name": "503/0054307190.jpg",
+        "distance": 1.1724138156642783
+      },
+      {
+        "index": 17863259,
+        "image_name": "501/0054189309.jpg",
+        "distance": 1.1726338457936942
+      },
+      {
+        "index": 17789696,
+        "image_name": "500/0054154582.jpg",
+        "distance": 1.1731075717722348
+      },
+      {
+        "index": 17918410,
+        "image_name": "503/0054313629.jpg",
+        "distance": 1.173122544862992
+      },
+      {
+        "index": 17943916,
+        "image_name": "503/0054313239.jpg",
+        "distance": 1.173192851739155
+      },
+      {
+        "index": 17974295,
+        "image_name": "504/0054368745.jpg",
+        "distance": 1.1738364678545676
+      },
+      {
+        "index": 17898563,
+        "image_name": "502/0054224578.jpg",
+        "distance": 1.174022568097299
+      },
+      {
+        "index": 17911190,
+        "image_name": "502/0054250152.jpg",
+        "distance": 1.1748265977801748
+      },
+      {
+        "index": 17856800,
+        "image_name": "501/0054186903.jpg",
+        "distance": 1.1749624588224497
+      },
+      {
+        "index": 17989721,
+        "image_name": "504/0054345221.jpg",
+        "distance": 1.1758583725694796
+      },
+      {
+        "index": 17926477,
+        "image_name": "503/0054292306.jpg",
+        "distance": 1.1763349711547393
+      },
+      {
+        "index": 17865739,
+        "image_name": "502/0054269989.jpg",
+        "distance": 1.1766606156369497
+      },
+      {
+        "index": 17962929,
+        "image_name": "504/0054355881.jpg",
+        "distance": 1.1767131084334426
+      },
+      {
+        "index": 17928340,
+        "image_name": "503/0054313237.jpg",
+        "distance": 1.1768315842146941
+      },
+      {
+        "index": 17976906,
+        "image_name": "504/0054355624.jpg",
+        "distance": 1.17709552997985
+      },
+      {
+        "index": 17765816,
+        "image_name": "500/0054162085.jpg",
+        "distance": 1.1775546591773156
+      },
+      {
+        "index": 17903663,
+        "image_name": "502/0054223816.jpg",
+        "distance": 1.177982838482926
+      },
+      {
+        "index": 17897793,
+        "image_name": "502/0054238851.jpg",
+        "distance": 1.1784178581054383
+      },
+      {
+        "index": 17859793,
+        "image_name": "501/0054171845.jpg",
+        "distance": 1.1787649617775637
+      },
+      {
+        "index": 17870946,
+        "image_name": "502/0054229088.jpg",
+        "distance": 1.1789696748639107
+      },
+      {
+        "index": 17841863,
+        "image_name": "501/0054215315.jpg",
+        "distance": 1.1793199439205206
+      },
+      {
+        "index": 17952627,
+        "image_name": "503/0054324310.jpg",
+        "distance": 1.1795381717083084
+      },
+      {
+        "index": 17904661,
+        "image_name": "502/0054244821.jpg",
+        "distance": 1.17982940203421
+      },
+      {
+        "index": 8878674,
+        "image_name": "266/0010667453.jpg",
+        "distance": 1.1800613075565995
+      },
+      {
+        "index": 17884526,
+        "image_name": "502/0054222240.jpg",
+        "distance": 1.1807356046411202
+      },
+      {
+        "index": 1391432,
+        "image_name": "071/0002362543.jpg",
+        "distance": 1.181065982363012
+      },
+      {
+        "index": 17877368,
+        "image_name": "502/0054258370.jpg",
+        "distance": 1.1810670792648352
+      },
+      {
+        "index": 17873744,
+        "image_name": "502/0054220372.jpg",
+        "distance": 1.1812239028118963
+      },
+      {
+        "index": 17847089,
+        "image_name": "501/0054207937.jpg",
+        "distance": 1.1812526038121727
+      },
+      {
+        "index": 17965157,
+        "image_name": "504/0054354047.jpg",
+        "distance": 1.1813901228591361
+      },
+      {
+        "index": 17826271,
+        "image_name": "501/0054214990.jpg",
+        "distance": 1.1815556339075766
+      },
+      {
+        "index": 18035551,
+        "image_name": "505/0054397609.jpg",
+        "distance": 1.1823213877948069
+      },
+      {
+        "index": 17910676,
+        "image_name": "502/0054250818.jpg",
+        "distance": 1.1830002444723253
+      },
+      {
+        "index": 17868790,
+        "image_name": "502/0054266523.jpg",
+        "distance": 1.1834014400801276
+      },
+      {
+        "index": 17861383,
+        "image_name": "501/0054209121.jpg",
+        "distance": 1.1835823896499347
+      },
+      {
+        "index": 17996442,
+        "image_name": "504/0054373287.jpg",
+        "distance": 1.1836618999836976
+      },
+      {
+        "index": 18043698,
+        "image_name": "505/0054404270.jpg",
+        "distance": 1.1836666393098718
+      },
+      {
+        "index": 3442818,
+        "image_name": "128/0004674732.jpg",
+        "distance": 1.1837004526786732
+      },
+      {
+        "index": 17881609,
+        "image_name": "502/0054224373.jpg",
+        "distance": 1.184268112626451
+      },
+      {
+        "index": 17661424,
+        "image_name": "496/0054947644.jpg",
+        "distance": 1.1846754392569194
+      },
+      {
+        "index": 15379970,
+        "image_name": "432/0049647718.jpg",
+        "distance": 1.1850310615666326
+      },
+      {
+        "index": 17909072,
+        "image_name": "502/0054249393.jpg",
+        "distance": 1.1852378466700566
+      },
+      {
+        "index": 17875210,
+        "image_name": "502/0054228920.jpg",
+        "distance": 1.1855221227816954
+      },
+      {
+        "index": 17899048,
+        "image_name": "502/0054238512.jpg",
+        "distance": 1.185559206032302
+      },
+      {
+        "index": 17850674,
+        "image_name": "501/0054194232.jpg",
+        "distance": 1.1857598053221943
+      },
+      {
+        "index": 17811395,
+        "image_name": "500/0054130404.jpg",
+        "distance": 1.1859932859909117
+      },
+      {
+        "index": 17898868,
+        "image_name": "502/0054229524.jpg",
+        "distance": 1.186025890521953
+      },
+      {
+        "index": 17899912,
+        "image_name": "502/0054270137.jpg",
+        "distance": 1.1863150660148734
+      },
+      {
+        "index": 17779418,
+        "image_name": "500/0054163201.jpg",
+        "distance": 1.1863283131014812
+      },
+      {
+        "index": 9705893,
+        "image_name": "285/0011545567.jpg",
+        "distance": 1.1866776948448665
+      },
+      {
+        "index": 14316876,
+        "image_name": "408/0043313143.jpg",
+        "distance": 1.1867314263390465
+      },
+      {
+        "index": 10680377,
+        "image_name": "308/0012605141.jpg",
+        "distance": 1.1868237712415832
+      },
+      {
+        "index": 17938852,
+        "image_name": "503/0054306707.jpg",
+        "distance": 1.186825325561487
+      },
+      {
+        "index": 17190003,
+        "image_name": "470/0051849490.jpg",
+        "distance": 1.1871167532524038
+      },
+      {
+        "index": 17943013,
+        "image_name": "503/0054303668.jpg",
+        "distance": 1.1872323550087394
+      },
+      {
+        "index": 4545152,
+        "image_name": "155/0005836943.jpg",
+        "distance": 1.1873140774217585
+      },
+      {
+        "index": 4546637,
+        "image_name": "155/0005836944.jpg",
+        "distance": 1.1873327433571954
+      },
+      {
+        "index": 17975556,
+        "image_name": "504/0054360570.jpg",
+        "distance": 1.187382320091048
+      },
+      {
+        "index": 15312482,
+        "image_name": "431/0049605607.jpg",
+        "distance": 1.1876223694964823
+      },
+      {
+        "index": 17943112,
+        "image_name": "503/0054287503.jpg",
+        "distance": 1.1877820061334596
+      },
+      {
+        "index": 17639197,
+        "image_name": "496/0054947639.jpg",
+        "distance": 1.1879728852836557
+      },
+      {
+        "index": 15772378,
+        "image_name": "440/0050074304.jpg",
+        "distance": 1.1880589665296815
+      },
+      {
+        "index": 17843097,
+        "image_name": "501/0054210450.jpg",
+        "distance": 1.188114584277609
+      },
+      {
+        "index": 17865724,
+        "image_name": "502/0054237082.jpg",
+        "distance": 1.1881435805362042
+      },
+      {
+        "index": 17953355,
+        "image_name": "503/0054307185.jpg",
+        "distance": 1.1881848983003358
+      },
+      {
+        "index": 17946066,
+        "image_name": "503/0054310776.jpg",
+        "distance": 1.1884081706660785
+      },
+      {
+        "index": 2320742,
+        "image_name": "098/0003386323.jpg",
+        "distance": 1.1885331511665833
+      },
+      {
+        "index": 4444281,
+        "image_name": "153/0005763438.jpg",
+        "distance": 1.1889101891033111
+      },
+      {
+        "index": 17909798,
+        "image_name": "502/0054262364.jpg",
+        "distance": 1.1889765661847413
+      },
+      {
+        "index": 17965425,
+        "image_name": "504/0054357931.jpg",
+        "distance": 1.189430918848329
+      },
+      {
+        "index": 17723094,
+        "image_name": "498/0053453004.jpg",
+        "distance": 1.1895479099540218
+      },
+      {
+        "index": 17880477,
+        "image_name": "502/0054244922.jpg",
+        "distance": 1.189775972443412
+      },
+      {
+        "index": 10789540,
+        "image_name": "311/0012761384.jpg",
+        "distance": 1.1900015830735404
+      },
+      {
+        "index": 17936737,
+        "image_name": "503/0054316722.jpg",
+        "distance": 1.1900413307007864
+      },
+      {
+        "index": 17773153,
+        "image_name": "500/0054119856.jpg",
+        "distance": 1.1900551391253218
+      },
+      {
+        "index": 17941942,
+        "image_name": "503/0054295827.jpg",
+        "distance": 1.1900952699015204
+      },
+      {
+        "index": 15591343,
+        "image_name": "436/0049885616.jpg",
+        "distance": 1.190498786936876
+      },
+      {
+        "index": 17959181,
+        "image_name": "503/0054273226.jpg",
+        "distance": 1.1906258209532028
+      },
+      {
+        "index": 1079299,
+        "image_name": "057/0001966330.jpg",
+        "distance": 1.190716072109359
+      },
+      {
+        "index": 2150443,
+        "image_name": "094/0003213400.jpg",
+        "distance": 1.190805269838558
+      },
+      {
+        "index": 17844116,
+        "image_name": "501/0054179367.jpg",
+        "distance": 1.1908172704549354
+      }
+    ]
+  },
+  {
+    "query_session_id": "7091f5a9-dd9e-4eb5-a6ab-d4fdaa02b121",
+    "feedback_search_id": "2106059b-5ac9-4ce9-8d57-06a6b7eed8b3",
+    "timestamp": "2000-01-01T00:34:22",
+    "query_type": "text",
+    "query_text": "weathered wood",
+    "query_image_index": null,
+    "query_ranking_time_ms": 21665.9,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.12,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "scaling_factor": 1.20403036525764,
+    "distance_mode": "dot_product",
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine",
+    "num_results_total": 100,
+    "num_results_logged": 100,
+    "results": [
+      {
+        "index": 17939471,
+        "image_name": "503/0054303956.jpg",
+        "distance": 1.13446594440507
+      },
+      {
+        "index": 17826969,
+        "image_name": "501/0054205559.jpg",
+        "distance": 1.1435881595460013
+      },
+      {
+        "index": 17993703,
+        "image_name": "504/0054368635.jpg",
+        "distance": 1.1516157527837694
+      },
+      {
+        "index": 17745072,
+        "image_name": "499/0054111277.jpg",
+        "distance": 1.1550678786136872
+      },
+      {
+        "index": 17918976,
+        "image_name": "503/0054313622.jpg",
+        "distance": 1.1559179140273288
+      },
+      {
+        "index": 17887610,
+        "image_name": "502/0054235739.jpg",
+        "distance": 1.1600111008838787
+      },
+      {
+        "index": 17945804,
+        "image_name": "503/0054307190.jpg",
+        "distance": 1.1616634462739313
+      },
+      {
+        "index": 17983202,
+        "image_name": "504/0054338662.jpg",
+        "distance": 1.1617975726400709
+      },
+      {
+        "index": 17928149,
+        "image_name": "503/0054301888.jpg",
+        "distance": 1.1623229640216466
+      },
+      {
+        "index": 17863259,
+        "image_name": "501/0054189309.jpg",
+        "distance": 1.1656150171057855
+      },
+      {
+        "index": 17903663,
+        "image_name": "502/0054223816.jpg",
+        "distance": 1.1676867671390574
+      },
+      {
+        "index": 18052114,
+        "image_name": "505/0054396004.jpg",
+        "distance": 1.167700790908887
+      },
+      {
+        "index": 17878965,
+        "image_name": "502/0054243535.jpg",
+        "distance": 1.1692303591852782
+      },
+      {
+        "index": 17927996,
+        "image_name": "503/0054309828.jpg",
+        "distance": 1.1702651352665934
+      },
+      {
+        "index": 17926477,
+        "image_name": "503/0054292306.jpg",
+        "distance": 1.1704931014932307
+      },
+      {
+        "index": 8878674,
+        "image_name": "266/0010667453.jpg",
+        "distance": 1.170964540421631
+      },
+      {
+        "index": 18044134,
+        "image_name": "505/0054400589.jpg",
+        "distance": 1.1716811350491003
+      },
+      {
+        "index": 17943916,
+        "image_name": "503/0054313239.jpg",
+        "distance": 1.1723928335123304
+      },
+      {
+        "index": 17827890,
+        "image_name": "501/0054181569.jpg",
+        "distance": 1.1729486457869829
+      },
+      {
+        "index": 17979148,
+        "image_name": "504/0054327218.jpg",
+        "distance": 1.1731781321468355
+      },
+      {
+        "index": 17918410,
+        "image_name": "503/0054313629.jpg",
+        "distance": 1.1735439981176905
+      },
+      {
+        "index": 1391432,
+        "image_name": "071/0002362543.jpg",
+        "distance": 1.174185239862492
+      },
+      {
+        "index": 3442818,
+        "image_name": "128/0004674732.jpg",
+        "distance": 1.1743360946586385
+      },
+      {
+        "index": 17789696,
+        "image_name": "500/0054154582.jpg",
+        "distance": 1.1744326533211633
+      },
+      {
+        "index": 17990366,
+        "image_name": "504/0054331103.jpg",
+        "distance": 1.176727020481133
+      },
+      {
+        "index": 17840683,
+        "image_name": "501/0054200888.jpg",
+        "distance": 1.1767374116166043
+      },
+      {
+        "index": 17881609,
+        "image_name": "502/0054224373.jpg",
+        "distance": 1.1768443408818963
+      },
+      {
+        "index": 17927843,
+        "image_name": "503/0054313962.jpg",
+        "distance": 1.1770431857700623
+      },
+      {
+        "index": 17898868,
+        "image_name": "502/0054229524.jpg",
+        "distance": 1.1771916405080163
+      },
+      {
+        "index": 14316876,
+        "image_name": "408/0043313143.jpg",
+        "distance": 1.1772229299508075
+      },
+      {
+        "index": 17920875,
+        "image_name": "503/0054305884.jpg",
+        "distance": 1.177235264885411
+      },
+      {
+        "index": 17870946,
+        "image_name": "502/0054229088.jpg",
+        "distance": 1.1777581800886139
+      },
+      {
+        "index": 17974295,
+        "image_name": "504/0054368745.jpg",
+        "distance": 1.1784888517327439
+      },
+      {
+        "index": 17856800,
+        "image_name": "501/0054186903.jpg",
+        "distance": 1.1788443546390097
+      },
+      {
+        "index": 17837764,
+        "image_name": "501/0054193339.jpg",
+        "distance": 1.178889734940583
+      },
+      {
+        "index": 17765816,
+        "image_name": "500/0054162085.jpg",
+        "distance": 1.178935742993254
+      },
+      {
+        "index": 4545152,
+        "image_name": "155/0005836943.jpg",
+        "distance": 1.179242126179068
+      },
+      {
+        "index": 17909072,
+        "image_name": "502/0054249393.jpg",
+        "distance": 1.1793213075172113
+      },
+      {
+        "index": 18035551,
+        "image_name": "505/0054397609.jpg",
+        "distance": 1.179434826003505
+      },
+      {
+        "index": 9705893,
+        "image_name": "285/0011545567.jpg",
+        "distance": 1.179690024293344
+      },
+      {
+        "index": 17898563,
+        "image_name": "502/0054224578.jpg",
+        "distance": 1.1801809548206712
+      },
+      {
+        "index": 4546637,
+        "image_name": "155/0005836944.jpg",
+        "distance": 1.180249056799348
+      },
+      {
+        "index": 17962929,
+        "image_name": "504/0054355881.jpg",
+        "distance": 1.1803200328869312
+      },
+      {
+        "index": 17928340,
+        "image_name": "503/0054313237.jpg",
+        "distance": 1.180331270633219
+      },
+      {
+        "index": 17911190,
+        "image_name": "502/0054250152.jpg",
+        "distance": 1.1803496063997192
+      },
+      {
+        "index": 15772378,
+        "image_name": "440/0050074304.jpg",
+        "distance": 1.1806283568022462
+      },
+      {
+        "index": 17868790,
+        "image_name": "502/0054266523.jpg",
+        "distance": 1.1806472071774883
+      },
+      {
+        "index": 17884526,
+        "image_name": "502/0054222240.jpg",
+        "distance": 1.1808399662785753
+      },
+      {
+        "index": 17873744,
+        "image_name": "502/0054220372.jpg",
+        "distance": 1.1811896069477361
+      },
+      {
+        "index": 17859793,
+        "image_name": "501/0054171845.jpg",
+        "distance": 1.1817336767291622
+      },
+      {
+        "index": 17976906,
+        "image_name": "504/0054355624.jpg",
+        "distance": 1.1817576702677743
+      },
+      {
+        "index": 17965157,
+        "image_name": "504/0054354047.jpg",
+        "distance": 1.1819727830612992
+      },
+      {
+        "index": 17847089,
+        "image_name": "501/0054207937.jpg",
+        "distance": 1.1823565770206501
+      },
+      {
+        "index": 17865739,
+        "image_name": "502/0054269989.jpg",
+        "distance": 1.182359371765369
+      },
+      {
+        "index": 17826271,
+        "image_name": "501/0054214990.jpg",
+        "distance": 1.1826887230828358
+      },
+      {
+        "index": 17661424,
+        "image_name": "496/0054947644.jpg",
+        "distance": 1.1827810515879946
+      },
+      {
+        "index": 14291959,
+        "image_name": "408/0043313134.jpg",
+        "distance": 1.1828520395007633
+      },
+      {
+        "index": 3938617,
+        "image_name": "140/0005186114.jpg",
+        "distance": 1.183684645061445
+      },
+      {
+        "index": 17910676,
+        "image_name": "502/0054250818.jpg",
+        "distance": 1.1837708130703894
+      },
+      {
+        "index": 15312482,
+        "image_name": "431/0049605607.jpg",
+        "distance": 1.1837965233870298
+      },
+      {
+        "index": 15171045,
+        "image_name": "428/0049450270.jpg",
+        "distance": 1.1838019711295085
+      },
+      {
+        "index": 17989721,
+        "image_name": "504/0054345221.jpg",
+        "distance": 1.184051498378353
+      },
+      {
+        "index": 3536440,
+        "image_name": "130/0004745191.jpg",
+        "distance": 1.1841277787382851
+      },
+      {
+        "index": 17897793,
+        "image_name": "502/0054238851.jpg",
+        "distance": 1.1841616599738822
+      },
+      {
+        "index": 2150443,
+        "image_name": "094/0003213400.jpg",
+        "distance": 1.1845000979033642
+      },
+      {
+        "index": 2121284,
+        "image_name": "094/0003213407.jpg",
+        "distance": 1.1845392854149372
+      },
+      {
+        "index": 9143964,
+        "image_name": "273/0010974874.jpg",
+        "distance": 1.184567109788574
+      },
+      {
+        "index": 15379970,
+        "image_name": "432/0049647718.jpg",
+        "distance": 1.1850709665251664
+      },
+      {
+        "index": 2320742,
+        "image_name": "098/0003386323.jpg",
+        "distance": 1.1851422046098243
+      },
+      {
+        "index": 8466893,
+        "image_name": "256/0010220680.jpg",
+        "distance": 1.1851995536993385
+      },
+      {
+        "index": 17904661,
+        "image_name": "502/0054244821.jpg",
+        "distance": 1.185301585105466
+      },
+      {
+        "index": 17190003,
+        "image_name": "470/0051849490.jpg",
+        "distance": 1.1856731407560264
+      },
+      {
+        "index": 10789540,
+        "image_name": "311/0012761384.jpg",
+        "distance": 1.185697656865189
+      },
+      {
+        "index": 6115285,
+        "image_name": "200/0007658272.jpg",
+        "distance": 1.1862926661676663
+      },
+      {
+        "index": 1466072,
+        "image_name": "073/0002420101.jpg",
+        "distance": 1.1863754031262959
+      },
+      {
+        "index": 17639197,
+        "image_name": "496/0054947639.jpg",
+        "distance": 1.186528442958617
+      },
+      {
+        "index": 17899048,
+        "image_name": "502/0054238512.jpg",
+        "distance": 1.1868950032668677
+      },
+      {
+        "index": 10396025,
+        "image_name": "302/0012350399.jpg",
+        "distance": 1.1870111403473254
+      },
+      {
+        "index": 10426569,
+        "image_name": "302/0012351232.jpg",
+        "distance": 1.1870111403473254
+      },
+      {
+        "index": 17773153,
+        "image_name": "500/0054119856.jpg",
+        "distance": 1.187039426073049
+      },
+      {
+        "index": 17877368,
+        "image_name": "502/0054258370.jpg",
+        "distance": 1.1871959725091839
+      },
+      {
+        "index": 14356684,
+        "image_name": "409/0043307599.jpg",
+        "distance": 1.1872337260057313
+      },
+      {
+        "index": 17952627,
+        "image_name": "503/0054324310.jpg",
+        "distance": 1.187290942109348
+      },
+      {
+        "index": 15591343,
+        "image_name": "436/0049885616.jpg",
+        "distance": 1.1875036730171336
+      },
+      {
+        "index": 17943013,
+        "image_name": "503/0054303668.jpg",
+        "distance": 1.1878132066750453
+      },
+      {
+        "index": 17861383,
+        "image_name": "501/0054209121.jpg",
+        "distance": 1.187878225571225
+      },
+      {
+        "index": 16401244,
+        "image_name": "453/0050958136.jpg",
+        "distance": 1.188014724531323
+      },
+      {
+        "index": 14328836,
+        "image_name": "408/0043313126.jpg",
+        "distance": 1.1881337035076274
+      },
+      {
+        "index": 17941942,
+        "image_name": "503/0054295827.jpg",
+        "distance": 1.1881588145715156
+      },
+      {
+        "index": 3442820,
+        "image_name": "128/0004674697.jpg",
+        "distance": 1.1881951076020367
+      },
+      {
+        "index": 14406940,
+        "image_name": "410/0043345437.jpg",
+        "distance": 1.1882765495394996
+      },
+      {
+        "index": 10680377,
+        "image_name": "308/0012605141.jpg",
+        "distance": 1.1882919981119544
+      },
+      {
+        "index": 17723094,
+        "image_name": "498/0053453004.jpg",
+        "distance": 1.18829451608865
+      },
+      {
+        "index": 2128943,
+        "image_name": "094/0003213432.jpg",
+        "distance": 1.188481181811539
+      },
+      {
+        "index": 17811395,
+        "image_name": "500/0054130404.jpg",
+        "distance": 1.188484789079164
+      },
+      {
+        "index": 1782354,
+        "image_name": "083/0002842149.jpg",
+        "distance": 1.1887019718118954
+      },
+      {
+        "index": 17817837,
+        "image_name": "501/0054184488.jpg",
+        "distance": 1.1887208061246828
+      },
+      {
+        "index": 6395782,
+        "image_name": "206/0007978732.jpg",
+        "distance": 1.1890636758981683
+      },
+      {
+        "index": 18467756,
+        "image_name": "521/0070193248.jpg",
+        "distance": 1.1891753065288102
+      },
+      {
+        "index": 6466240,
+        "image_name": "207/0008020956.jpg",
+        "distance": 1.1892041637919153
+      }
+    ]
+  }
+]

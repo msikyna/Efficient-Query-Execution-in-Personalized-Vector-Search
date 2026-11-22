@@ -1,0 +1,84 @@
+[
+  {
+    "timestamp": "2000-01-01T00:27:08",
+    "session_id": "81371473-d3dc-4cee-aad1-c70e1796dc4d",
+    "feedback_search_id": "60aef9a6-9124-441d-8cfb-61bb5eb9fe3a",
+    "query_type": "text",
+    "query_text": "rustic kitchen",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.9,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.0,
+    "scaling_factor_after": 4.3296068251935464,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 700.91,
+      "model_learning_ms": 656.02,
+      "feedback_processing": {
+        "feedback_db_ms": 134.293,
+        "feedback_vector_fetch_ms": 9.55,
+        "scaling_factor_ms": 237.384,
+        "matrix_db_save_ms": 319.684
+      },
+      "total_flow_time_ms": 6464.14,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 6924,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 6924,
+      "num_results_refined_set": 20,
+      "range_r_e": 5.216497,
+      "range_progressive": null,
+      "range_r_m_full": 1.204843,
+      "clip_encode_ms": 911.818,
+      "faiss_knn_ms": 4.706,
+      "faiss_range_ms": 4.387,
+      "reconstruct_ms": 3707.315,
+      "refine_ms": 478.981
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 4804057,
+          "image_name": "161/0006120150.jpg"
+        },
+        {
+          "index": 2743819,
+          "image_name": "110/0003921681.jpg"
+        },
+        {
+          "index": 4584450,
+          "image_name": "156/0005893860.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 14125206,
+          "image_name": "403/0043326739.jpg"
+        },
+        {
+          "index": 10499990,
+          "image_name": "304/0012435783.jpg"
+        },
+        {
+          "index": 5850023,
+          "image_name": "192/0007362866.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 3,
+      "total_negatives_used": 3
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  }
+]

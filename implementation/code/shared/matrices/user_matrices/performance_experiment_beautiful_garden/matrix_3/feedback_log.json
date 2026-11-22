@@ -1,0 +1,166 @@
+[
+  {
+    "timestamp": "2000-01-01T00:32:33",
+    "session_id": "4be4edb3-e6f2-49eb-af1d-caa84a898b2e",
+    "feedback_search_id": "81639c59-7f76-4931-bac6-3bc04d28f844",
+    "query_type": "text",
+    "query_text": "beautiful garden",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.12,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.0,
+    "scaling_factor_after": 1.1417660864704853,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 695.16,
+      "model_learning_ms": 1535.38,
+      "feedback_processing": {
+        "feedback_db_ms": 130.516,
+        "feedback_vector_fetch_ms": 9.548,
+        "scaling_factor_ms": 235.627,
+        "matrix_db_save_ms": 319.469
+      },
+      "total_flow_time_ms": 6955.01,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 6191,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 6191,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.380642,
+      "range_progressive": null,
+      "range_r_m_full": 1.209216,
+      "clip_encode_ms": 906.773,
+      "faiss_knn_ms": 4.349,
+      "faiss_range_ms": 4.06,
+      "reconstruct_ms": 3381.674,
+      "refine_ms": 427.609
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 8779239,
+          "image_name": "264/0010573502.jpg"
+        },
+        {
+          "index": 959173,
+          "image_name": "054/0001852846.jpg"
+        },
+        {
+          "index": 8443780,
+          "image_name": "255/0010171007.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 609516,
+          "image_name": "039/0001230259.jpg"
+        },
+        {
+          "index": 16111459,
+          "image_name": "447/0050648403.jpg"
+        },
+        {
+          "index": 17810232,
+          "image_name": "500/0054151500.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 3,
+      "total_negatives_used": 3
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  },
+  {
+    "timestamp": "2000-01-01T00:32:36",
+    "session_id": "4be4edb3-e6f2-49eb-af1d-caa84a898b2e",
+    "feedback_search_id": "e03027b5-e1bf-45ba-866b-2c79c3072022",
+    "query_type": "text",
+    "query_text": "beautiful garden",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.12,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.1417660864704853,
+    "scaling_factor_after": 1.211133591816586,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 565.86,
+      "model_learning_ms": 1851.66,
+      "feedback_processing": {
+        "feedback_db_ms": 114.462,
+        "feedback_vector_fetch_ms": 9.674,
+        "scaling_factor_ms": 235.669,
+        "matrix_db_save_ms": 206.054
+      },
+      "total_flow_time_ms": 7033.76,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 6191,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 6191,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.464522,
+      "range_progressive": null,
+      "range_r_m_full": 1.209216,
+      "clip_encode_ms": 865.611,
+      "faiss_knn_ms": 4.671,
+      "faiss_range_ms": 4.21,
+      "reconstruct_ms": 3315.349,
+      "refine_ms": 426.399
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 13777464,
+          "image_name": "396/0039788099.jpg"
+        },
+        {
+          "index": 13804334,
+          "image_name": "397/0039722352.jpg"
+        },
+        {
+          "index": 2917300,
+          "image_name": "116/0004123019.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 19249047,
+          "image_name": "554/0069791352.jpg"
+        },
+        {
+          "index": 4559470,
+          "image_name": "155/0005854110.jpg"
+        },
+        {
+          "index": 13818085,
+          "image_name": "397/0039727699.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 3,
+      "total_negatives_used": 3
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  }
+]

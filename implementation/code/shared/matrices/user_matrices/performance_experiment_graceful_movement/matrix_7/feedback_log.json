@@ -1,0 +1,166 @@
+[
+  {
+    "timestamp": "2000-01-01T00:36:36",
+    "session_id": "df74622e-ef35-4e66-9858-a99f22c506c4",
+    "feedback_search_id": "5c86f339-5212-4058-91f8-3e2651041f4b",
+    "query_type": "text",
+    "query_text": "graceful movement",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.12,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.0,
+    "scaling_factor_after": 1.1333433044238983,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 701.3,
+      "model_learning_ms": 1565.8,
+      "feedback_processing": {
+        "feedback_db_ms": 130.519,
+        "feedback_vector_fetch_ms": 9.701,
+        "scaling_factor_ms": 242.993,
+        "matrix_db_save_ms": 318.085
+      },
+      "total_flow_time_ms": 6170.27,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 4838,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 4838,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.398588,
+      "range_progressive": null,
+      "range_r_m_full": 1.234038,
+      "clip_encode_ms": 952.785,
+      "faiss_knn_ms": 3.875,
+      "faiss_range_ms": 3.552,
+      "reconstruct_ms": 2608.429,
+      "refine_ms": 334.527
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 11003223,
+          "image_name": "317/0013030171.jpg"
+        },
+        {
+          "index": 10994039,
+          "image_name": "317/0013034549.jpg"
+        },
+        {
+          "index": 5199827,
+          "image_name": "171/0006574141.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 5214007,
+          "image_name": "171/0006574148.jpg"
+        },
+        {
+          "index": 9151509,
+          "image_name": "273/0010998978.jpg"
+        },
+        {
+          "index": 787810,
+          "image_name": "049/0001631014.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 3,
+      "total_negatives_used": 3
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  },
+  {
+    "timestamp": "2000-01-01T00:36:38",
+    "session_id": "df74622e-ef35-4e66-9858-a99f22c506c4",
+    "feedback_search_id": "31f726ee-ad32-4df5-a193-62702875ec82",
+    "query_type": "text",
+    "query_text": "graceful movement",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.12,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.1333433044238983,
+    "scaling_factor_after": 1.18270474764515,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 1359.67,
+      "model_learning_ms": 1280.09,
+      "feedback_processing": {
+        "feedback_db_ms": 518.276,
+        "feedback_vector_fetch_ms": 15.558,
+        "scaling_factor_ms": 237.856,
+        "matrix_db_save_ms": 587.982
+      },
+      "total_flow_time_ms": 6572.6,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 4838,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 4838,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.459502,
+      "range_progressive": null,
+      "range_r_m_full": 1.234038,
+      "clip_encode_ms": 949.198,
+      "faiss_knn_ms": 3.882,
+      "faiss_range_ms": 3.572,
+      "reconstruct_ms": 2641.254,
+      "refine_ms": 334.936
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 11530813,
+          "image_name": "329/0013625656.jpg"
+        },
+        {
+          "index": 7592185,
+          "image_name": "234/0009248679.jpg"
+        },
+        {
+          "index": 7622201,
+          "image_name": "234/0009248687.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 10413838,
+          "image_name": "302/0012331134.jpg"
+        },
+        {
+          "index": 15147965,
+          "image_name": "427/0049402747.jpg"
+        },
+        {
+          "index": 5199827,
+          "image_name": "171/0006574141.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 3,
+      "total_negatives_used": 3
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  }
+]

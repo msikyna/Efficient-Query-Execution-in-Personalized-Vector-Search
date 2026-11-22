@@ -1,0 +1,166 @@
+[
+  {
+    "timestamp": "2000-01-01T00:24:37",
+    "session_id": "0f028cca-7436-4acf-874f-81d72b3688c0",
+    "feedback_search_id": "3b34c965-0628-4bc3-8f5c-da6745fdf8ab",
+    "query_type": "text",
+    "query_text": "potter shaping clay",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.12,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.0,
+    "scaling_factor_after": 1.082600314178271,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 590.8,
+      "model_learning_ms": 726.83,
+      "feedback_processing": {
+        "feedback_db_ms": 63.944,
+        "feedback_vector_fetch_ms": 9.552,
+        "scaling_factor_ms": 292.406,
+        "matrix_db_save_ms": 224.895
+      },
+      "total_flow_time_ms": 4748.03,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 3995,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 3995,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.267737,
+      "range_progressive": null,
+      "range_r_m_full": 1.171011,
+      "clip_encode_ms": 962.759,
+      "faiss_knn_ms": 3.742,
+      "faiss_range_ms": 3.435,
+      "reconstruct_ms": 2182.944,
+      "refine_ms": 277.521
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 16123147,
+          "image_name": "447/0050677255.jpg"
+        },
+        {
+          "index": 527122,
+          "image_name": "037/0001158616.jpg"
+        },
+        {
+          "index": 1051478,
+          "image_name": "056/0001939218.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 17476938,
+          "image_name": "477/0052155612.jpg"
+        },
+        {
+          "index": 14763941,
+          "image_name": "419/0049006721.jpg"
+        },
+        {
+          "index": 17504246,
+          "image_name": "477/0052155611.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 3,
+      "total_negatives_used": 3
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  },
+  {
+    "timestamp": "2000-01-01T00:24:40",
+    "session_id": "0f028cca-7436-4acf-874f-81d72b3688c0",
+    "feedback_search_id": "2eb5d224-705e-42c2-8bbc-84c8828f014c",
+    "query_type": "text",
+    "query_text": "potter shaping clay",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.12,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.082600314178271,
+    "scaling_factor_after": 1.2324843344063459,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 465.72,
+      "model_learning_ms": 1537.84,
+      "feedback_processing": {
+        "feedback_db_ms": 64.643,
+        "feedback_vector_fetch_ms": 9.578,
+        "scaling_factor_ms": 237.07,
+        "matrix_db_save_ms": 154.428
+      },
+      "total_flow_time_ms": 5734.46,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 4514,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 4514,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.443253,
+      "range_progressive": null,
+      "range_r_m_full": 1.171011,
+      "clip_encode_ms": 946.338,
+      "faiss_knn_ms": 3.731,
+      "faiss_range_ms": 3.451,
+      "reconstruct_ms": 2468.029,
+      "refine_ms": 309.348
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 17202026,
+          "image_name": "470/0051801957.jpg"
+        },
+        {
+          "index": 14819061,
+          "image_name": "421/0049113328.jpg"
+        },
+        {
+          "index": 15263164,
+          "image_name": "430/0049565860.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 14813003,
+          "image_name": "420/0049039792.jpg"
+        },
+        {
+          "index": 18775033,
+          "image_name": "530/0070644978.jpg"
+        },
+        {
+          "index": 17681355,
+          "image_name": "497/0053406214.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 3,
+      "total_negatives_used": 3
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  }
+]

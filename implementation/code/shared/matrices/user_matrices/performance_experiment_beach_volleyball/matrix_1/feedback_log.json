@@ -1,0 +1,84 @@
+[
+  {
+    "timestamp": "2000-01-01T00:19:33",
+    "session_id": "cfb86cc7-b013-46db-af33-596379301a3d",
+    "feedback_search_id": "34702970-d046-418f-bc8f-08cf79e5a445",
+    "query_type": "text",
+    "query_text": "beach volleyball",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.008,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.0,
+    "scaling_factor_after": 1.0183868433630243,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 602.0,
+      "model_learning_ms": 2716.55,
+      "feedback_processing": {
+        "feedback_db_ms": 77.746,
+        "feedback_vector_fetch_ms": 9.638,
+        "scaling_factor_ms": 239.215,
+        "matrix_db_save_ms": 275.401
+      },
+      "total_flow_time_ms": 4777.51,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 819,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 819,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.215507,
+      "range_progressive": null,
+      "range_r_m_full": 1.193562,
+      "clip_encode_ms": 955.588,
+      "faiss_knn_ms": 3.178,
+      "faiss_range_ms": 2.751,
+      "reconstruct_ms": 440.895,
+      "refine_ms": 56.544
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 17083848,
+          "image_name": "468/0051680949.jpg"
+        },
+        {
+          "index": 15704200,
+          "image_name": "439/0050020111.jpg"
+        },
+        {
+          "index": 9093589,
+          "image_name": "272/0010917362.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 2749923,
+          "image_name": "110/0003912243.jpg"
+        },
+        {
+          "index": 5589562,
+          "image_name": "182/0006989939.jpg"
+        },
+        {
+          "index": 18602231,
+          "image_name": "523/0070284784.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 3,
+      "total_negatives_used": 3
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  }
+]

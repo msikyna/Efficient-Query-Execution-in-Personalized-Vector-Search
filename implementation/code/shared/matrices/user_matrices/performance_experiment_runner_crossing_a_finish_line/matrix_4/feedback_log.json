@@ -1,0 +1,84 @@
+[
+  {
+    "timestamp": "2000-01-01T00:18:57",
+    "session_id": "6e5ff7f2-0825-4e03-8021-61e5961dfb04",
+    "feedback_search_id": "ea67913c-3aae-49d8-bdd3-e51dfd22c284",
+    "query_type": "text",
+    "query_text": "runner crossing a finish line",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.4,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.0,
+    "scaling_factor_after": 1.3493962323222979,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 656.78,
+      "model_learning_ms": 665.58,
+      "feedback_processing": {
+        "feedback_db_ms": 162.376,
+        "feedback_vector_fetch_ms": 9.641,
+        "scaling_factor_ms": 245.223,
+        "matrix_db_save_ms": 239.537
+      },
+      "total_flow_time_ms": 4943.3,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 4361,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 4361,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.629937,
+      "range_progressive": null,
+      "range_r_m_full": 1.207901,
+      "clip_encode_ms": 910.498,
+      "faiss_knn_ms": 3.679,
+      "faiss_range_ms": 3.361,
+      "reconstruct_ms": 2403.508,
+      "refine_ms": 299.896
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 16748806,
+          "image_name": "461/0048168117.jpg"
+        },
+        {
+          "index": 15465899,
+          "image_name": "434/0049743217.jpg"
+        },
+        {
+          "index": 14448487,
+          "image_name": "411/0048637113.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 621519,
+          "image_name": "040/0001266818.jpg"
+        },
+        {
+          "index": 17726328,
+          "image_name": "498/0053438520.jpg"
+        },
+        {
+          "index": 14467105,
+          "image_name": "411/0048636942.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 3,
+      "total_negatives_used": 3
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  }
+]

@@ -1,0 +1,72 @@
+[
+  {
+    "timestamp": "2000-01-01T00:28:43",
+    "session_id": "00f244a3-0c0d-449e-a311-55d7922718a7",
+    "feedback_search_id": "cf6fc808-9882-4cd1-9dd6-14ea6463c0a6",
+    "query_type": "text",
+    "query_text": "vintage interior",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.9,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.0,
+    "scaling_factor_after": 1.5743637926301233,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 952.98,
+      "model_learning_ms": 361.79,
+      "feedback_processing": {
+        "feedback_db_ms": 457.01,
+        "feedback_vector_fetch_ms": 2.858,
+        "scaling_factor_ms": 244.369,
+        "matrix_db_save_ms": 248.745
+      },
+      "total_flow_time_ms": 4745.57,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 4021,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 4021,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.92184,
+      "range_progressive": null,
+      "range_r_m_full": 1.220709,
+      "clip_encode_ms": 975.972,
+      "faiss_knn_ms": 3.5,
+      "faiss_range_ms": 3.165,
+      "reconstruct_ms": 2170.12,
+      "refine_ms": 278.042
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 14831312,
+          "image_name": "421/0049080282.jpg"
+        },
+        {
+          "index": 2857835,
+          "image_name": "114/0004067539.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 2849366,
+          "image_name": "114/0004066176.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 2,
+      "total_negatives_used": 1
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  }
+]

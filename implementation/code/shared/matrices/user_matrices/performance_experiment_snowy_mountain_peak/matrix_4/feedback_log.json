@@ -1,0 +1,84 @@
+[
+  {
+    "timestamp": "2000-01-01T00:18:07",
+    "session_id": "b7a721a7-dc36-4262-ae2b-bd3e2d24ce3c",
+    "feedback_search_id": "e5d9d571-c5eb-4056-bc8d-f9ab0d6ec460",
+    "query_type": "text",
+    "query_text": "snowy mountain peak",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.4,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.0,
+    "scaling_factor_after": 1.3561482455032516,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 705.79,
+      "model_learning_ms": 1258.96,
+      "feedback_processing": {
+        "feedback_db_ms": 123.327,
+        "feedback_vector_fetch_ms": 11.878,
+        "scaling_factor_ms": 238.432,
+        "matrix_db_save_ms": 332.15
+      },
+      "total_flow_time_ms": 6302.55,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 5379,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 5379,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.633987,
+      "range_progressive": null,
+      "range_r_m_full": 1.204873,
+      "clip_encode_ms": 943.71,
+      "faiss_knn_ms": 4.083,
+      "faiss_range_ms": 3.796,
+      "reconstruct_ms": 2991.548,
+      "refine_ms": 394.66
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 175324,
+          "image_name": "028/0000758544.jpg"
+        },
+        {
+          "index": 852046,
+          "image_name": "051/0001687288.jpg"
+        },
+        {
+          "index": 12156839,
+          "image_name": "353/0031829722.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 3027888,
+          "image_name": "119/0004225755.jpg"
+        },
+        {
+          "index": 16746524,
+          "image_name": "461/0016535177.jpg"
+        },
+        {
+          "index": 2267903,
+          "image_name": "097/0003353492.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 3,
+      "total_negatives_used": 3
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  }
+]

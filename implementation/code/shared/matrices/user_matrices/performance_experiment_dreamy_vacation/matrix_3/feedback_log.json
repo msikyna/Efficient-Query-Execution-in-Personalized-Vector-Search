@@ -1,0 +1,166 @@
+[
+  {
+    "timestamp": "2000-01-01T00:20:27",
+    "session_id": "96319d79-7a1f-4875-9e81-8bf8bd5eedfe",
+    "feedback_search_id": "e451fe2a-5458-43fd-9d2f-dcdddff3d59b",
+    "query_type": "text",
+    "query_text": "dreamy vacation",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.12,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.0,
+    "scaling_factor_after": 1.1431422487796359,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 565.15,
+      "model_learning_ms": 1577.84,
+      "feedback_processing": {
+        "feedback_db_ms": 78.501,
+        "feedback_vector_fetch_ms": 9.524,
+        "scaling_factor_ms": 245.296,
+        "matrix_db_save_ms": 231.827
+      },
+      "total_flow_time_ms": 5328.59,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 3588,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 3588,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.403571,
+      "range_progressive": null,
+      "range_r_m_full": 1.227819,
+      "clip_encode_ms": 953.653,
+      "faiss_knn_ms": 3.47,
+      "faiss_range_ms": 3.058,
+      "reconstruct_ms": 1976.383,
+      "refine_ms": 249.037
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 3211804,
+          "image_name": "123/0004440522.jpg"
+        },
+        {
+          "index": 10299851,
+          "image_name": "299/0012212662.jpg"
+        },
+        {
+          "index": 1154546,
+          "image_name": "065/0002125990.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 7633224,
+          "image_name": "234/0009274772.jpg"
+        },
+        {
+          "index": 221977,
+          "image_name": "030/0000861471.jpg"
+        },
+        {
+          "index": 16750026,
+          "image_name": "461/0020026794.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 3,
+      "total_negatives_used": 3
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  },
+  {
+    "timestamp": "2000-01-01T00:20:31",
+    "session_id": "96319d79-7a1f-4875-9e81-8bf8bd5eedfe",
+    "feedback_search_id": "4c9a4024-5968-4322-823e-a0d7d0313ad2",
+    "query_type": "text",
+    "query_text": "dreamy vacation",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.12,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.1431422487796359,
+    "scaling_factor_after": 1.1926934064456876,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 495.45,
+      "model_learning_ms": 683.97,
+      "feedback_processing": {
+        "feedback_db_ms": 73.765,
+        "feedback_vector_fetch_ms": 9.767,
+        "scaling_factor_ms": 247.199,
+        "matrix_db_save_ms": 164.716
+      },
+      "total_flow_time_ms": 4308.82,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 3588,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 3588,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.464411,
+      "range_progressive": null,
+      "range_r_m_full": 1.227819,
+      "clip_encode_ms": 911.545,
+      "faiss_knn_ms": 3.357,
+      "faiss_range_ms": 3.062,
+      "reconstruct_ms": 1962.678,
+      "refine_ms": 248.759
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 3211804,
+          "image_name": "123/0004440522.jpg"
+        },
+        {
+          "index": 19033183,
+          "image_name": "535/0070861505.jpg"
+        },
+        {
+          "index": 10696168,
+          "image_name": "309/0012687817.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 8708623,
+          "image_name": "261/0010450791.jpg"
+        },
+        {
+          "index": 9638131,
+          "image_name": "284/0011509241.jpg"
+        },
+        {
+          "index": 1154546,
+          "image_name": "065/0002125990.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 3,
+      "total_negatives_used": 3
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  }
+]

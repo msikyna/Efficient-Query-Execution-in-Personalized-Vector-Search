@@ -1,0 +1,84 @@
+[
+  {
+    "timestamp": "2000-01-01T00:31:31",
+    "session_id": "6739eff8-ff00-4d6d-882c-073fddb1f018",
+    "feedback_search_id": "ca748543-994b-4ea6-b5c6-c4ca80d4ea45",
+    "query_type": "text",
+    "query_text": "luxurious hotel",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.4,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.0,
+    "scaling_factor_after": 1.298030658982824,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 940.74,
+      "model_learning_ms": 659.27,
+      "feedback_processing": {
+        "feedback_db_ms": 461.684,
+        "feedback_vector_fetch_ms": 9.703,
+        "scaling_factor_ms": 244.283,
+        "matrix_db_save_ms": 225.075
+      },
+      "total_flow_time_ms": 5827.12,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 5368,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 5368,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.593186,
+      "range_progressive": null,
+      "range_r_m_full": 1.227387,
+      "clip_encode_ms": 955.152,
+      "faiss_knn_ms": 4.178,
+      "faiss_range_ms": 3.848,
+      "reconstruct_ms": 2894.052,
+      "refine_ms": 369.878
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 19124298,
+          "image_name": "552/0041346855.jpg"
+        },
+        {
+          "index": 12680274,
+          "image_name": "368/0034242848.jpg"
+        },
+        {
+          "index": 17812172,
+          "image_name": "500/0054119640.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 19174827,
+          "image_name": "553/0041314884.jpg"
+        },
+        {
+          "index": 14144040,
+          "image_name": "404/0041162822.jpg"
+        },
+        {
+          "index": 18483541,
+          "image_name": "521/0070214317.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 3,
+      "total_negatives_used": 3
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  }
+]

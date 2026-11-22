@@ -1,0 +1,84 @@
+[
+  {
+    "timestamp": "2000-01-01T00:30:42",
+    "session_id": "b2aa79cf-c389-4ce9-b862-79cce22a0430",
+    "feedback_search_id": "e71ed222-4814-4564-a530-da77adbcfb79",
+    "query_type": "text",
+    "query_text": "rugged coastline",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.9,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.0,
+    "scaling_factor_after": 3.7776164147879627,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 1365.13,
+      "model_learning_ms": 975.44,
+      "feedback_processing": {
+        "feedback_db_ms": 458.275,
+        "feedback_vector_fetch_ms": 9.657,
+        "scaling_factor_ms": 242.207,
+        "matrix_db_save_ms": 654.993
+      },
+      "total_flow_time_ms": 6819.27,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 5584,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 5584,
+      "num_results_refined_set": 20,
+      "range_r_e": 4.569889,
+      "range_progressive": null,
+      "range_r_m_full": 1.209728,
+      "clip_encode_ms": 920.008,
+      "faiss_knn_ms": 4.462,
+      "faiss_range_ms": 4.282,
+      "reconstruct_ms": 3160.15,
+      "refine_ms": 389.797
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 7151933,
+          "image_name": "223/0008755833.jpg"
+        },
+        {
+          "index": 8243871,
+          "image_name": "250/0009918513.jpg"
+        },
+        {
+          "index": 16322490,
+          "image_name": "451/0050868780.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 19132114,
+          "image_name": "552/0041348613.jpg"
+        },
+        {
+          "index": 16320697,
+          "image_name": "451/0050844554.jpg"
+        },
+        {
+          "index": 8689886,
+          "image_name": "261/0010444903.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 3,
+      "total_negatives_used": 3
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  }
+]

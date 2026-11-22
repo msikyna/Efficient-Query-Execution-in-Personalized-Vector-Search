@@ -1,0 +1,4924 @@
+{
+  "schema_version": 1,
+  "paths_relative_to": "directory containing this manifest",
+  "matrix_count": 400,
+  "matrices": [
+    {
+      "query_id": "Q001",
+      "query": "car",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_car/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_car/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q001",
+      "query": "car",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_car/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_car/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04,
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q001",
+      "query": "car",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_car/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_car/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q001",
+      "query": "car",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_car/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_car/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q001",
+      "query": "car",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_car/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_car/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q002",
+      "query": "dog",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_dog/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_dog/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q002",
+      "query": "dog",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_dog/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_dog/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q002",
+      "query": "dog",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_dog/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_dog/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q002",
+      "query": "dog",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_dog/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_dog/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q002",
+      "query": "dog",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_dog/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_dog/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q006",
+      "query": "airplane",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_airplane/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_airplane/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q006",
+      "query": "airplane",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_airplane/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_airplane/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04,
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q006",
+      "query": "airplane",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_airplane/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_airplane/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q006",
+      "query": "airplane",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_airplane/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_airplane/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4,
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q006",
+      "query": "airplane",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_airplane/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_airplane/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9,
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q007",
+      "query": "sailboat",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_sailboat/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_sailboat/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q007",
+      "query": "sailboat",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_sailboat/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_sailboat/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q007",
+      "query": "sailboat",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_sailboat/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_sailboat/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q007",
+      "query": "sailboat",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_sailboat/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_sailboat/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q007",
+      "query": "sailboat",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_sailboat/matrix_7/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_sailboat/matrix_7/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q008",
+      "query": "bridge",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_bridge/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_bridge/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q008",
+      "query": "bridge",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_bridge/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_bridge/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q008",
+      "query": "bridge",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_bridge/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_bridge/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q008",
+      "query": "bridge",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_bridge/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_bridge/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4,
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q008",
+      "query": "bridge",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_bridge/matrix_7/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_bridge/matrix_7/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q009",
+      "query": "lighthouse",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_lighthouse/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_lighthouse/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q009",
+      "query": "lighthouse",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_lighthouse/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_lighthouse/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q009",
+      "query": "lighthouse",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_lighthouse/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_lighthouse/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q009",
+      "query": "lighthouse",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_lighthouse/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_lighthouse/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q009",
+      "query": "lighthouse",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_lighthouse/matrix_6/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_lighthouse/matrix_6/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q010",
+      "query": "castle",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_castle/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_castle/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q010",
+      "query": "castle",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_castle/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_castle/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q010",
+      "query": "castle",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_castle/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_castle/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q010",
+      "query": "castle",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_castle/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_castle/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4,
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q010",
+      "query": "castle",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_castle/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_castle/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q011",
+      "query": "windmill",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_windmill/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_windmill/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q011",
+      "query": "windmill",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_windmill/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_windmill/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04,
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q011",
+      "query": "windmill",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_windmill/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_windmill/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q011",
+      "query": "windmill",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_windmill/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_windmill/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4,
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q011",
+      "query": "windmill",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_windmill/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_windmill/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q012",
+      "query": "waterfall",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_waterfall/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_waterfall/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q012",
+      "query": "waterfall",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_waterfall/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_waterfall/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q012",
+      "query": "waterfall",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_waterfall/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_waterfall/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q012",
+      "query": "waterfall",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_waterfall/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_waterfall/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4,
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q012",
+      "query": "waterfall",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_waterfall/matrix_6/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_waterfall/matrix_6/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q013",
+      "query": "mountain",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_mountain/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_mountain/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q013",
+      "query": "mountain",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_mountain/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_mountain/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q013",
+      "query": "mountain",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_mountain/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_mountain/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q013",
+      "query": "mountain",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_mountain/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_mountain/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q013",
+      "query": "mountain",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_mountain/matrix_8/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_mountain/matrix_8/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q014",
+      "query": "beach",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_beach/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_beach/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q014",
+      "query": "beach",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_beach/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_beach/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q014",
+      "query": "beach",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_beach/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_beach/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q014",
+      "query": "beach",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_beach/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_beach/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q014",
+      "query": "beach",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_beach/matrix_7/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_beach/matrix_7/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9,
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q015",
+      "query": "forest",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_forest/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_forest/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q015",
+      "query": "forest",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_forest/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_forest/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q015",
+      "query": "forest",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_forest/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_forest/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q015",
+      "query": "forest",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_forest/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_forest/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q015",
+      "query": "forest",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_forest/matrix_6/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_forest/matrix_6/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q016",
+      "query": "sunflower",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_sunflower/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_sunflower/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q016",
+      "query": "sunflower",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_sunflower/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_sunflower/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q016",
+      "query": "sunflower",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_sunflower/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_sunflower/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q016",
+      "query": "sunflower",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_sunflower/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_sunflower/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4,
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q016",
+      "query": "sunflower",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_sunflower/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_sunflower/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q017",
+      "query": "apple",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_apple/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_apple/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q017",
+      "query": "apple",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_apple/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_apple/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04,
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q017",
+      "query": "apple",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_apple/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_apple/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q017",
+      "query": "apple",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_apple/matrix_6/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_apple/matrix_6/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4,
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q017",
+      "query": "apple",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_apple/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_apple/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q018",
+      "query": "guitar",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_guitar/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_guitar/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q018",
+      "query": "guitar",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_guitar/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_guitar/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q018",
+      "query": "guitar",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_guitar/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_guitar/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q018",
+      "query": "guitar",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_guitar/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_guitar/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q018",
+      "query": "guitar",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_guitar/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_guitar/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q019",
+      "query": "camera",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_camera/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_camera/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q019",
+      "query": "camera",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_camera/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_camera/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q019",
+      "query": "camera",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_camera/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_camera/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q019",
+      "query": "camera",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_camera/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_camera/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4,
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q019",
+      "query": "camera",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_camera/matrix_6/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_camera/matrix_6/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q020",
+      "query": "coffee cup",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_coffee_cup/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_coffee_cup/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q020",
+      "query": "coffee cup",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_coffee_cup/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_coffee_cup/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q020",
+      "query": "coffee cup",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_coffee_cup/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_coffee_cup/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q020",
+      "query": "coffee cup",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_coffee_cup/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_coffee_cup/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q020",
+      "query": "coffee cup",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_coffee_cup/matrix_6/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_coffee_cup/matrix_6/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q021",
+      "query": "red car",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_red_car/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_red_car/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q021",
+      "query": "red car",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_red_car/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_red_car/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04,
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q021",
+      "query": "red car",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_red_car/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_red_car/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q021",
+      "query": "red car",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_red_car/matrix_7/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_red_car/matrix_7/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q021",
+      "query": "red car",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_red_car/matrix_8/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_red_car/matrix_8/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q022",
+      "query": "dog playing in snow",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_dog_playing_in_snow/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_dog_playing_in_snow/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q022",
+      "query": "dog playing in snow",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_dog_playing_in_snow/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_dog_playing_in_snow/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q022",
+      "query": "dog playing in snow",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_dog_playing_in_snow/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_dog_playing_in_snow/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q022",
+      "query": "dog playing in snow",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_dog_playing_in_snow/matrix_6/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_dog_playing_in_snow/matrix_6/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q022",
+      "query": "dog playing in snow",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_dog_playing_in_snow/matrix_7/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_dog_playing_in_snow/matrix_7/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q023",
+      "query": "cat on a windowsill",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_cat_on_a_windowsill/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_cat_on_a_windowsill/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q023",
+      "query": "cat on a windowsill",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_cat_on_a_windowsill/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_cat_on_a_windowsill/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q023",
+      "query": "cat on a windowsill",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_cat_on_a_windowsill/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_cat_on_a_windowsill/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q023",
+      "query": "cat on a windowsill",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_cat_on_a_windowsill/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_cat_on_a_windowsill/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q023",
+      "query": "cat on a windowsill",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_cat_on_a_windowsill/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_cat_on_a_windowsill/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q024",
+      "query": "cyclist on a forest trail",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_cyclist_on_a_forest_trail/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_cyclist_on_a_forest_trail/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q024",
+      "query": "cyclist on a forest trail",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_cyclist_on_a_forest_trail/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_cyclist_on_a_forest_trail/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q024",
+      "query": "cyclist on a forest trail",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_cyclist_on_a_forest_trail/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_cyclist_on_a_forest_trail/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q024",
+      "query": "cyclist on a forest trail",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_cyclist_on_a_forest_trail/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_cyclist_on_a_forest_trail/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q024",
+      "query": "cyclist on a forest trail",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_cyclist_on_a_forest_trail/matrix_8/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_cyclist_on_a_forest_trail/matrix_8/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9,
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q025",
+      "query": "airplane taking off",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_airplane_taking_off/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_airplane_taking_off/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q025",
+      "query": "airplane taking off",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_airplane_taking_off/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_airplane_taking_off/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q025",
+      "query": "airplane taking off",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_airplane_taking_off/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_airplane_taking_off/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q025",
+      "query": "airplane taking off",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_airplane_taking_off/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_airplane_taking_off/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q025",
+      "query": "airplane taking off",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_airplane_taking_off/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_airplane_taking_off/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q026",
+      "query": "sailboat in a harbor",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_sailboat_in_a_harbor/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_sailboat_in_a_harbor/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q026",
+      "query": "sailboat in a harbor",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_sailboat_in_a_harbor/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_sailboat_in_a_harbor/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q026",
+      "query": "sailboat in a harbor",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_sailboat_in_a_harbor/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_sailboat_in_a_harbor/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q026",
+      "query": "sailboat in a harbor",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_sailboat_in_a_harbor/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_sailboat_in_a_harbor/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q026",
+      "query": "sailboat in a harbor",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_sailboat_in_a_harbor/matrix_6/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_sailboat_in_a_harbor/matrix_6/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q027",
+      "query": "stone bridge over a river",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_stone_bridge_over_a_river/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_stone_bridge_over_a_river/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q027",
+      "query": "stone bridge over a river",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_stone_bridge_over_a_river/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_stone_bridge_over_a_river/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q027",
+      "query": "stone bridge over a river",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_stone_bridge_over_a_river/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_stone_bridge_over_a_river/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q027",
+      "query": "stone bridge over a river",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_stone_bridge_over_a_river/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_stone_bridge_over_a_river/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q027",
+      "query": "stone bridge over a river",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_stone_bridge_over_a_river/matrix_7/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_stone_bridge_over_a_river/matrix_7/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q028",
+      "query": "lighthouse on a rocky coast",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_lighthouse_on_a_rocky_coast/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_lighthouse_on_a_rocky_coast/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q028",
+      "query": "lighthouse on a rocky coast",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_lighthouse_on_a_rocky_coast/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_lighthouse_on_a_rocky_coast/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04,
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q028",
+      "query": "lighthouse on a rocky coast",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_lighthouse_on_a_rocky_coast/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_lighthouse_on_a_rocky_coast/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q028",
+      "query": "lighthouse on a rocky coast",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_lighthouse_on_a_rocky_coast/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_lighthouse_on_a_rocky_coast/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q028",
+      "query": "lighthouse on a rocky coast",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_lighthouse_on_a_rocky_coast/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_lighthouse_on_a_rocky_coast/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9,
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q029",
+      "query": "waterfall in a forest",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_waterfall_in_a_forest/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_waterfall_in_a_forest/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q029",
+      "query": "waterfall in a forest",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_waterfall_in_a_forest/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_waterfall_in_a_forest/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q029",
+      "query": "waterfall in a forest",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_waterfall_in_a_forest/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_waterfall_in_a_forest/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q029",
+      "query": "waterfall in a forest",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_waterfall_in_a_forest/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_waterfall_in_a_forest/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q029",
+      "query": "waterfall in a forest",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_waterfall_in_a_forest/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_waterfall_in_a_forest/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q030",
+      "query": "snowy mountain peak",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_snowy_mountain_peak/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_snowy_mountain_peak/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q030",
+      "query": "snowy mountain peak",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_snowy_mountain_peak/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_snowy_mountain_peak/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q030",
+      "query": "snowy mountain peak",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_snowy_mountain_peak/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_snowy_mountain_peak/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q030",
+      "query": "snowy mountain peak",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_snowy_mountain_peak/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_snowy_mountain_peak/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q030",
+      "query": "snowy mountain peak",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_snowy_mountain_peak/matrix_6/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_snowy_mountain_peak/matrix_6/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q031",
+      "query": "chef preparing pasta",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_chef_preparing_pasta/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_chef_preparing_pasta/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q031",
+      "query": "chef preparing pasta",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_chef_preparing_pasta/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_chef_preparing_pasta/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q031",
+      "query": "chef preparing pasta",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_chef_preparing_pasta/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_chef_preparing_pasta/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q031",
+      "query": "chef preparing pasta",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_chef_preparing_pasta/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_chef_preparing_pasta/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4,
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q031",
+      "query": "chef preparing pasta",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_chef_preparing_pasta/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_chef_preparing_pasta/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q032",
+      "query": "runner crossing a finish line",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_runner_crossing_a_finish_line/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_runner_crossing_a_finish_line/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q032",
+      "query": "runner crossing a finish line",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_runner_crossing_a_finish_line/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_runner_crossing_a_finish_line/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q032",
+      "query": "runner crossing a finish line",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_runner_crossing_a_finish_line/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_runner_crossing_a_finish_line/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q032",
+      "query": "runner crossing a finish line",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_runner_crossing_a_finish_line/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_runner_crossing_a_finish_line/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q032",
+      "query": "runner crossing a finish line",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_runner_crossing_a_finish_line/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_runner_crossing_a_finish_line/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q033",
+      "query": "person reading on a train",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_person_reading_on_a_train/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_person_reading_on_a_train/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q033",
+      "query": "person reading on a train",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_person_reading_on_a_train/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_person_reading_on_a_train/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q033",
+      "query": "person reading on a train",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_person_reading_on_a_train/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_person_reading_on_a_train/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q033",
+      "query": "person reading on a train",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_person_reading_on_a_train/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_person_reading_on_a_train/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q033",
+      "query": "person reading on a train",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_person_reading_on_a_train/matrix_8/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_person_reading_on_a_train/matrix_8/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q034",
+      "query": "beach volleyball",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_beach_volleyball/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_beach_volleyball/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q034",
+      "query": "beach volleyball",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_beach_volleyball/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_beach_volleyball/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q034",
+      "query": "beach volleyball",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_beach_volleyball/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_beach_volleyball/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q034",
+      "query": "beach volleyball",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_beach_volleyball/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_beach_volleyball/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q034",
+      "query": "beach volleyball",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_beach_volleyball/matrix_6/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_beach_volleyball/matrix_6/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q035",
+      "query": "farmer harvesting wheat",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_farmer_harvesting_wheat/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_farmer_harvesting_wheat/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q035",
+      "query": "farmer harvesting wheat",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_farmer_harvesting_wheat/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_farmer_harvesting_wheat/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q035",
+      "query": "farmer harvesting wheat",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_farmer_harvesting_wheat/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_farmer_harvesting_wheat/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q035",
+      "query": "farmer harvesting wheat",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_farmer_harvesting_wheat/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_farmer_harvesting_wheat/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q035",
+      "query": "farmer harvesting wheat",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_farmer_harvesting_wheat/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_farmer_harvesting_wheat/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q036",
+      "query": "vegetable market stall",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_vegetable_market_stall/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_vegetable_market_stall/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q036",
+      "query": "vegetable market stall",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_vegetable_market_stall/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_vegetable_market_stall/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q036",
+      "query": "vegetable market stall",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_vegetable_market_stall/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_vegetable_market_stall/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q036",
+      "query": "vegetable market stall",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_vegetable_market_stall/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_vegetable_market_stall/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4,
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q036",
+      "query": "vegetable market stall",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_vegetable_market_stall/matrix_7/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_vegetable_market_stall/matrix_7/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q037",
+      "query": "scientist using a microscope",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_scientist_using_a_microscope/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_scientist_using_a_microscope/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q037",
+      "query": "scientist using a microscope",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_scientist_using_a_microscope/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_scientist_using_a_microscope/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q037",
+      "query": "scientist using a microscope",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_scientist_using_a_microscope/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_scientist_using_a_microscope/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q037",
+      "query": "scientist using a microscope",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_scientist_using_a_microscope/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_scientist_using_a_microscope/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q037",
+      "query": "scientist using a microscope",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_scientist_using_a_microscope/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_scientist_using_a_microscope/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q038",
+      "query": "potter shaping clay",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_potter_shaping_clay/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_potter_shaping_clay/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q038",
+      "query": "potter shaping clay",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_potter_shaping_clay/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_potter_shaping_clay/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q038",
+      "query": "potter shaping clay",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_potter_shaping_clay/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_potter_shaping_clay/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q038",
+      "query": "potter shaping clay",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_potter_shaping_clay/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_potter_shaping_clay/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4,
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q038",
+      "query": "potter shaping clay",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_potter_shaping_clay/matrix_6/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_potter_shaping_clay/matrix_6/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q040",
+      "query": "rain on a city street",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_rain_on_a_city_street/matrix_9/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_rain_on_a_city_street/matrix_9/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q040",
+      "query": "rain on a city street",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_rain_on_a_city_street/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_rain_on_a_city_street/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008,
+        0.04
+      ],
+      "logged_C_consistent": false
+    },
+    {
+      "query_id": "Q040",
+      "query": "rain on a city street",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_rain_on_a_city_street/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_rain_on_a_city_street/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q040",
+      "query": "rain on a city street",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_rain_on_a_city_street/matrix_6/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_rain_on_a_city_street/matrix_6/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4,
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q040",
+      "query": "rain on a city street",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_rain_on_a_city_street/matrix_8/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_rain_on_a_city_street/matrix_8/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q041",
+      "query": "minimalist room",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_minimalist_room/matrix_6/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_minimalist_room/matrix_6/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q041",
+      "query": "minimalist room",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_minimalist_room/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_minimalist_room/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04,
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q041",
+      "query": "minimalist room",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_minimalist_room/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_minimalist_room/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q041",
+      "query": "minimalist room",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_minimalist_room/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_minimalist_room/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q041",
+      "query": "minimalist room",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_minimalist_room/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_minimalist_room/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q042",
+      "query": "rustic kitchen",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_rustic_kitchen/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_rustic_kitchen/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q042",
+      "query": "rustic kitchen",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_rustic_kitchen/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_rustic_kitchen/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q042",
+      "query": "rustic kitchen",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_rustic_kitchen/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_rustic_kitchen/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q042",
+      "query": "rustic kitchen",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_rustic_kitchen/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_rustic_kitchen/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q042",
+      "query": "rustic kitchen",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_rustic_kitchen/matrix_6/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_rustic_kitchen/matrix_6/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q043",
+      "query": "elegant restaurant",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_elegant_restaurant/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_elegant_restaurant/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q043",
+      "query": "elegant restaurant",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_elegant_restaurant/matrix_10/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_elegant_restaurant/matrix_10/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q043",
+      "query": "elegant restaurant",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_elegant_restaurant/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_elegant_restaurant/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q043",
+      "query": "elegant restaurant",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_elegant_restaurant/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_elegant_restaurant/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q043",
+      "query": "elegant restaurant",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_elegant_restaurant/matrix_9/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_elegant_restaurant/matrix_9/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q044",
+      "query": "modern architecture",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_modern_architecture/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_modern_architecture/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q044",
+      "query": "modern architecture",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_modern_architecture/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_modern_architecture/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04,
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q044",
+      "query": "modern architecture",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_modern_architecture/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_modern_architecture/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q044",
+      "query": "modern architecture",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_modern_architecture/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_modern_architecture/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q044",
+      "query": "modern architecture",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_modern_architecture/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_modern_architecture/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q045",
+      "query": "vintage interior",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_vintage_interior/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_vintage_interior/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q045",
+      "query": "vintage interior",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_vintage_interior/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_vintage_interior/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04,
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q045",
+      "query": "vintage interior",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_vintage_interior/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_vintage_interior/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q045",
+      "query": "vintage interior",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_vintage_interior/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_vintage_interior/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4,
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q045",
+      "query": "vintage interior",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_vintage_interior/matrix_7/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_vintage_interior/matrix_7/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q046",
+      "query": "colorful street",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_colorful_street/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_colorful_street/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q046",
+      "query": "colorful street",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_colorful_street/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_colorful_street/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04,
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q046",
+      "query": "colorful street",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_colorful_street/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_colorful_street/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q046",
+      "query": "colorful street",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_colorful_street/matrix_6/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_colorful_street/matrix_6/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4,
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q046",
+      "query": "colorful street",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_colorful_street/matrix_9/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_colorful_street/matrix_9/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q047",
+      "query": "dramatic landscape",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_dramatic_landscape/matrix_6/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_dramatic_landscape/matrix_6/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q047",
+      "query": "dramatic landscape",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_dramatic_landscape/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_dramatic_landscape/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q047",
+      "query": "dramatic landscape",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_dramatic_landscape/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_dramatic_landscape/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q047",
+      "query": "dramatic landscape",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_dramatic_landscape/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_dramatic_landscape/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q047",
+      "query": "dramatic landscape",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_dramatic_landscape/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_dramatic_landscape/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q048",
+      "query": "delicate flower",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_delicate_flower/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_delicate_flower/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q048",
+      "query": "delicate flower",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_delicate_flower/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_delicate_flower/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q048",
+      "query": "delicate flower",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_delicate_flower/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_delicate_flower/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q048",
+      "query": "delicate flower",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_delicate_flower/matrix_6/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_delicate_flower/matrix_6/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q048",
+      "query": "delicate flower",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_delicate_flower/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_delicate_flower/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9,
+        0.9,
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q049",
+      "query": "rugged coastline",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_rugged_coastline/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_rugged_coastline/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q049",
+      "query": "rugged coastline",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_rugged_coastline/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_rugged_coastline/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q049",
+      "query": "rugged coastline",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_rugged_coastline/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_rugged_coastline/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q049",
+      "query": "rugged coastline",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_rugged_coastline/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_rugged_coastline/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q049",
+      "query": "rugged coastline",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_rugged_coastline/matrix_6/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_rugged_coastline/matrix_6/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q050",
+      "query": "luxurious hotel",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_luxurious_hotel/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_luxurious_hotel/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q050",
+      "query": "luxurious hotel",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_luxurious_hotel/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_luxurious_hotel/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q050",
+      "query": "luxurious hotel",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_luxurious_hotel/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_luxurious_hotel/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q050",
+      "query": "luxurious hotel",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_luxurious_hotel/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_luxurious_hotel/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q050",
+      "query": "luxurious hotel",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_luxurious_hotel/matrix_6/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_luxurious_hotel/matrix_6/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q051",
+      "query": "stylish outfit",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_stylish_outfit/matrix_7/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_stylish_outfit/matrix_7/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q051",
+      "query": "stylish outfit",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_stylish_outfit/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_stylish_outfit/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q051",
+      "query": "stylish outfit",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_stylish_outfit/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_stylish_outfit/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q051",
+      "query": "stylish outfit",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_stylish_outfit/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_stylish_outfit/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4,
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q051",
+      "query": "stylish outfit",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_stylish_outfit/matrix_6/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_stylish_outfit/matrix_6/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q052",
+      "query": "beautiful garden",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_beautiful_garden/matrix_6/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_beautiful_garden/matrix_6/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q052",
+      "query": "beautiful garden",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_beautiful_garden/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_beautiful_garden/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q052",
+      "query": "beautiful garden",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_beautiful_garden/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_beautiful_garden/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q052",
+      "query": "beautiful garden",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_beautiful_garden/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_beautiful_garden/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4,
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q052",
+      "query": "beautiful garden",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_beautiful_garden/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_beautiful_garden/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q053",
+      "query": "striking portrait",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_striking_portrait/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_striking_portrait/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q053",
+      "query": "striking portrait",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_striking_portrait/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_striking_portrait/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q053",
+      "query": "striking portrait",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_striking_portrait/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_striking_portrait/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q053",
+      "query": "striking portrait",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_striking_portrait/matrix_6/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_striking_portrait/matrix_6/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q053",
+      "query": "striking portrait",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_striking_portrait/matrix_14/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_striking_portrait/matrix_14/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q054",
+      "query": "graceful movement",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_graceful_movement/matrix_6/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_graceful_movement/matrix_6/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q054",
+      "query": "graceful movement",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_graceful_movement/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_graceful_movement/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q054",
+      "query": "graceful movement",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_graceful_movement/matrix_7/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_graceful_movement/matrix_7/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q054",
+      "query": "graceful movement",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_graceful_movement/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_graceful_movement/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q054",
+      "query": "graceful movement",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_graceful_movement/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_graceful_movement/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q055",
+      "query": "weathered wood",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_weathered_wood/matrix_6/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_weathered_wood/matrix_6/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q055",
+      "query": "weathered wood",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_weathered_wood/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_weathered_wood/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008,
+        0.04
+      ],
+      "logged_C_consistent": false
+    },
+    {
+      "query_id": "Q055",
+      "query": "weathered wood",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_weathered_wood/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_weathered_wood/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q055",
+      "query": "weathered wood",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_weathered_wood/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_weathered_wood/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4,
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q055",
+      "query": "weathered wood",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_weathered_wood/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_weathered_wood/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q056",
+      "query": "geometric architecture",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_geometric_architecture_57325798/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_geometric_architecture_57325798/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q056",
+      "query": "geometric architecture",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_geometric_architecture_57325798/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_geometric_architecture_57325798/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04,
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q056",
+      "query": "geometric architecture",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_geometric_architecture_57325798/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_geometric_architecture_57325798/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q056",
+      "query": "geometric architecture",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_geometric_architecture_57325798/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_geometric_architecture_57325798/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q056",
+      "query": "geometric architecture",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_geometric_architecture_57325798/matrix_7/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_geometric_architecture_57325798/matrix_7/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q057",
+      "query": "dreamy forest",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_dreamy_forest_ba710e10/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_dreamy_forest_ba710e10/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q057",
+      "query": "dreamy forest",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_dreamy_forest_ba710e10/matrix_8/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_dreamy_forest_ba710e10/matrix_8/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04,
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q057",
+      "query": "dreamy forest",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_dreamy_forest_ba710e10/matrix_7/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_dreamy_forest_ba710e10/matrix_7/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q057",
+      "query": "dreamy forest",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_dreamy_forest_ba710e10/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_dreamy_forest_ba710e10/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4,
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q057",
+      "query": "dreamy forest",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_dreamy_forest_ba710e10/matrix_6/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_dreamy_forest_ba710e10/matrix_6/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q058",
+      "query": "warm lighting",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_warm_lighting/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_warm_lighting/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008,
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q058",
+      "query": "warm lighting",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_warm_lighting/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_warm_lighting/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q058",
+      "query": "warm lighting",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_warm_lighting/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_warm_lighting/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q058",
+      "query": "warm lighting",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_warm_lighting/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_warm_lighting/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q058",
+      "query": "warm lighting",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_warm_lighting/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_warm_lighting/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q059",
+      "query": "soft colors",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_soft_colors/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_soft_colors/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q059",
+      "query": "soft colors",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_soft_colors/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_soft_colors/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q059",
+      "query": "soft colors",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_soft_colors/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_soft_colors/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q059",
+      "query": "soft colors",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_soft_colors/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_soft_colors/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q059",
+      "query": "soft colors",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_soft_colors/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_soft_colors/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q061",
+      "query": "cozy place",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_cozy_place/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_cozy_place/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008,
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q061",
+      "query": "cozy place",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_cozy_place/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_cozy_place/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q061",
+      "query": "cozy place",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_cozy_place/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_cozy_place/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q061",
+      "query": "cozy place",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_cozy_place/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_cozy_place/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q061",
+      "query": "cozy place",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_cozy_place/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_cozy_place/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q062",
+      "query": "peaceful morning",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_peaceful_morning/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_peaceful_morning/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q062",
+      "query": "peaceful morning",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_peaceful_morning/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_peaceful_morning/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q062",
+      "query": "peaceful morning",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_peaceful_morning/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_peaceful_morning/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q062",
+      "query": "peaceful morning",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_peaceful_morning/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_peaceful_morning/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q062",
+      "query": "peaceful morning",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_peaceful_morning/matrix_6/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_peaceful_morning/matrix_6/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q064",
+      "query": "romantic evening",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_romantic_evening/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_romantic_evening/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q064",
+      "query": "romantic evening",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_romantic_evening/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_romantic_evening/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q064",
+      "query": "romantic evening",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_romantic_evening/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_romantic_evening/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q064",
+      "query": "romantic evening",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_romantic_evening/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_romantic_evening/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q064",
+      "query": "romantic evening",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_romantic_evening/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_romantic_evening/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q065",
+      "query": "festive atmosphere",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_festive_atmosphere/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_festive_atmosphere/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008,
+        0.008,
+        0.008,
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q065",
+      "query": "festive atmosphere",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_festive_atmosphere/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_festive_atmosphere/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04,
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q065",
+      "query": "festive atmosphere",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_festive_atmosphere/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_festive_atmosphere/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q065",
+      "query": "festive atmosphere",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_festive_atmosphere/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_festive_atmosphere/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4,
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q065",
+      "query": "festive atmosphere",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_festive_atmosphere/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_festive_atmosphere/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q066",
+      "query": "mysterious path",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_mysterious_path/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_mysterious_path/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q066",
+      "query": "mysterious path",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_mysterious_path/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_mysterious_path/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q066",
+      "query": "mysterious path",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_mysterious_path/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_mysterious_path/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q066",
+      "query": "mysterious path",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_mysterious_path/matrix_7/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_mysterious_path/matrix_7/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q066",
+      "query": "mysterious path",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_mysterious_path/matrix_8/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_mysterious_path/matrix_8/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q069",
+      "query": "joyful celebration",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_joyful_celebration/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_joyful_celebration/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q069",
+      "query": "joyful celebration",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_joyful_celebration/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_joyful_celebration/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q069",
+      "query": "joyful celebration",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_joyful_celebration/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_joyful_celebration/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q069",
+      "query": "joyful celebration",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_joyful_celebration/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_joyful_celebration/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q069",
+      "query": "joyful celebration",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_joyful_celebration/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_joyful_celebration/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q070",
+      "query": "melancholy day",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_melancholy_day/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_melancholy_day/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q070",
+      "query": "melancholy day",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_melancholy_day/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_melancholy_day/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q070",
+      "query": "melancholy day",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_melancholy_day/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_melancholy_day/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q070",
+      "query": "melancholy day",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_melancholy_day/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_melancholy_day/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q070",
+      "query": "melancholy day",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_melancholy_day/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_melancholy_day/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q071",
+      "query": "bustling city",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_bustling_city/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_bustling_city/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q071",
+      "query": "bustling city",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_bustling_city/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_bustling_city/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q071",
+      "query": "bustling city",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_bustling_city/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_bustling_city/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q071",
+      "query": "bustling city",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_bustling_city/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_bustling_city/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4,
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q071",
+      "query": "bustling city",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_bustling_city/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_bustling_city/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q072",
+      "query": "welcoming home",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_welcoming_home/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_welcoming_home/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q072",
+      "query": "welcoming home",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_welcoming_home/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_welcoming_home/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q072",
+      "query": "welcoming home",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_welcoming_home/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_welcoming_home/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q072",
+      "query": "welcoming home",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_welcoming_home/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_welcoming_home/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q072",
+      "query": "welcoming home",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_welcoming_home/matrix_6/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_welcoming_home/matrix_6/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q073",
+      "query": "adventurous trip",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_adventurous_trip/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_adventurous_trip/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q073",
+      "query": "adventurous trip",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_adventurous_trip/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_adventurous_trip/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04,
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q073",
+      "query": "adventurous trip",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_adventurous_trip/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_adventurous_trip/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q073",
+      "query": "adventurous trip",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_adventurous_trip/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_adventurous_trip/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4,
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q073",
+      "query": "adventurous trip",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_adventurous_trip/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_adventurous_trip/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q074",
+      "query": "dreamy vacation",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_dreamy_vacation/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_dreamy_vacation/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q074",
+      "query": "dreamy vacation",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_dreamy_vacation/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_dreamy_vacation/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q074",
+      "query": "dreamy vacation",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_dreamy_vacation/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_dreamy_vacation/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q074",
+      "query": "dreamy vacation",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_dreamy_vacation/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_dreamy_vacation/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q074",
+      "query": "dreamy vacation",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_dreamy_vacation/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_dreamy_vacation/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q075",
+      "query": "comforting food",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_comforting_food/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_comforting_food/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q075",
+      "query": "comforting food",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_comforting_food/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_comforting_food/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q075",
+      "query": "comforting food",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_comforting_food/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_comforting_food/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q075",
+      "query": "comforting food",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_comforting_food/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_comforting_food/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q075",
+      "query": "comforting food",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_comforting_food/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_comforting_food/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q077",
+      "query": "serene water",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_serene_water/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_serene_water/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q077",
+      "query": "serene water",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_serene_water/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_serene_water/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q077",
+      "query": "serene water",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_serene_water/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_serene_water/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q077",
+      "query": "serene water",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_serene_water/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_serene_water/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4,
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q077",
+      "query": "serene water",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_serene_water/matrix_6/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_serene_water/matrix_6/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q078",
+      "query": "dramatic weather",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_dramatic_weather/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_dramatic_weather/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q078",
+      "query": "dramatic weather",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_dramatic_weather/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_dramatic_weather/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q078",
+      "query": "dramatic weather",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_dramatic_weather/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_dramatic_weather/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q078",
+      "query": "dramatic weather",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_dramatic_weather/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_dramatic_weather/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4,
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q078",
+      "query": "dramatic weather",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_dramatic_weather/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_dramatic_weather/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q079",
+      "query": "intimate gathering",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_intimate_gathering/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_intimate_gathering/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q079",
+      "query": "intimate gathering",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_intimate_gathering/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_intimate_gathering/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q079",
+      "query": "intimate gathering",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_intimate_gathering/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_intimate_gathering/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q079",
+      "query": "intimate gathering",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_intimate_gathering/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_intimate_gathering/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4,
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q079",
+      "query": "intimate gathering",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_intimate_gathering/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_intimate_gathering/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q080",
+      "query": "playful moment",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_playful_moment/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_playful_moment/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q080",
+      "query": "playful moment",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_playful_moment/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_playful_moment/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q080",
+      "query": "playful moment",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_playful_moment/matrix_6/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_playful_moment/matrix_6/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q080",
+      "query": "playful moment",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_playful_moment/matrix_7/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_playful_moment/matrix_7/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q080",
+      "query": "playful moment",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_playful_moment/matrix_8/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_playful_moment/matrix_8/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q084",
+      "query": "resilience",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_resilience/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_resilience/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q084",
+      "query": "resilience",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_resilience/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_resilience/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q084",
+      "query": "resilience",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_resilience/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_resilience/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q084",
+      "query": "resilience",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_resilience/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_resilience/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q084",
+      "query": "resilience",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_resilience/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_resilience/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q085",
+      "query": "teamwork",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_teamwork/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_teamwork/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q085",
+      "query": "teamwork",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_teamwork/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_teamwork/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q085",
+      "query": "teamwork",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_teamwork/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_teamwork/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q085",
+      "query": "teamwork",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_teamwork/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_teamwork/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4,
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q085",
+      "query": "teamwork",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_teamwork/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_teamwork/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q087",
+      "query": "balance",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_balance/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_balance/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q087",
+      "query": "balance",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_balance/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_balance/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q087",
+      "query": "balance",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_balance/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_balance/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q087",
+      "query": "balance",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_balance/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_balance/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4,
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q087",
+      "query": "balance",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_balance/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_balance/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q089",
+      "query": "curiosity",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_curiosity/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_curiosity/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q089",
+      "query": "curiosity",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_curiosity/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_curiosity/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q089",
+      "query": "curiosity",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_curiosity/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_curiosity/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q089",
+      "query": "curiosity",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_curiosity/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_curiosity/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q089",
+      "query": "curiosity",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_curiosity/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_curiosity/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q091",
+      "query": "simplicity",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_simplicity/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_simplicity/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q091",
+      "query": "simplicity",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_simplicity/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_simplicity/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q091",
+      "query": "simplicity",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_simplicity/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_simplicity/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q091",
+      "query": "simplicity",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_simplicity/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_simplicity/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q091",
+      "query": "simplicity",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_simplicity/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_simplicity/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q094",
+      "query": "protection",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_protection/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_protection/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q094",
+      "query": "protection",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_protection/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_protection/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q094",
+      "query": "protection",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_protection/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_protection/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q094",
+      "query": "protection",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_protection/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_protection/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q094",
+      "query": "protection",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_protection/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_protection/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q097",
+      "query": "generosity",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_generosity/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_generosity/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q097",
+      "query": "generosity",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_generosity/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_generosity/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q097",
+      "query": "generosity",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_generosity/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_generosity/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q097",
+      "query": "generosity",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_generosity/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_generosity/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4,
+        0.4,
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q097",
+      "query": "generosity",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_generosity/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_generosity/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9,
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q099",
+      "query": "escape",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_escape/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_escape/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q099",
+      "query": "escape",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_escape/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_escape/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q099",
+      "query": "escape",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_escape/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_escape/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q099",
+      "query": "escape",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_escape/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_escape/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4,
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q099",
+      "query": "escape",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_escape/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_escape/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q100",
+      "query": "new beginning",
+      "C": 0.008,
+      "matrix_file": "user_matrices/performance_experiment_new_beginning/matrix_1/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_new_beginning/matrix_1/matrix_metadata.json",
+      "baseline_logged_C": 0.008,
+      "feedback_C_sequence": [
+        0.008
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q100",
+      "query": "new beginning",
+      "C": 0.04,
+      "matrix_file": "user_matrices/performance_experiment_new_beginning/matrix_2/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_new_beginning/matrix_2/matrix_metadata.json",
+      "baseline_logged_C": 0.04,
+      "feedback_C_sequence": [
+        0.04
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q100",
+      "query": "new beginning",
+      "C": 0.12,
+      "matrix_file": "user_matrices/performance_experiment_new_beginning/matrix_3/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_new_beginning/matrix_3/matrix_metadata.json",
+      "baseline_logged_C": 0.12,
+      "feedback_C_sequence": [
+        0.12,
+        0.12
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q100",
+      "query": "new beginning",
+      "C": 0.4,
+      "matrix_file": "user_matrices/performance_experiment_new_beginning/matrix_4/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_new_beginning/matrix_4/matrix_metadata.json",
+      "baseline_logged_C": 0.4,
+      "feedback_C_sequence": [
+        0.4
+      ],
+      "logged_C_consistent": true
+    },
+    {
+      "query_id": "Q100",
+      "query": "new beginning",
+      "C": 0.9,
+      "matrix_file": "user_matrices/performance_experiment_new_beginning/matrix_5/matrix.npy",
+      "metadata_file": "user_matrices/performance_experiment_new_beginning/matrix_5/matrix_metadata.json",
+      "baseline_logged_C": 0.9,
+      "feedback_C_sequence": [
+        0.9
+      ],
+      "logged_C_consistent": true
+    }
+  ]
+}

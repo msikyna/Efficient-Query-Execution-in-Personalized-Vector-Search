@@ -1,0 +1,84 @@
+[
+  {
+    "timestamp": "2000-01-01T00:13:54",
+    "session_id": "076fd54c-38cc-4c5f-8f3f-dbf080219f57",
+    "feedback_search_id": "d4a82b15-5dd1-44ac-b13e-33336025dc2a",
+    "query_type": "text",
+    "query_text": "cyclist on a forest trail",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.04,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.0,
+    "scaling_factor_after": 1.052038727456255,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 699.63,
+      "model_learning_ms": 2455.02,
+      "feedback_processing": {
+        "feedback_db_ms": 121.783,
+        "feedback_vector_fetch_ms": 15.927,
+        "scaling_factor_ms": 237.108,
+        "matrix_db_save_ms": 324.812
+      },
+      "total_flow_time_ms": 6420.14,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 3724,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 3724,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.252472,
+      "range_progressive": null,
+      "range_r_m_full": 1.190519,
+      "clip_encode_ms": 954.813,
+      "faiss_knn_ms": 3.846,
+      "faiss_range_ms": 3.451,
+      "reconstruct_ms": 2045.771,
+      "refine_ms": 257.609
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 4839744,
+          "image_name": "162/0006175514.jpg"
+        },
+        {
+          "index": 15976424,
+          "image_name": "444/0050508280.jpg"
+        },
+        {
+          "index": 321697,
+          "image_name": "032/0000912823.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 17734215,
+          "image_name": "498/0053439933.jpg"
+        },
+        {
+          "index": 283584,
+          "image_name": "031/0000868761.jpg"
+        },
+        {
+          "index": 10833824,
+          "image_name": "313/0012855929.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 3,
+      "total_negatives_used": 3
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  }
+]

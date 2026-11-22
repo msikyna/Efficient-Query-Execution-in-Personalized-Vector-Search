@@ -1,0 +1,248 @@
+[
+  {
+    "timestamp": "2000-01-01T00:15:26",
+    "session_id": "8570dec8-aad5-46e6-b87e-ac4a3b62dfba",
+    "feedback_search_id": "aa253645-5711-47c2-ab33-36f5f0f6aedf",
+    "query_type": "text",
+    "query_text": "sailboat in a harbor",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.12,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.0,
+    "scaling_factor_after": 1.1175130136910787,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 545.22,
+      "model_learning_ms": 657.55,
+      "feedback_processing": {
+        "feedback_db_ms": 67.013,
+        "feedback_vector_fetch_ms": 9.595,
+        "scaling_factor_ms": 248.277,
+        "matrix_db_save_ms": 220.338
+      },
+      "total_flow_time_ms": 4284.16,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 3438,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 3438,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.347654,
+      "range_progressive": null,
+      "range_r_m_full": 1.20594,
+      "clip_encode_ms": 859.851,
+      "faiss_knn_ms": 3.42,
+      "faiss_range_ms": 3.165,
+      "reconstruct_ms": 1976.7,
+      "refine_ms": 238.251
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 17416379,
+          "image_name": "476/0052138105.jpg"
+        },
+        {
+          "index": 992392,
+          "image_name": "055/0001887556.jpg"
+        },
+        {
+          "index": 582280,
+          "image_name": "038/0001208513.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 15450616,
+          "image_name": "433/0049734106.jpg"
+        },
+        {
+          "index": 11708923,
+          "image_name": "341/0014225084.jpg"
+        },
+        {
+          "index": 15357390,
+          "image_name": "431/0049591315.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 3,
+      "total_negatives_used": 3
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  },
+  {
+    "timestamp": "2000-01-01T00:15:31",
+    "session_id": "8570dec8-aad5-46e6-b87e-ac4a3b62dfba",
+    "feedback_search_id": "61529426-279f-4795-9980-f8c57a38993e",
+    "query_type": "text",
+    "query_text": "sailboat in a harbor",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.12,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.1175130136910787,
+    "scaling_factor_after": 1.1497083774685188,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 432.91,
+      "model_learning_ms": 365.47,
+      "feedback_processing": {
+        "feedback_db_ms": 65.496,
+        "feedback_vector_fetch_ms": 9.52,
+        "scaling_factor_ms": 241.725,
+        "matrix_db_save_ms": 116.166
+      },
+      "total_flow_time_ms": 3844.27,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 3440,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 3440,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.386479,
+      "range_progressive": null,
+      "range_r_m_full": 1.20594,
+      "clip_encode_ms": 947.762,
+      "faiss_knn_ms": 3.289,
+      "faiss_range_ms": 2.91,
+      "reconstruct_ms": 1853.81,
+      "refine_ms": 238.124
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 17416379,
+          "image_name": "476/0052138105.jpg"
+        },
+        {
+          "index": 186500,
+          "image_name": "029/0000816383.jpg"
+        },
+        {
+          "index": 992392,
+          "image_name": "055/0001887556.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 11482047,
+          "image_name": "328/0013547052.jpg"
+        },
+        {
+          "index": 6945076,
+          "image_name": "218/0008550048.jpg"
+        },
+        {
+          "index": 15357390,
+          "image_name": "431/0049591315.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 3,
+      "total_negatives_used": 3
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  },
+  {
+    "timestamp": "2000-01-01T00:15:34",
+    "session_id": "8570dec8-aad5-46e6-b87e-ac4a3b62dfba",
+    "feedback_search_id": "78e5f1a8-9b6a-484a-94e9-f8e4aac95e88",
+    "query_type": "text",
+    "query_text": "sailboat in a harbor",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.12,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.1497083774685188,
+    "scaling_factor_after": 1.201363355374247,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 441.12,
+      "model_learning_ms": 364.23,
+      "feedback_processing": {
+        "feedback_db_ms": 66.841,
+        "feedback_vector_fetch_ms": 9.725,
+        "scaling_factor_ms": 247.162,
+        "matrix_db_save_ms": 117.387
+      },
+      "total_flow_time_ms": 3854.01,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 3440,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 3440,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.448772,
+      "range_progressive": null,
+      "range_r_m_full": 1.20594,
+      "clip_encode_ms": 949.605,
+      "faiss_knn_ms": 3.217,
+      "faiss_range_ms": 2.933,
+      "reconstruct_ms": 1854.975,
+      "refine_ms": 237.93
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 585535,
+          "image_name": "038/0001196572.jpg"
+        },
+        {
+          "index": 186500,
+          "image_name": "029/0000816383.jpg"
+        },
+        {
+          "index": 992392,
+          "image_name": "055/0001887556.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 6945076,
+          "image_name": "218/0008550048.jpg"
+        },
+        {
+          "index": 15357390,
+          "image_name": "431/0049591315.jpg"
+        },
+        {
+          "index": 487933,
+          "image_name": "036/0001091973.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 3,
+      "total_negatives_used": 3
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  }
+]

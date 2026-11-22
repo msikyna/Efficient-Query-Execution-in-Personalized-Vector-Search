@@ -1,0 +1,31 @@
+{
+  "autofaiss_index_infos": {
+    "99p_search_speed_ms": 29.83690098859368,
+    "avg_search_speed_ms": 19.233976589300884,
+    "compression ratio": 11.572585633542118,
+    "index_key": "OPQ256_1024,IVF65536_HNSW32,PQ256x8",
+    "index_param": "nprobe=16,efSearch=32,ht=2048",
+    "index_path": "/path/to/experiment_data/results/laion_large/AutofaissIP/LAION2B-en_AutofaissIP_200000000_current_memory_available-512G_max_index_memory_usage-64G_max_index_query_time_ms-10_min_nearest_neighbors_to_retrieve-100.faiss",
+    "nb vectors": 200000000,
+    "reconstruction error %": 11.33655458688736,
+    "size in bytes": 53090987568,
+    "vectors dimension": 768
+  },
+  "dataset_name": "LAION2B-en",
+  "dataset_size": 200000000,
+  "embedding_file": "/path/to/experiment_data/results/laion_large/AutofaissIP/subset_views/LAION2B-en_200000000",
+  "env": {
+    "platform": "Linux-6.1.0-37-amd64-x86_64-with-glibc2.36",
+    "python": "3.12.11"
+  },
+  "index_name": "AutofaissIP",
+  "index_path": "/path/to/experiment_data/results/laion_large/AutofaissIP/LAION2B-en_AutofaissIP_200000000_current_memory_available-512G_max_index_memory_usage-64G_max_index_query_time_ms-10_min_nearest_neighbors_to_retrieve-100.faiss",
+  "input_params": {
+    "current_memory_available": "512G",
+    "max_index_memory_usage": "64G",
+    "max_index_query_time_ms": 10.0,
+    "min_nearest_neighbors_to_retrieve": 100
+  },
+  "metric": "ip",
+  "timestamp": "2000-01-01T00:00:01"
+}

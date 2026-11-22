@@ -1,0 +1,9 @@
+# Profimedia inner-product API baseline
+
+`implementation/code/eigenvalue_clipping/inner_product_api_baseline.py` requests the current demo's top-100 unpersonalized cosine/inner-product results once for each of the 80 selected query texts. It scores each list separately against the accumulated explicit positive feedback for every selected query–C matrix, using the same labels and precision, recall, F1, nDCG, AP, and reciprocal-rank formulas as the original-A and clipped-B experiment. Feedback used to learn A is also used here, so these are in-sample measures; unjudged images count as nonrelevant.
+
+- `profimedia_api_rankings.json`: all 80 selected API responses, including the requested URL, retrieval times, ordered FAISS IDs, image names, and distances. This is the raw, reproducible ranking source.
+- `profimedia_api_feedback_quality.csv`: 400 query–C rows. `ip_*` columns contain the API ranking's feedback measures at cutoffs 1, 5, 10, and 20; `positive_count` and `api_result_count` show their denominators and result coverage. The same query ranking is reused across its five C values, while its feedback-positive set may differ by C.
+- `profimedia_api_vs_logged_identity.csv`: one row per query comparing the new API top-100 list with the saved pre-feedback identity search. `same_results` requires the same ID set, image names by ID, and distances within `1e-6`; `same_order` separately checks order, since very close scores can swap ranks.
+
+Run the capture from the repository root with `python implementation/code/eigenvalue_clipping/inner_product_api_baseline.py`. The script writes the three files only after all 80 API calls and 400 feedback-label checks succeed. The analysis notebook reads the scored CSV and embeds the comparison in Section 7; `../clipping_setting_vs_inner_product_profimedia.csv` holds the resulting 420 setting summaries.

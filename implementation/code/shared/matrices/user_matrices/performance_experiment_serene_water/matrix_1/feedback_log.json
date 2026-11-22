@@ -1,0 +1,84 @@
+[
+  {
+    "timestamp": "2000-01-01T00:18:05",
+    "session_id": "13c8189e-353e-4f31-b45b-e370a3773bcf",
+    "feedback_search_id": "40014349-1c65-4428-9c3c-1ddb2f435697",
+    "query_type": "text",
+    "query_text": "serene water",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.008,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.0,
+    "scaling_factor_after": 1.0107344218005403,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 587.41,
+      "model_learning_ms": 2613.51,
+      "feedback_processing": {
+        "feedback_db_ms": 72.504,
+        "feedback_vector_fetch_ms": 9.585,
+        "scaling_factor_ms": 228.986,
+        "matrix_db_save_ms": 276.332
+      },
+      "total_flow_time_ms": 4458.04,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 493,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 493,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.236835,
+      "range_progressive": null,
+      "range_r_m_full": 1.2237,
+      "clip_encode_ms": 950.764,
+      "faiss_knn_ms": 3.352,
+      "faiss_range_ms": 2.939,
+      "reconstruct_ms": 266.029,
+      "refine_ms": 34.039
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 15230703,
+          "image_name": "429/0049476551.jpg"
+        },
+        {
+          "index": 1964446,
+          "image_name": "089/0003028859.jpg"
+        },
+        {
+          "index": 13168413,
+          "image_name": "378/0034747496.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 8554636,
+          "image_name": "257/0010271252.jpg"
+        },
+        {
+          "index": 1812114,
+          "image_name": "084/0002888921.jpg"
+        },
+        {
+          "index": 14330731,
+          "image_name": "408/0043302048.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 3,
+      "total_negatives_used": 3
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  }
+]

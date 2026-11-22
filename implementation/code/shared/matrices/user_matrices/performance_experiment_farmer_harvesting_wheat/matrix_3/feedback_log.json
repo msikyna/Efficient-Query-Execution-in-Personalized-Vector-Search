@@ -1,0 +1,166 @@
+[
+  {
+    "timestamp": "2000-01-01T00:20:06",
+    "session_id": "dffe766f-4d73-45f6-b0c7-e080845e14e9",
+    "feedback_search_id": "49572b0d-c434-47d3-a1da-f84755a01051",
+    "query_type": "text",
+    "query_text": "farmer harvesting wheat",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.12,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.0,
+    "scaling_factor_after": 1.1335741870009315,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 702.05,
+      "model_learning_ms": 1333.62,
+      "feedback_processing": {
+        "feedback_db_ms": 134.421,
+        "feedback_vector_fetch_ms": 9.683,
+        "scaling_factor_ms": 243.791,
+        "matrix_db_save_ms": 314.151
+      },
+      "total_flow_time_ms": 7581.31,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 7455,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 7455,
+      "num_results_refined_set": 19,
+      "range_r_e": 1.35279,
+      "range_progressive": null,
+      "range_r_m_full": 1.193385,
+      "clip_encode_ms": 948.376,
+      "faiss_knn_ms": 5.107,
+      "faiss_range_ms": 4.711,
+      "reconstruct_ms": 4075.857,
+      "refine_ms": 511.591
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 15945628,
+          "image_name": "444/0050478728.jpg"
+        },
+        {
+          "index": 15645493,
+          "image_name": "438/0049977057.jpg"
+        },
+        {
+          "index": 15387502,
+          "image_name": "432/0049628665.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 15861272,
+          "image_name": "442/0050410516.jpg"
+        },
+        {
+          "index": 15850900,
+          "image_name": "442/0050410524.jpg"
+        },
+        {
+          "index": 7626496,
+          "image_name": "234/0009275715.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 3,
+      "total_negatives_used": 3
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  },
+  {
+    "timestamp": "2000-01-01T00:20:14",
+    "session_id": "eb621e24-0eae-4eaa-ae4b-5f69f95c358e",
+    "feedback_search_id": "00092210-68fb-4018-b254-968ec7afcd24",
+    "query_type": "text",
+    "query_text": "farmer harvesting wheat",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.12,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.1335741870009315,
+    "scaling_factor_after": 1.199159337643736,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 1367.66,
+      "model_learning_ms": 1248.6,
+      "feedback_processing": {
+        "feedback_db_ms": 529.587,
+        "feedback_vector_fetch_ms": 9.656,
+        "scaling_factor_ms": 236.91,
+        "matrix_db_save_ms": 591.51
+      },
+      "total_flow_time_ms": 8129.16,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 7455,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 7455,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.431059,
+      "range_progressive": null,
+      "range_r_m_full": 1.193385,
+      "clip_encode_ms": 907.445,
+      "faiss_knn_ms": 4.895,
+      "faiss_range_ms": 4.621,
+      "reconstruct_ms": 4070.884,
+      "refine_ms": 525.052
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 15945628,
+          "image_name": "444/0050478728.jpg"
+        },
+        {
+          "index": 16512510,
+          "image_name": "455/0051645300.jpg"
+        },
+        {
+          "index": 55185,
+          "image_name": "006/0000138542.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 16157350,
+          "image_name": "448/0050710426.jpg"
+        },
+        {
+          "index": 16095713,
+          "image_name": "447/0050663730.jpg"
+        },
+        {
+          "index": 17237366,
+          "image_name": "471/0051880080.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 3,
+      "total_negatives_used": 3
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  }
+]

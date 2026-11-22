@@ -1,0 +1,19 @@
+__pycache__/
+*.pyc
+/tmp/
+.DS_Store
+
+# Local collection checkpoints may contain experiment account credentials.
+/implementation/collection_state*.json
+
+# Downloaded search indexes and ID mappings are local data, not source files.
+/implementation/code/shared/index/*.faiss
+/implementation/code/shared/index/*_ids.npy
+/implementation/code/shared/models/*.pt
+/implementation/code/.venv/
+
+# PBS stdout and stderr files generated next to HPC run scripts.
+/implementation/code/**/run*_experiment*.sh.[eo][0-9]*
+
+# Local HPC run logs; keep CSV results versioned.
+/results/**/output_log.txt

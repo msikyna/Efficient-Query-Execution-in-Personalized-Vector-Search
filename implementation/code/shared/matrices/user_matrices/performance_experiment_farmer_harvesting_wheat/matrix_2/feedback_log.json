@@ -1,0 +1,84 @@
+[
+  {
+    "timestamp": "2000-01-01T00:20:02",
+    "session_id": "11e319b5-21e5-44f7-b6ec-f308be4de10d",
+    "feedback_search_id": "156cd295-7003-411d-8d11-23b11c08cd9f",
+    "query_type": "text",
+    "query_text": "farmer harvesting wheat",
+    "query_image_index": null,
+    "query_image_name": null,
+    "model": "OMDML",
+    "feedback_type": 3,
+    "feedback_type_name": "All Possible Pairs",
+    "model_params": {
+      "beta": 0.01,
+      "C": 0.04,
+      "gamma": 0.07
+    },
+    "feedback_params": {},
+    "distance_mode": "dot_product",
+    "scaling_factor_before": 1.0,
+    "scaling_factor_after": 1.0730211083207282,
+    "performance_metrics": {
+      "feedback_processing_matrix_save_ms": 690.16,
+      "model_learning_ms": 2126.85,
+      "feedback_processing": {
+        "feedback_db_ms": 123.335,
+        "feedback_vector_fetch_ms": 9.693,
+        "scaling_factor_ms": 237.003,
+        "matrix_db_save_ms": 320.124
+      },
+      "total_flow_time_ms": 8127.96,
+      "num_results_requested": 20,
+      "num_results_candidate_set": 7230,
+      "num_results_candidate_set_progressive_filter": null,
+      "num_results_candidate_set_full_mahalanobis_filter": 7230,
+      "num_results_refined_set": 20,
+      "range_r_e": 1.280527,
+      "range_progressive": null,
+      "range_r_m_full": 1.193385,
+      "clip_encode_ms": 905.987,
+      "faiss_knn_ms": 5.14,
+      "faiss_range_ms": 4.678,
+      "reconstruct_ms": 3899.701,
+      "refine_ms": 495.445
+    },
+    "user_feedback": {
+      "selected_positives": [
+        {
+          "index": 15945628,
+          "image_name": "444/0050478728.jpg"
+        },
+        {
+          "index": 15645493,
+          "image_name": "438/0049977057.jpg"
+        },
+        {
+          "index": 15387502,
+          "image_name": "432/0049628665.jpg"
+        }
+      ],
+      "selected_negatives": [
+        {
+          "index": 15861272,
+          "image_name": "442/0050410516.jpg"
+        },
+        {
+          "index": 7626496,
+          "image_name": "234/0009275715.jpg"
+        },
+        {
+          "index": 15850900,
+          "image_name": "442/0050410524.jpg"
+        }
+      ],
+      "implicit_positives": [],
+      "implicit_negatives": [],
+      "total_positives_used": 3,
+      "total_negatives_used": 3
+    },
+    "distance_metric": "mahalanobis",
+    "base_metric": "cosine",
+    "search_pipeline": "filter+refine"
+  }
+]
