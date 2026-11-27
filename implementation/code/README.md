@@ -4,6 +4,7 @@
 - `shared/index/` is reserved for the Profimedia FAISS index and its aligned image-ID mapping. These large local inputs are not included in Git.
 - `shared/models/` is the optional local location for CLIP weights; `shared/query_embeddings/` contains cached embeddings of the 80 selected query texts.
 - `matrix_analysis/` contains the exploratory notebook, matching Python script, and cleanup audit script.
+- `query_distance_distribution/` contains the exhaustive Profimedia distance scan and the query/matrix explorer. See the [experiment guide](query_distance_distribution/README.md).
 - `paper_validation/` contains the notebook that recalculates the paper's tables and figures from saved experiment results.
 - `spectral_interval_filtering/` contains the notebook and separate `HPC_Profimedia/` and `HPC_LAION/` batch implementations. The LAION implementation builds persistent AutoFaissIP indexes for 100M, 200M, and 400M vectors; see its [run guide](spectral_interval_filtering/HPC_LAION/README.md).
 - `eigenvalue_clipping/` contains the notebook and separate Profimedia and LAION HPC implementations. See the [experiment guide](eigenvalue_clipping/README.md), [Profimedia run guide](eigenvalue_clipping/HPC_Profimedia/README.md), and [LAION run guide](eigenvalue_clipping/HPC_LAION/README.md).

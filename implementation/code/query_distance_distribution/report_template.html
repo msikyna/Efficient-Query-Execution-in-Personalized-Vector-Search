@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Profimedia query distance distributions</title>
+<style>
+:root{font:16px system-ui,sans-serif;color:#20313f;background:#fff}body{max-width:1500px;margin:32px auto;padding:0 24px}h1{font-size:28px}h2{font-size:21px;margin-top:32px}h3{font-size:17px}p{line-height:1.6;max-width:1100px}.muted{color:#526979}.controls{padding:18px;background:#eff5f8;border:1px solid #cbd9e3;border-radius:6px}select{font:inherit;padding:8px;margin:0 16px 0 8px;max-width:100%}.plots{display:grid;grid-template-columns:1fr 1fr;gap:24px}.plot{border:1px solid #cbd9e3;padding:16px;border-radius:6px}.plot svg{width:100%;height:auto}.table-wrap{overflow:auto}table{border-collapse:collapse;width:100%;font-size:14px}th,td{padding:10px;border:1px solid #d6e1e8;text-align:right;white-space:nowrap}th{background:#e9f1f5}td:first-child,th:first-child{text-align:left}tbody tr:nth-child(even){background:#f7fafc}details{margin:18px 0}summary{cursor:pointer;font-weight:600}.axis{stroke:#90a2ae;stroke-width:1}.grid{stroke:#e7edf1;stroke-width:1}.tick{fill:#526979;font-size:12px}.label{fill:#20313f;font-size:13px}a{color:#126780}@media(max-width:900px){.plots{grid-template-columns:1fr}body{padding:0 12px}.controls select{display:block;margin:10px 0;width:100%}}
+</style>
+</head>
+<body>
+<h1>Profimedia query distance distributions</h1>
+<p id="scope"></p>
+<p class="muted">Every stored FlatIP vector contributes once to each query. Scores use float64 arithmetic on the index’s stored float32 vectors. Euclidean distances use actual vector norms. Images are not renormalized. These are distributions of all indexed images, without personalized matrices or search cutoffs.</p>
+<div class="controls"><label for="query">Query</label><select id="query"></select></div>
+<h2 id="query-title"></h2>
+<p id="query-norm" class="muted"></p>
+<div class="table-wrap" id="summary"></div>
+<p class="muted">Mean, population standard deviation, minimum, maximum, and counts use every image. P01–P99.99 are histogram estimates using the linear percentile rank convention. Their absolute error is bounded by half the configured bin width (apart from floating-point rounding). P50 is the estimated median.</p>
+<div id="plots"></div>
+<h2>Nearest and farthest examples</h2>
+<p class="muted">For inner product, highest values are most similar. For Euclidean distance, lowest values are nearest. Ties use the smaller FAISS row ID. Image names come from the same row-to-image mapping as the experiment.</p>
+<details><summary>Show image IDs and scores</summary><div class="table-wrap" id="extremes"></div></details>
+<h2>Stored-vector norms</h2>
+<p class="muted" id="norm-note"></p>
+<div class="table-wrap" id="norm-summary"></div><div class="plots" id="norm-plots"></div>
+<details><summary>Files and calculation details</summary>
+<p>All values displayed here are calculated by the Python runner. Histograms use fixed bins; all CSV bins are retained, including empty bins. Charts display the occupied range with adjacent bins. Cumulative percentages are computed at bin edges; the connecting line interpolates between those points.</p>
+<ul><li><a href="query_distribution_summary.csv">Query summary CSV</a></li><li><a href="query_distribution_histograms.csv">Query histograms and cumulative fractions</a></li><li><a href="nearest_farthest_images.csv">Nearest and farthest image IDs</a></li><li><a href="vector_norm_summary.csv">Vector norm summary</a></li><li><a href="vector_norm_histogram.csv">Vector norm histogram</a></li><li><a href="run_metadata.json">Run metadata</a></li><li><a href="readme.md">Field definitions and generation procedure</a></li></ul>
+</details>
+<script id="report-data" type="application/json">__REPORT_DATA__</script>
+<script>
+const data=JSON.parse(document.getElementById('report-data').textContent);
+const metrics={inner_product:'Inner product',euclidean_distance:'Euclidean distance',vector_norm:'Vector norm'};
+const esc=v=>String(v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const fmt=(n,places=6)=>n!==0&&Math.abs(n)<1e-5?Number(n).toExponential(3):Number(n).toLocaleString('en-US',{maximumFractionDigits:places});
+function table(headers,rows){return '<table><thead><tr>'+headers.map(h=>'<th>'+esc(h)+'</th>').join('')+'</tr></thead><tbody>'+rows.map(r=>'<tr>'+r.map(v=>'<td>'+esc(v)+'</td>').join('')+'</tr>').join('')+'</tbody></table>';}
+function stats(items){
+ const keys=['count','minimum','maximum','mean','std_population','p1_estimate','p5_estimate','p25_estimate','p50_estimate','p75_estimate','p90_estimate','p95_estimate','p99_estimate','p99.9_estimate','p99.99_estimate','percentile_absolute_error_bound'];
+ const labels=['Metric','Images','Min','Max','Mean','Population std','P01 ≈','P05 ≈','P25 ≈','P50 ≈','P75 ≈','P90 ≈','P95 ≈','P99 ≈','P99.9 ≈','P99.99 ≈','Percentile error ≤'];
+ return table(labels,items.map(([name,s])=>[name,...keys.map(k=>fmt(s[k],name==='Vector norm'?9:6))]));
+}
+function chart(item,label,cdf){
+ const bins=item.bins,W=680,H=330,L=64,R=20,T=20,B=58;
+ const min=bins[0][0],max=bins[bins.length-1][1];
+ const ymax=cdf?100:Math.max(...bins.map(b=>b[3]))*1.08;
+ const x=v=>L+(v-min)/(max-min)*(W-L-R),y=v=>H-B-v/ymax*(H-T-B);
+ let svg='<svg viewBox="0 0 '+W+' '+H+'" role="img" aria-label="'+esc(label+(cdf?' cumulative distribution':' histogram'))+'">';
+ for(let i=0;i<=4;i++){const v=ymax*i/4;svg+='<line class="grid" x1="'+L+'" x2="'+(W-R)+'" y1="'+y(v)+'" y2="'+y(v)+'"/><text class="tick" text-anchor="end" x="'+(L-8)+'" y="'+(y(v)+4)+'">'+fmt(v)+'</text>';}
+ for(let i=0;i<=5;i++){const v=min+(max-min)*i/5;svg+='<text class="tick" text-anchor="middle" x="'+x(v)+'" y="'+(H-B+22)+'">'+fmt(v,label==='Vector norm'?9:6)+'</text>';}
+ if(cdf){
+  const points=[[bins[0][0],0],...bins.map(b=>[b[1],b[4]])];
+  svg+='<polyline fill="none" stroke="#126780" stroke-width="2" points="'+points.map(p=>x(p[0])+','+y(p[1])).join(' ')+'"/>';
+ }else for(const b of bins){svg+='<rect fill="#287f9b" x="'+x(b[0])+'" y="'+y(b[3])+'" width="'+Math.max(.15,x(b[1])-x(b[0]))+'" height="'+(y(0)-y(b[3]))+'"><title>'+esc('['+fmt(b[0])+', '+fmt(b[1])+']: '+fmt(b[2])+' images; '+fmt(b[3])+'%')+'</title></rect>';}
+ svg+='<line class="axis" x1="'+L+'" x2="'+(W-R)+'" y1="'+y(0)+'" y2="'+y(0)+'"/><text class="label" text-anchor="middle" x="'+(W/2)+'" y="'+(H-10)+'">'+esc(label)+'</text><text class="label" text-anchor="middle" transform="translate(16 '+((H-B+T)/2)+') rotate(-90)">'+(cdf?'Cumulative images (%)':'Images in bin (%)')+'</text></svg>';
+ return '<div class="plot"><h3>'+esc(label)+(cdf?' — cumulative distribution':' — histogram')+'</h3>'+svg+'</div>';
+}
+function show(){
+ const q=data.queries[Number(document.getElementById('query').value)];
+ document.getElementById('query-title').textContent=q.query_id+' · '+q.query;
+ document.getElementById('query-norm').textContent='Query-vector norm used in all calculations: '+q.query_norm.toPrecision(12);
+ document.getElementById('summary').innerHTML=stats(Object.entries(q.metrics).map(([k,v])=>[metrics[k],v.summary]));
+ document.getElementById('plots').innerHTML=Object.entries(q.metrics).map(([k,v])=>'<div class="plots">'+chart(v,metrics[k],false)+chart(v,metrics[k],true)+'</div>').join('');
+ document.getElementById('extremes').innerHTML=table(['Metric','End','Rank','FAISS ID','Image name','Value'],q.extremes.map(r=>[metrics[r.metric],r.end,r.rank,r.faiss_id,r.image_name,fmt(r.value)]));
+}
+document.getElementById('scope').textContent=fmt(data.metadata.dataset_size)+' indexed images × '+data.queries.length+' queries. Completed '+data.metadata.completed_utc+'.';
+document.getElementById('query').innerHTML=data.queries.map((q,i)=>'<option value="'+i+'">'+esc(q.query_id+' · '+q.query)+'</option>').join('');
+document.getElementById('query').addEventListener('change',show);
+document.getElementById('norm-summary').innerHTML=stats([['Vector norm',data.norms.summary]]);
+document.getElementById('norm-note').textContent='One norm per indexed image, independent of the query. '+fmt(data.norms.outside_unit_tolerance_count)+' vectors differ from unit norm by more than 0.001. All finite vectors are included; histogram ranges expand if necessary.';
+document.getElementById('norm-plots').innerHTML=chart(data.norms,'Vector norm',false)+chart(data.norms,'Vector norm',true);
+show();
+</script>
+</body>
+</html>
