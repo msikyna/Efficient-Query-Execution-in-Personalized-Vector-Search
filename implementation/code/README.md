@@ -56,7 +56,7 @@ rsync -avP "$LOCAL_REPO/implementation/code/shared/query_embeddings/clip_query_v
 
 ### 2. Copy the index and aligned ID mapping from the Mac
 
-The `.faiss` and `_ids.npy` files are intentionally absent from Git. On your **local machine**, run these commands after the repository exists on HPC. Set the destination path to the location used by your cluster storage.
+The `.faiss` and `_ids.npy` files are intentionally absent from Git. To request the Profimedia index and aligned ID file, email [xsikyna@fi.muni.cz](mailto:xsikyna@fi.muni.cz). On your **local machine**, run these commands after the repository exists on HPC. Set the destination path to the location used by your cluster storage.
 
 ```bash
 LOCAL_INDEX=/path/to/anonymous_vector_search/implementation/code/shared/index
